@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-rollcall-119-2-00129
+title: "U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 129: Motion to Discharge S.J.Res. 185, Iran hostilities (May 19, 2026)"
+url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00129.htm
+source_type: government_publication
+publisher: U.S. Senate
+published_on: 2026-05-19
+retrieved_on: 2026-11-19
+content_sha256: 33ce7f8d7280a8ee3eda18208efd6da42432b0930cf57c9284ed890b2eb1f372
+verification:
+  status: cited

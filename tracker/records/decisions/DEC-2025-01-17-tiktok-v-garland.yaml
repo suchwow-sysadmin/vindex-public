@@ -1,0 +1,55 @@
+kind: Decision
+id: DEC-2025-01-17-tiktok-v-garland
+case_name: TikTok Inc. v. Garland
+docket_number: 24-656
+decision_date: 2025-01-17
+docket_type: merits
+order_type: judgment
+reasoning_provided: true
+citation: 604 U.S. ___ (2025) (per curiam) (Nos. 24-656 and 24-657)
+summary: >-
+  The Court affirmed the D.C. Circuit's judgment upholding the Protecting Americans from Foreign
+  Adversary Controlled Applications Act against a First Amendment challenge by TikTok Inc. and a
+  group of TikTok users: "we conclude that the challenged provisions do not violate petitioners'
+  First Amendment rights." The opinion records that "Congress has determined that divestiture is
+  necessary to address its well-supported national security concerns regarding TikTok's data
+  collection practices and relationship with a foreign adversary." Justice Sotomayor concurred in
+  part and in the judgment; Justice Gorsuch concurred in the judgment.
+votes:
+  - justice: ACT-sonia-sotomayor
+    vote: concur
+    wrote_opinion: true
+  - justice: ACT-neil-m-gorsuch
+    vote: concur
+    wrote_opinion: true
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-elena-kagan
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: not_recorded
+sources:
+  - SRC-scotus-24-656-opinion-2025-01-17
+  - SRC-scotus-docket-24-656
+notes: >-
+  Opinion read from the Court's slip opinion PDF (SRC-scotus-24-656-opinion-2025-01-17). The per
+  curiam does not list which Justices joined it, so the seven Justices other than Justice Sotomayor
+  and Justice Gorsuch are not_recorded here even though neither wrote separately and the docket
+  entry says only "Adjudged to be AFFIRMED." Justice Sotomayor "join[s] all but Part II.A" of the
+  per curiam; Justice Gorsuch concurs only in the judgment. The case was filed as applications for
+  an injunction pending review (No. 24A587 and 24A588); the Court treated them as petitions for
+  certiorari and granted them Dec. 18, 2024 (slip op. n.1); argument Jan. 10, 2025. The holding is
+  narrow: the Court assumed without deciding that heightened scrutiny applies (Part II.A, which
+  Justice Sotomayor did not join) and held the challenged provisions survive it as applied to
+  petitioners. The opinion states it is "narrowly focused." The docket page also lists the judgment
+  issued Feb. 18, 2025. Companion No. 24-657 (Firebaugh v. Garland) is decided by the same opinion.
+verification:
+  status: draft

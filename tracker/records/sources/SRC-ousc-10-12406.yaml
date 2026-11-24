@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-ousc-10-12406
+title: "10 U.S.C. § 12406, National Guard in Federal service: call (Office of the Law Revision Counsel)"
+url: https://uscode.house.gov/us/usc/119-120/t10/s12406/
+source_type: primary_law
+publisher: Office of the Law Revision Counsel, U.S. House of Representatives
+retrieved_on: 2026-11-19
+content_sha256: 34fcb10017d447a61b4bd507d236d89940ce76d31ea379b6eb83f80c6143db93
+verification:
+  status: cited

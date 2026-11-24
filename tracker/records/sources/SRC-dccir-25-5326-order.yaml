@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-dccir-25-5326-order
+title: >-
+  Cook v. Trump, No. 25-5326 (D.C. Cir. Sept. 15, 2025) (order denying stay; Garcia, J., concurring; Katsas, J., dissenting)
+url: https://media.cadc.uscourts.gov/orders/docs/2025/09/25-5326LDSN2.FINAL.pdf
+source_type: court_opinion
+publisher: U.S. Court of Appeals for the D.C. Circuit
+published_on: "2025-09-15"
+retrieved_on: "2026-11-19"
+content_sha256: 770bb100193a57b77124cefbbee33f19fe96688d3a6732e3337cda8cd2d9df05
+verification:
+  status: cited

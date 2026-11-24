@@ -1,0 +1,8 @@
+kind: Remediation
+id: REM-test-fix
+title: Fictional fix
+remediation_type: legislation
+description: Add an enforcement mechanism to the fictional clause
+loopholes: [LOOP-test-gap]
+status: proposed
+verification: { status: draft }

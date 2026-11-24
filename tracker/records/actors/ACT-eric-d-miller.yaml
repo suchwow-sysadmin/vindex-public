@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-eric-d-miller
+name: Eric D. Miller
+actor_type: person
+offices:
+  - title: United States Circuit Judge
+    body: United States Court of Appeals for the Ninth Circuit
+    branch: judicial
+sources:
+  - SRC-ca9-newsom-2026-10-23-opinion
+notes: Named as a judge in the opinion cited. Listed as a judge on decision records only.
+verification:
+  status: draft

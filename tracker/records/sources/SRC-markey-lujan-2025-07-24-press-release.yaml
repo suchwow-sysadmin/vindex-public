@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-markey-lujan-2025-07-24-press-release
+title: >-
+  Senators Markey, Lujan Slam FCC's Partisan Approval of Paramount, Skydance Merger (press release,
+  July 24, 2025)
+url: https://www.markey.senate.gov/news/press-releases/senators-markey-lujan-slam-fccs-partisan-approval-of-paramount-skydance-merger
+source_type: government_publication
+publisher: >-
+  Office of Senator Edward J. Markey
+published_on: 2025-07-24
+retrieved_on: 2026-11-19
+content_sha256: f364895279499306bd4876db197c0fb75fa905c6db8133e3c49253ba0660c56e
+verification:
+  status: draft

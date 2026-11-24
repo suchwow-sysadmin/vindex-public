@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337208
+title: 'GAO B-337208, Department of Energy—Application of the Impoundment Control Act to Renew America''s Schools Program Appropriations (decision of 2025-07-31)'
+url: https://www.gao.gov/assets/890/880526.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-07-31
+retrieved_on: 2026-11-19
+content_sha256: 1b87f49f887d7f2b9e5f1557073777fe2de28b3f9c083253f1538f96cab8cfd8
+verification:
+  status: cited

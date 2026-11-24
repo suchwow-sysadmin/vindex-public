@@ -1,0 +1,26 @@
+kind: Decision
+id: DEC-2025-09-02-newsom-v-trump-ndca-posse-comitatus
+court: district_court
+court_name: United States District Court for the Northern District of California
+case_name: Newsom v. Trump
+docket_number: 3:25-cv-04870-CRB
+decision_date: 2025-09-02
+docket_type: merits
+order_type: injunction
+reasoning_provided: true
+citation: Newsom v. Trump, 797 F. Supp. 3d 1092 (N.D. Cal. 2025)
+summary: 'After a bench trial on the Posse Comitatus Act claim, the court wrote: "Congress spoke
+  clearly in 1878 when it passed the Posse Comitatus Act, prohibiting the use of the U.S. military
+  to execute domestic law." It concluded: "In short, Defendants violated the Posse Comitatus Act."
+  Order: "the Court ENJOINS Defendants from violating the Posse Comitatus Act as detailed below."'
+judges:
+  - ACT-charles-r-breyer
+sources:
+  - SRC-cand-newsom-2025-09-02-opinion
+notes: "Footnote 29 of the opinion: the injunction \"applies only against Secretary Hegseth and the
+  Department of Defense,\" because the court \"may lack jurisdiction to enjoin President Trump in
+  the performance of his official duties.\" The injunction was stayed until noon on Sept. 12, 2025.
+  The Ninth Circuit's Oct. 23, 2026 opinion says the Posse Comitatus Act order is \"the subject of a
+  separate appeal\"; the result of that appeal is not in the sources fetched (gap)."
+verification:
+  status: draft

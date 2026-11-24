@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-scotus-25a264-application
+title: >-
+  Application for stay, Trump v. Slaughter, No. 25A264 (U.S. filed Sept. 4, 2025)
+url: >-
+  https://www.supremecourt.gov/DocketPDF/25/25A264/373723/20250904153414999_Trump%20v.%20Slaughter%20Stay%20Appl.pdf
+source_type: court_filing
+publisher: >-
+  Supreme Court of the United States (docket filing by the Solicitor General)
+published_on: "2025-09-04"
+retrieved_on: "2026-11-19"
+content_sha256: 251002b3b3232f07152e700439408d429b705fa9166a3a3a4b6158311dece2c9
+verification:
+  status: cited

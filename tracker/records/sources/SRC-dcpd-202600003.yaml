@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-dcpd-202600003
+title: "Daily Compilation of Presidential Documents, DCPD-202600003 (January 3, 2026 briefing)"
+url: https://www.govinfo.gov/content/pkg/DCPD-202600003/html/DCPD-202600003.htm
+source_type: government_publication
+publisher: U.S. Government Publishing Office
+published_on: 2026-01-03
+retrieved_on: 2026-11-18
+content_sha256: 09cc9d189bb48b53ed16114e9086b35c11a589aff11da4f60c6a22cdb5e96817
+verification:
+  status: cited

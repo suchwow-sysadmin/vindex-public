@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-kaine-2026-01-03-venezuela
+title: "Kaine statement on Trump administration's unauthorized military attack on Venezuela"
+url: https://www.kaine.senate.gov/press-releases/kaine-statement-on-trump-administrations-unauthorized-military-attack-on-venezuela
+source_type: government_publication
+publisher: Office of Senator Tim Kaine
+published_on: 2026-01-03
+retrieved_on: 2026-11-18
+content_sha256: 0defa01d545a5bd1ab3d359a347a1858580f0663ac4bcb4c62846050428e8962
+verification:
+  status: cited

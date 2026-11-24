@@ -1,0 +1,62 @@
+kind: Decision
+id: DEC-2025-09-26-state-v-avac
+case_name: Department of State v. AIDS Vaccine Advocacy Coalition
+docket_number: 25A269
+decision_date: 2025-09-26
+docket_type: shadow
+order_type: stay
+reasoning_provided: true
+citation: 606 U.S. ___ (2025) (No. 25A269)
+summary: >-
+  The Court stayed the district court's September 3, 2025 preliminary injunction as to the roughly
+  $4 billion of foreign-aid funds covered by the President's August 28 special message. It held that
+  "The Government, at this early stage, has made a sufficient showing that the Impoundment Control Act
+  precludes respondents' suit, brought pursuant to the Administrative Procedure Act, to enforce the
+  appropriations at issue here." It added: "This order should not be read as a final determination on
+  the merits."
+votes:
+  - justice: ACT-elena-kagan
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+dissents:
+  - author: ACT-elena-kagan
+    joined_by:
+      - ACT-sonia-sotomayor
+      - ACT-ketanji-brown-jackson
+    key_quotes:
+      - >-
+        the refusal of the President and his officers to obligate and spend billions of dollars
+      - This emergency application raises novel issues fundamental to the relationship between the President and Congress.
+    precedents_cited: []
+sources:
+  - SRC-scotus-order-25a269-2025-09-26
+  - SRC-scotus-docket-25a269
+notes: >-
+  Order text from the Court's PDF (SRC-scotus-order-25a269-2025-09-26) and docket entry of Sep 26 2025
+  (SRC-scotus-docket-25a269). Other holdings in the order: "The Government has also made a sufficient
+  showing that mandamus relief is unavailable to respondents." and "on the record before the Court, the
+  asserted harms to the Executive's conduct of foreign affairs appear to outweigh the potential harm
+  faced by respondents." The stay lasts through the D.C. Circuit appeal and any certiorari petition; if
+  certiorari is denied the stay ends automatically. The order names only the three dissenters, so the
+  other six Justices are not_recorded. The Court did not decide whether the withholding was lawful.
+verification:
+  status: draft

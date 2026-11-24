@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-24a1007-opinion-2025-05-16
+title: A.A.R.P. v. Trump, No. 24A1007 (U.S. May 16, 2025), per curiam opinion with Kavanaugh
+  concurrence and Alito dissent
+url: https://www.supremecourt.gov/opinions/24pdf/24a1007_g2bh.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: 2025-05-16
+retrieved_on: 2026-11-19
+content_sha256: b449eac43f91d984bdaa02994c9e4f969bf5d5177effd00a6085b46df1690b67
+verification:
+  status: draft

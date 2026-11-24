@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-54-307104
+title: "National Historic Preservation Act exemption for the White House and its grounds"
+provision_type: statute
+citation: "54 U.S.C. § 307104"
+bluebook:
+  title: 54
+  code: "U.S.C."
+  sections: "307104"
+text_excerpt: "Nothing in this division applies to the White House and its grounds, the Supreme Court building and its grounds, or the United States Capitol and its related buildings and grounds"
+primary_source: SRC-lii-usc-54-307104
+notes: "This is the exemption NPS and NCPC cite for not conducting section 106 review of the East Wing project. Its effect is that section 106 (54 U.S.C. 306108) is not a requirement the project failed to meet."
+verification:
+  status: cited

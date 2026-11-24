@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://vindex.local/schema/PrecedentViolation", "type": "object", "additionalProperties": false,
+  "required": ["kind", "id", "decision", "precedent", "violation_type", "holding_violated", "dissent_noted", "verification"],
+  "properties": {
+    "kind": { "const": "PrecedentViolation" },
+    "id": { "$ref": "common#/$defs/pvId" },
+    "decision": { "$ref": "common#/$defs/decId" },
+    "precedent": { "$ref": "common#/$defs/provId" },
+    "violation_type": { "enum": ["overruled", "distinguished_away", "ignored", "contradicted"] },
+    "holding_violated": { "$ref": "common#/$defs/text" },
+    "dissent_noted": { "type": "boolean" },
+    "sources": { "$ref": "common#/$defs/srcIds" },
+    "notes": { "type": "string" },
+    "verification": { "$ref": "common#/$defs/verification" }
+  }
+}

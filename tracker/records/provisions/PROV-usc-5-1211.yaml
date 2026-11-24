@@ -1,0 +1,16 @@
+kind: Provision
+id: PROV-usc-5-1211
+title: Special Counsel removal protection
+provision_type: statute
+citation: 5 U.S.C. § 1211(b)
+bluebook:
+  title: 5
+  code: U.S.C.
+  sections: 1211(b)
+text_excerpt: >-
+  may be removed by the President only for inefficiency, neglect of duty, or malfeasance in office
+primary_source: SRC-lii-usc-5-1211
+notes: >-
+  Excerpt copied from the LII page for 5 U.S.C. 1211; not yet run through cite-check.
+verification:
+  status: cited

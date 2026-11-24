@@ -1,0 +1,14 @@
+kind: Actor
+id: ACT-beryl-a-howell
+name: Beryl A. Howell
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: United States District Court for the District of Columbia
+    branch: judicial
+sources:
+  - SRC-govinfo-dcd-25-334-opinion
+notes: >-
+  Named as the judge in the opinion cited. Listed as a judge on decision records only.
+verification:
+  status: draft

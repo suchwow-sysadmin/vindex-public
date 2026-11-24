@@ -1,0 +1,13 @@
+kind: Loophole
+id: LOOP-court-order-defiance-cycle
+title: Court Order Defiance Cycle
+loophole_type: procedural
+basis: Systematic pattern
+exploitation_pattern: Ignore, then appeal, then SCOTUS shadow docket greenlight
+categories:
+  - CAT-court-defiance
+  - CAT-shadow-docket
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

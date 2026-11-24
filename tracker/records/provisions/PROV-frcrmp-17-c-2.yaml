@@ -1,0 +1,15 @@
+kind: Provision
+id: PROV-frcrmp-17-c-2
+title: Court may quash a subpoena that is unreasonable or oppressive
+provision_type: other
+citation: Fed. R. Crim. P. 17(c)(2)
+text_excerpt: >-
+  the court may quash or modify the subpoena if compliance would be unreasonable or oppressive
+primary_source: SRC-lii-frcrmp-17
+notes: >-
+  Excerpt copied from the LII page for Fed. R. Crim. P. 17. This is the rule the D.D.C. applied in
+  quashing the grand-jury subpoenas to the Federal Reserve Board
+  (DEC-2026-03-11-in-re-grand-jury-subpoenas-fed-reserve), which also held that a subpoena whose
+  "sole or dominant purpose" is improper may be quashed.
+verification:
+  status: cited

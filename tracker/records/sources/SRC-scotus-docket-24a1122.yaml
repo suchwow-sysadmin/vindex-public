@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-scotus-docket-24a1122
+title: "Supreme Court docket for No. 24A1122 (U.S. DOGE Service v. CREW; cert. No. 24-1246)"
+url: https://www.supremecourt.gov/docket/docketfiles/html/public/24a1122.html
+source_type: government_publication
+publisher: Supreme Court of the United States
+retrieved_on: 2026-11-19
+content_sha256: acc13bef171c7097bba4ccfa43235c587733b5a77a7ac55162590e06bb3f9318
+verification:
+  status: cited

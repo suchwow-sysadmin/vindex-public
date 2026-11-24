@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-raskin-2026-10-12-statement-omar-search
+title: "RELEASE: Ranking Member Raskin Statement on Federal Search Conducted on Rep. Ilhan Omar's Home (Oct. 12, 2026)"
+url: http://democrats-judiciary.house.gov/media-center/press-releases/release-ranking-member-raskin-statement-on-federal-search-conducted-on-rep-ilhan-omar-s-home
+source_type: government_publication
+publisher: U.S. House Committee on the Judiciary, Democratic staff
+published_on: 2026-10-12
+retrieved_on: 2026-11-19
+content_sha256: 7ab1e7239028534e0f224acf9456bc7626364990fce14086992b68e2b23a7904
+verification:
+  status: cited

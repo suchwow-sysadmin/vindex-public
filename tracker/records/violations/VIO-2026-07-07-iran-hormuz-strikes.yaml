@@ -1,0 +1,49 @@
+kind: Violation
+id: VIO-2026-07-07-iran-hormuz-strikes
+title: Trump ordered strikes on Iran beginning July 7, 2026, after more attacks on vessels in the
+  Strait of Hormuz
+date_occurred: 2026-07-07
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: Beginning July 7, 2026, U.S. forces struck targets in Iran at President Donald Trump's
+  direction, which his July 10 report says responded to Iranian attacks on neutral-flagged
+  commercial vessels on July 6 and 7. The report cites Article II. No new authorization for force is
+  identified in the sources reviewed.
+description: "The July 10, 2026 report says: 'Iran again attacked several neutral-flagged commercial
+  vessels transiting the Strait of Hormuz between July 6-7, 2026. At my direction, United States
+  Armed Forces responded, commencing on July 7, 2026, with defensive strikes against targets within
+  Iran including missile launch sites, air defenses, military maritime assets, military support
+  infrastructure, and command and control capabilities.' Unlike earlier reports, it uses the present
+  tense for the strikes ('are limited', 'are focused'), which suggests operations were continuing
+  when it was written. Congress after this date: Senate rejected the discharge of S.J.Res. 180 (July
+  23, 47 to 49) and S.J.Res. 181 (July 30, 49 to 50). These resolutions concern hostilities with
+  Iran in general; none names this action, so they are context, not findings about it."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+defense_claimed: "\"I directed this military action consistent with my responsibility to protect
+  Americans and United States' interests both at home and abroad and in furtherance of United
+  States' national security and foreign policy interests. I acted pursuant to my constitutional
+  authority as Commander in Chief and as Chief Executive to conduct United States foreign
+  relations.\" (H.R. Doc. 119-169, July 10, 2026.)"
+provisions:
+  - PROV-const-art1-s8-c11
+  - PROV-const-art2-s2-c1
+  - PROV-usc-50-1541-1548
+legal_status: contested
+status: contested
+sources:
+  - SRC-house-doc-119-169
+  - SRC-senate-dems-2026-06-07-wpr-letter-to-trump
+  - SRC-senate-rollcall-119-2-00207
+  - SRC-senate-rollcall-119-2-00216
+  - SRC-senate-rollcall-119-2-00244
+  - SRC-senate-rollcall-119-2-00269
+  - SRC-house-rollcall-119-2-0282
+  - SRC-house-rollcall-119-2-0307
+notes: "Drafted 2026-11-19. The inference about present tense is mine from the report's wording, not
+  a statement by any official. Open: duration of the July operations; the same items as the Epic
+  Fury record."
+verification:
+  status: draft

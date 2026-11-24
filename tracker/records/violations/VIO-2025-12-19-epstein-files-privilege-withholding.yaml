@@ -1,0 +1,70 @@
+kind: Violation
+id: VIO-2025-12-19-epstein-files-privilege-withholding
+title: DOJ withheld or redacted about 200,000 pages under privileges the Act does not list
+date_occurred: 2025-12-19
+branch: executive
+category: CAT-separation-of-powers
+severity: medium
+summary: >-
+  Sec. 2(c)(1) of the Epstein Files Transparency Act lists five categories the Attorney General may
+  withhold or redact. DOJ's December 19, 2025 letter to Congress says the Department also withheld
+  and redacted material under deliberative-process, work-product and attorney-client privilege. The
+  January 30, 2026 letter puts the total at "approximately 200,000 pages." The Act does not mention
+  those privileges. DOJ argues Congress did not clearly abrogate them. Whether the Act permits
+  privilege-based withholding is a contested question of statutory interpretation.
+description: >-
+  What the Act says. Sec. 2(c)(1): "The Attorney general may withhold or redact the segregable
+  portions of records that" fall in listed categories (victim privacy, CSAM, active investigation
+  if narrowly tailored and temporary, images of death or injury, properly classified material).
+  Sec. 2(c)(2): "All redactions must be accompanied by a written justification published in the
+  Federal Register and submitted to Congress." Sec. 2(b)(1): "No record shall be withheld, delayed,
+  or redacted on the basis of embarrassment, reputational harm, or political sensitivity."
+  What DOJ did. Dec. 19, 2025 letter: "the Department has withheld and redacted a limited amount of
+  information otherwise covered by various privileges, including deliberative-process privilege,
+  work-product privilege, and attorney-client privilege." Jan. 30, 2026 letter: "approximately
+  200,000 pages have been redacted or withheld based on various privileges." The same letter says
+  foreign-language pages and files with technical upload problems were not reviewed for
+  responsiveness and "have not been produced"; neither category appears in sec. 2(c)(1).
+  Federal Register justification. The Jan. 30 letter said the Department's obligations would be
+  complete after the sec. 3 report (sent Feb. 14, 2026) and publication of the written
+  justifications in the Federal Register. The Federal Register notice carrying the report was
+  published Aug. 27, 2026 (91 Fed. Reg. 55356, dated Aug. 21, 2026). The Act sets no date for that
+  publication; whether a notice published about six months after the redactions satisfies
+  "accompanied by" is an open question, not asserted here.
+  Not established. No court has ruled on privilege-based withholding under the Act in the sources
+  reviewed. No allegation is made that anything was withheld for embarrassment or political
+  sensitivity; DOJ's Feb. 14, 2026 letter denies it. What the withheld privileged pages contain is
+  unknown from these sources.
+actors:
+  - actor: ACT-pam-bondi
+    role: primary
+  - actor: ACT-todd-blanche
+    role: primary
+  - actor: ACT-us-doj
+    role: enabling
+defense_claimed: >-
+  From the December 19, 2025 letter: the privileges "are based in common law—not statutes—and
+  Congress is fully aware of them"; Congress must speak clearly to abrogate a common-law privilege;
+  and the Act "does not include language expressly requiring the Department to produce privileged
+  materials." The Jan. 30 letter explains the foreign-language and technical exclusions as
+  impracticability of responsiveness review. The Feb. 14, 2026 letter says the only categories
+  withheld were permitted sec. 2(c) material and privileged material that was not segregable.
+provisions:
+  - PROV-pl-119-38-epstein-files-transparency-act
+legal_status: contested
+status: contested
+sources:
+  - SRC-govinfo-plaw-119-38
+  - SRC-doj-2025-12-19-blanche-letter
+  - SRC-doj-2026-01-30-bondi-blanche-letter
+  - SRC-doj-pr-26-84-epstein-3-5-million-pages
+  - SRC-doj-2026-02-14-section-3-report-letter
+  - SRC-fr-2026-17533-report-under-pl-119-38
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. The Feb. 14, 2026 letter and the
+  Dec. 19, 2025 letter are cited from copies hosted by Fox News and Just Security. The Federal
+  Register notice's appendix is images; its contents were not read. Congress members' criticism of
+  the privilege withholdings (for example the Jan. 31, 2026 Judiciary Committee ranking member
+  letter, fetched but not cited) is advocacy, not a finding.
+verification:
+  status: draft

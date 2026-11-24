@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ncpc-staff-report-8733-2026-03-05
+title: "NCPC Executive Director's Recommendation, East Wing Modernization Project, NCPC File 8733 (Commission meeting Mar. 5, 2026)"
+url: "https://www.ncpc.gov/docs/actions/2026March/8733_East_Wing_Modernization_Project_Staff_Report_Mar2026.pdf"
+source_type: government_publication
+publisher: "National Capital Planning Commission"
+published_on: 2026-02-27
+retrieved_on: 2026-11-19
+content_sha256: 406303bbba6b3430fbd16af93e7ed0eda96f8149d78e8e43943638003c5cc5b0
+verification:
+  status: cited

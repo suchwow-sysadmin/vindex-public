@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://vindex.local/schema/Payment", "type": "object", "additionalProperties": false,
+  "required": ["kind", "id", "payer", "payee", "basis", "sources", "verification"],
+  "properties": {
+    "kind": { "const": "Payment" },
+    "id": { "$ref": "common#/$defs/payId" },
+    "payer": { "$ref": "common#/$defs/actId" },
+    "payee": { "$ref": "common#/$defs/actId" },
+    "via": { "type": "array", "items": { "$ref": "common#/$defs/actId" }, "description": "Intermediaries the money passed through, in order" },
+    "amount": { "type": "number", "minimum": 0 },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "amount_undisclosed": { "const": true },
+    "amount_note": { "type": "string", "description": "e.g. gross vs net, a range, or how the figure was derived" },
+    "date": { "$ref": "common#/$defs/date" },
+    "period_start": { "$ref": "common#/$defs/date" },
+    "period_end": { "$ref": "common#/$defs/date" },
+    "purpose": { "type": "string" },
+    "basis": { "enum": ["official_disclosure", "court_record", "reported", "alleged"] },
+    "sources": { "type": "array", "minItems": 1, "items": { "$ref": "common#/$defs/srcId" }, "uniqueItems": true },
+    "notes": { "type": "string" },
+    "verification": { "$ref": "common#/$defs/verification" }
+  },
+  "dependentRequired": { "amount": ["currency"] },
+  "anyOf": [ { "required": ["amount"] }, { "required": ["amount_undisclosed"] } ]
+}

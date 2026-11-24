@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-doj-2026-02-14-section-3-report-letter
+title: >-
+  Letter to the House and Senate Judiciary Committees, Epstein Files Transparency Act Section 3 Report to Congress (Feb. 14, 2026). Copy hosted by Fox News
+url: https://static.foxnews.com/foxnews.com/content/uploads/2026/02/efta-final-letter.pdf
+source_type: government_publication
+publisher: >-
+  U.S. Department of Justice (copy hosted by Fox News)
+published_on: 2026-02-14
+retrieved_on: 2026-11-19
+content_sha256: d910084a8ea774ade02d4d2f211a5bd2bb10f2100e9fce090a9349c25222934f
+verification:
+  status: draft

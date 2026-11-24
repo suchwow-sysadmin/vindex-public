@@ -1,0 +1,8 @@
+kind: Source
+id: SRC-test-order
+title: Fictional court order
+url: https://example.org/order
+source_type: court_opinion
+retrieved_on: 2026-01-02
+content_sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+verification: { status: cited }

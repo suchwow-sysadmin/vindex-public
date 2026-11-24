@@ -1,0 +1,14 @@
+kind: Actor
+id: ACT-kash-patel
+name: Kash Patel
+actor_type: person
+offices:
+  - title: Director, Federal Bureau of Investigation
+    body: Federal Bureau of Investigation
+    branch: executive
+sources:
+  - SRC-doj-2025-12-19-blanche-letter
+notes: >-
+  Named as FBI Director in DOJ's Dec. 19, 2025 letter. Start date not stated in the sources reviewed. The FBI is a Department of Justice component covered by sec. 2(a) of the Act.
+verification:
+  status: draft

@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-ecfr-28-cfr-50-10
+title: 28 C.F.R. § 50.10, eCFR API full-text XML, version dated 2026-11-12
+url: https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-28.xml?part=50&section=50.10
+source_type: primary_law
+publisher: Office of the Federal Register / eCFR
+retrieved_on: 2026-11-20
+content_sha256: 260f8223b26470d8820e69e64ec1654672424d9e259bfc1bab09832409405580
+verification:
+  status: cited

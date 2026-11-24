@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-spacex
+name: Space Exploration Technologies Corp. (SpaceX)
+actor_type: company
+sources:
+  - SRC-usaspending-recipient-search-space-exploration-technologies
+  - SRC-hsgac-psi-2025-02-25-blumenthal-letter-spacex
+  - SRC-sec-spacex-424b4-2026-06-12
+  - SRC-sec-data-submissions-spacex-cik-1181412-2026-11-19
+  - SRC-senate-banking-minority-2026-06-09-warren-letter-sec-spacex-ipo
+notes: 'Company actor, not an official. Recorded as the recipient of the federal awards in the Payment records that name it. USAspending lists it under three UEIs (C6M7C2FLKER5, H5JUPMRB3KX6, F7SJGCR9K7M5, plus a zero-amount UWSJVJQGB2X5); the payments here sum all recipients whose name matches ''SPACE EXPLORATION TECHNOLOGIES''. Starlink is described in a congressional letter as a SpaceX subsidiary and no separate federal recipient named Starlink received money in the period (USAspending shows STARLINK TECHNOLOGIES LLC at $0). The only source fetched that ties Elon Musk to the company is a Senate subcommittee minority letter (SRC-hsgac-psi-2025-02-25-blumenthal-letter-spacex) that calls him ''Space Exploration Technologies Corp. ("SpaceX") Chief Executive Officer Elon Musk''. That is a congressional letter, a secondary source for this fact. No fetched source states his ownership share. No source reviewed alleges that SpaceX did anything unlawful in obtaining these awards. IPO (2026). The SEC submissions index (SRC-sec-data-submissions-spacex-cik-1181412-2026-11-19) lists a confidential draft registration 2026-03-30, Form S-1 2026-05-20, amendments 2026-06-01 and 2026-06-03, effectiveness 2026-06-11, and the final prospectus 2026-06-12. The prospectus (SRC-sec-spacex-424b4-2026-06-12) states: "The initial public offering price is $135.00 per share" for 555,555,555 Class A shares, listed as SPCX on Nasdaq; "We derive significant revenue from U.S. government contracts that were awarded through a competitive bidding process" (no government revenue percentage found in the prospectus text); and "Mr. Musk will beneficially own a majority of the voting power of our common stock", making SpaceX a "controlled company". A Senate Banking minority letter (SRC-senate-banking-minority-2026-06-09-warren-letter-sec-spacex-ipo, secondary) asked the SEC to delay effectiveness and said the IPO carries advantages for insiders "including senior Trump Administration officials"; it names none, and no official source fetched identifies any. No violation is recorded.'
+verification:
+  status: draft

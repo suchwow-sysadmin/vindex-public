@@ -1,0 +1,35 @@
+kind: Decision
+id: DEC-2026-09-18-dvd-ca1-opinion
+court: court_of_appeals
+court_name: U.S. Court of Appeals for the First Circuit
+case_name: D.V.D. v. U.S. Department of Homeland Security
+docket_number: 26-1212
+decision_date: 2026-09-18
+docket_type: other
+order_type: judgment
+reasoning_provided: true
+citation: No. 26-1212 (1st Cir. Sept. 18, 2026)
+summary: "Judge Aframe, for a panel of Montecalvo, Howard and Aframe, largely affirmed the district
+  court's final judgment: \"we vacate on standing grounds the two declarations pertaining to DHS's
+  statutory obligation to seek to remove class members to countries they have designated, or of
+  which they are subjects, nationals, or citizens, prior to removing them to third countries. We
+  otherwise affirm the final judgment. So ordered.\" On the policy: \"the Guidance conflicts with
+  the statutory and regulatory provisions governing fear-of-persecution claims insofar as it
+  authorizes third-country removals without the provision of effective notice and a meaningful
+  opportunity\" to present such a claim. The panel held \"the FARRA/CAT and its implementing
+  regulations require that noncitizens be provided with effective notice and a meaningful
+  opportunity to present a fear-of-torture claim before DHS may remove them to a third country.\" It
+  rejected DHS's argument that vacatur under the APA is barred by 8 U.S.C. § 1252(f)(1)."
+judges:
+  - ACT-lara-e-montecalvo
+  - ACT-jeffrey-r-howard
+  - ACT-seth-r-aframe
+sources:
+  - SRC-ca1-dvd-opinion-2026-09-18
+notes: The panel rests its notice-and-hearing holdings on 8 U.S.C. § 1231(b)(3) and FARRA/CAT and
+  cites A.A.R.P. for the Fifth Amendment's due process guarantee; read the opinion before treating
+  it as a due-process holding. The Supreme Court stayed the district court's judgment eleven days
+  later (DEC-2026-09-29-dhs-v-dvd-stay-and-cert). The opinion substitutes Todd Blanche for Pamela
+  Bondi as Attorney General under Fed. R. App. P. 43(c)(2).
+verification:
+  status: draft

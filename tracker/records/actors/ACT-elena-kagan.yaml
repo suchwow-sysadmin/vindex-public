@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-elena-kagan
+name: Elena Kagan
+actor_type: person
+offices:
+  - title: Associate Justice
+    body: Supreme Court of the United States
+    branch: judicial
+    start: 2010-08-07
+sources:
+  - SRC-scotus-current-members
+verification:
+  status: draft

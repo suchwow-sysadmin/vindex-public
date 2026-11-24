@@ -1,0 +1,43 @@
+kind: Violation
+id: VIO-2025-03-14-imls-functions-and-funds-withheld
+title: IMLS stopped obligating and spending appropriated funds after Executive Order 14238, which GAO found violated the Impoundment Control Act
+date_occurred: 2025-03-14
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  After Executive Order 14238 of March 14, 2025 directed the Institute of Museum and Library
+  Services to reduce operations, IMLS ceased performing agency functions and stopped
+  obligating and expending funds Congress appropriated. GAO concluded this violated the ICA.
+  IMLS did not respond to GAO.
+description: >-
+  GAO conclusion (B-337375, 2025-06-16): "IMLS violated the ICA when it withheld appropriated
+  funds, some of which were not eligible for ICA-based withholdings due to the ICA’s fourth
+  disclaimer." GAO also noted the Administration had not sent a special message under the ICA.
+actors:
+  - actor: ACT-keith-sonderling
+    role: primary
+defense_claimed: >-
+  IMLS gave GAO no position: GAO states “IMLS has not responded to GAO’s requests for
+  information regarding the potential impoundment of appropriated funds.” GAO relied on public
+  evidence including sworn testimony of Acting Director Sonderling, court cases,
+  USAspending.gov data and IMLS’s website.
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+legal_status: found_by_official_body
+finding_source: SRC-gao-b-337375
+status: contested
+sources:
+  - SRC-gao-b-337375
+notes: >-
+  Draft written 2026-11-19 from the fetched, hashed GAO decision. GAO's finding is an
+  official-body finding, not a court ruling; the GAO decision itself says the burden to
+  justify withholdings rests with the executive branch where it so states. Department heads
+  are linked as the officials responsible for the department; GAO attributes the act to the
+  agency and does not name the individual. GAO names "Acting Director Sonderling" of IMLS; the
+  existing ACT-keith-sonderling record lists his office as Secretary of Labor, which does not
+  match that role. That record needs review.
+verification:
+  status: draft

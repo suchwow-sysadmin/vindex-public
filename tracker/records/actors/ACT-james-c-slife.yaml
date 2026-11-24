@@ -1,0 +1,16 @@
+kind: Actor
+id: ACT-james-c-slife
+name: James C. Slife
+actor_type: person
+offices:
+  - title: "Vice Chief of Staff of the Air Force"
+    body: "United States Air Force"
+    branch: executive
+sources:
+  - SRC-war-gov-2025-02-21-hegseth-general-officer-nominations
+  - SRC-af-bio-slife
+notes: >-
+  Air Force biography (current as of July 2025) lists "December 2023-February 2025, Vice Chief of
+  Staff of the U.S. Air Force". The bio gives months, not days, so start and end are left blank.
+verification:
+  status: draft

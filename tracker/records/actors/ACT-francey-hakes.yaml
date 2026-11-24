@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-francey-hakes
+name: Francey Hakes
+actor_type: person
+offices:
+  - title: Director, Executive Office for United States Attorneys
+    body: United States Department of Justice
+    branch: executive
+sources:
+  - SRC-nysd-25cv7625-comey-opinion-2026-10-26
+notes: The S.D.N.Y. opinion records that she signed the July 16, 2025 one-page "Notice of Removal from Federal Service" sent to Maurene Comey. Start date not stated.
+verification:
+  status: draft

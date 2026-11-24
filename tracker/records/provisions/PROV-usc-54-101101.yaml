@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-54-101101
+title: "National Park Service authority to accept donated money"
+provision_type: statute
+citation: "54 U.S.C. § 101101"
+bluebook:
+  title: 54
+  code: "U.S.C."
+  sections: "101101"
+text_excerpt: "money that may be donated for the purposes of the System"
+primary_source: SRC-lii-usc-54-101101
+notes: "The gift-acceptance authority the D.C. Circuit opinions in No. 26-5123 discuss (majority and dissent). The statute authorizes the Secretary to accept donations for System purposes; whether donated funds can pay for the ballroom is what the majority and dissent dispute."
+verification:
+  status: cited

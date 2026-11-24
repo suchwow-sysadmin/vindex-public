@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-govinfo-plaw-119-38
+title: >-
+  Public Law 119-38, Epstein Files Transparency Act (H.R. 4405), approved Nov. 19, 2025
+url: https://www.govinfo.gov/content/pkg/PLAW-119publ38/html/PLAW-119publ38.htm
+source_type: primary_law
+publisher: >-
+  U.S. Government Publishing Office
+published_on: 2025-11-19
+retrieved_on: 2026-11-20
+content_sha256: 5a706af3db510f49ed0219c3ad22fca0d647fdf8ea298cafc8644d2b1bb3e49e
+verification:
+  status: cited

@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-3-105-d-1
+title: "Authorization of appropriations for care and improvement of the Executive Residence"
+provision_type: statute
+citation: "3 U.S.C. § 105(d)(1)"
+bluebook:
+  title: 3
+  code: "U.S.C."
+  sections: "105(d)(1)"
+text_excerpt: "the care, maintenance, repair, alteration, refurnishing, improvement, air-conditioning, heating, and lighting (including electric power and fixtures) of the Executive Residence at the White House"
+primary_source: SRC-lii-usc-3-105
+notes: "The government's principal statutory basis for the project, per the district court and D.C. Circuit. Both courts read it as an authorization to appropriate for ordinary maintenance, not as authority to build the ballroom; the Rao dissent reads it more broadly."
+verification:
+  status: cited

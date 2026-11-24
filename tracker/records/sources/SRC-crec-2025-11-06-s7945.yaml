@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-crec-2025-11-06-s7945
+title: Congressional Record, Senate, Nov. 6, 2025, pp. S7945-S7958 (motion to discharge S.J. Res. 90)
+url: https://www.govinfo.gov/content/pkg/CREC-2025-11-06/html/CREC-2025-11-06-pt1-PgS7945.htm
+source_type: government_publication
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-11-06
+retrieved_on: 2026-11-19
+content_sha256: e738489de2375321a41921e4189390937ced0dc090f3e8a2db1e020f1c39f452
+verification:
+  status: cited

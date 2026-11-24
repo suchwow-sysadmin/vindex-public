@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-abc-2025-07-28-qatar-jet-mou
+title: "US accepts 'unconditional donation' of Qatari jet, cost of retrofitting is classified:
+  Sources (ABC News)"
+url: https://abcnews.com/Politics/us-accepts-unconditional-donation-qatari-jet-cost-retrofitting/story?id=124150583
+source_type: news
+publisher: ABC News
+published_on: 2025-07-28
+retrieved_on: 2026-11-19
+content_sha256: 69ea66897264213550174fddfbb760e005912434228b91f0800057ecb8c1526c
+verification:
+  status: cited

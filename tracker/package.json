@@ -1,0 +1,21 @@
+{
+  "name": "vindex-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "vindex": "src/cli.ts" },
+  "scripts": {
+    "test": "bun test",
+    "validate": "bun src/cli.ts validate records",
+    "stats": "bun src/cli.ts stats records",
+    "cite-check": "bun src/cite-check.ts records",
+    "build": "bun src/cli.ts build records ../docs",
+    "check": "bun test && bun src/cli.ts validate records && bun src/cite-check.ts records && bun src/cli.ts build records ../docs",
+    "import-congress": "bun src/import-congress.ts"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "yaml": "^2.6.0"
+  }
+}

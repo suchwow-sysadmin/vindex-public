@@ -1,0 +1,30 @@
+kind: Decision
+id: DEC-2025-04-07-wilcox-harris-dc-cir-en-banc
+court: court_of_appeals
+court_name: United States Court of Appeals for the District of Columbia Circuit
+case_name: Wilcox v. Trump; Harris v. Bessent (en banc order reconsidering stay)
+docket_number: 25-5037 (Harris; consolidated with 25-5055); 25-5057 (Wilcox)
+decision_date: "2025-04-07"
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: >-
+  Harris v. Bessent, Nos. 25-5037 and 25-5055, and Wilcox v. Trump, No. 25-5057 (D.C. Cir. Apr. 7,
+  2025) (en banc order)
+summary: >-
+  The en banc court vacated the panel's Mar. 28 stay: "ORDERED that the motions for en banc
+  reconsideration and vacatur be granted and the government’s motions for a stay pending appeal be
+  denied." It relied on Humphrey's Executor and Wiener: "In light of the precedent in Humphrey’s
+  Executor and Wiener concerning multimember adjudicatory bodies, the government’s motions for a
+  stay pending appeal are denied."
+sources:
+  - SRC-scotus-24a966-application
+notes: >-
+  The 11 judges listed in the order's "BEFORE" line are Srinivasan (Chief Judge), Henderson,
+  Millett, Pillard, Wilkins, Katsas, Rao, Walker, Childs, Pan and Garcia. The appendix index lists
+  separate dissents by Henderson, Rao and Walker (pp. 5a, 6a, 17a); the order records an asterisked
+  note that Chief Judge Srinivasan would grant a 7-day stay. Read from the copy in the government's
+  appendix (SRC-scotus-24a966-application), not from the court's site. The brief court of appeals
+  Mar. 28 panel stay and Mar. 30 order are in the same appendix and have no record.
+verification:
+  status: draft

@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-charles-q-brown-jr
+name: Charles Q. Brown, Jr.
+actor_type: person
+offices:
+  - title: "Chairman of the Joint Chiefs of Staff"
+    body: "Joint Chiefs of Staff"
+    branch: executive
+sources:
+  - SRC-war-gov-2025-02-21-hegseth-general-officer-nominations
+notes: >-
+  Named in the Feb. 21, 2025 release as "the outgoing Chairman, Gen. Charles "CQ" Brown, Jr.,
+  USAF". Start and end dates are not stated in the sources fetched.
+verification:
+  status: draft

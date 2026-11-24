@@ -1,0 +1,19 @@
+kind: Violation
+id: VIO-test-event
+title: Fictional violation
+date_occurred: 2026-01-01
+branch: executive
+category: CAT-test-category
+severity: medium
+summary: A fictional office did a fictional thing.
+actors:
+  - { actor: ACT-test-office, role: primary }
+  - { actor: ACT-test-ghost, role: enabling }
+  - { actor: ACT-test-justice, role: target }
+provisions: [PROV-test-clause]
+loopholes: [LOOP-test-gap]
+decisions: [DEC-test-order]
+legal_status: alleged
+status: contested
+sources: [SRC-test-order]
+verification: { status: draft }

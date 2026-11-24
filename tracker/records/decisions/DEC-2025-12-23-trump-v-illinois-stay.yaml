@@ -1,0 +1,66 @@
+kind: Decision
+id: DEC-2025-12-23-trump-v-illinois-stay
+court: supreme_court
+case_name: Trump v. Illinois
+docket_number: 25A443
+decision_date: 2025-12-23
+docket_type: shadow
+order_type: stay
+reasoning_provided: true
+citation: Trump v. Illinois, 607 U.S. ___ (Dec. 23, 2025) (order on application for stay; Kavanaugh,
+  J., concurring in the judgment; Alito, J., joined by Thomas, J., dissenting; Gorsuch, J.,
+  dissenting)
+summary: "The Court denied the Government's application to stay the district court's order barring
+  deployment of the federalized Illinois National Guard: \"The application for stay is denied.\" On
+  the reasoning: \"We conclude that the term 'regular forces' in §12406(3) likely refers to the
+  regular forces of the United States military.\" And: \"At this preliminary stage, the Government
+  has failed to identify a source of authority that would allow the military to execute the laws in
+  Illinois.\""
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-samuel-a-alito
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-sonia-sotomayor
+    vote: not_recorded
+  - justice: ACT-elena-kagan
+    vote: not_recorded
+  - justice: ACT-neil-m-gorsuch
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-brett-m-kavanaugh
+    vote: concur
+    wrote_opinion: true
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: not_recorded
+dissents:
+  - author: ACT-samuel-a-alito
+    joined_by:
+      - ACT-clarence-thomas
+    key_quotes:
+      - Whatever one may think about the current administration’s enforcement of the immigration
+        laws or the way ICE has conducted its operations, the protection of federal officers from
+        potentially lethal attacks should not be thwarted.
+  - author: ACT-neil-m-gorsuch
+    key_quotes:
+      - This case touches on sensitive and gravely consequential questions concerning what roles the
+        National Guard and U. S. military may play in domestic law enforcement.
+sources:
+  - SRC-scotus-25a443-order
+notes: "The order is unsigned. The five justices not named as dissenting or concurring in the
+  judgment are recorded not_recorded because the order does not list them. Kavanaugh concurred in
+  the judgment on narrower grounds: \"it does not appear that the President has yet made the
+  statutorily required determination that he is 'unable' with the U.S. military, as distinct from
+  federal civilian law enforcement officers, to ensure the execution of federal law in Illinois.\"
+  The Ninth Circuit later cites this order as 146 S. Ct. 432 (2025) (per curiam). Not fetched: the
+  Supreme Court docket."
+verification:
+  status: draft

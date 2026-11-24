@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-dccir-26-5101-order-2026-04-11
+title: "National Trust for Historic Preservation v. National Park Service, No. 26-5101 (D.C. Cir. Apr. 11, 2026), per curiam order with Rao statement"
+url: "https://media.cadc.uscourts.gov/orders/docs/2026/04/26-5101LDSN2.pdf"
+source_type: court_opinion
+publisher: "U.S. Court of Appeals for the D.C. Circuit"
+published_on: 2026-04-11
+retrieved_on: 2026-11-19
+content_sha256: 65f63dce743c582983ef9dc6838ca3127beeea95370aa50ac2253042229c030c
+verification:
+  status: cited

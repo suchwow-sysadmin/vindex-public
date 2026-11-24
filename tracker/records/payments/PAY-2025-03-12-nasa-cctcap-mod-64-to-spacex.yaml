@@ -1,0 +1,15 @@
+kind: Payment
+id: PAY-2025-03-12-nasa-cctcap-mod-64-to-spacex
+payer: ACT-us-nasa
+payee: ACT-spacex
+amount: 102113802
+currency: USD
+date: 2025-03-12
+purpose: "NASA Commercial Crew Transportation Capability (CCtCap) contract NNK17MA01T, modification 64 (delivery order)"
+basis: official_disclosure
+sources:
+  - SRC-usaspending-spacex-top-transactions-2025-01-20-to-2025-05-28
+  - SRC-oge-foia-fy26-105-musk-spacex-release
+notes: "This is one contract action (modification or order) that is also counted inside the fiscal-year aggregate for NASA and SpaceX; do not add the two. Action date 2025-03-12, inside Musk's special Government employee service (2025-01-20 to 2025-05-28, ACT-elon-musk). Award ID NNK17MA01T, parent IDV NNK14MA74C, mod 64, awarding sub-agency NASA (SRC-usaspending-spacex-top-transactions-2025-01-20-to-2025-05-28). Not established: that Elon Musk participated in, advised on or influenced any of these awards, or whether any ethics waiver, recusal or screening arrangement for him existed. The one OGE FOIA release fetched that asked for exactly those documents (FY 26-105, released 2026-10-15) contains, in its 12 pages as read by VINDEX with OCR, only an April 17, 2025 OGE email forwarding a March 17, 2025 congressional letter, with the email body redacted as predecisional and deliberative; it contains no waiver, recusal or screening document. That is one release, not proof that none exists. Musk's dates of service as a special Government employee are in ACT-elon-musk (2025-01-20 to 2025-05-28). 18 U.S.C. § 208 is recorded as PROV-usc-18-208."
+verification:
+  status: draft

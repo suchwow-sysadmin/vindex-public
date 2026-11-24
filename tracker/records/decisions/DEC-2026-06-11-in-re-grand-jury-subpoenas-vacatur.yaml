@@ -1,0 +1,30 @@
+kind: Decision
+id: DEC-2026-06-11-in-re-grand-jury-subpoenas-vacatur
+court: district_court
+court_name: U.S. District Court for the District of Columbia
+case_name: In re Grand Jury Subpoenas & Board of Governors of the Federal Reserve System v. United States
+docket_number: 26-mc-12
+decision_date: "2026-06-11"
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: >-
+  In re Grand Jury Subpoenas, No. 26-mc-12 (JEB) (D.D.C. June 11, 2026) (Boasberg, C.J.)
+  (memorandum opinion, ECF 43)
+summary: >-
+  The Government's motion to vacate the March opinion denied: "Because the equities weigh
+  overwhelmingly against vacatur, the Court will not vacate its prior Opinion and Order." The
+  court's account of what the Government did: "Instead of appealing, the Government closed its
+  investigation."
+judges:
+  - ACT-james-e-boasberg
+sources:
+  - SRC-courtlistener-dcd-26-mc-12-opinion-2026-06-11
+notes: >-
+  The opinion quotes the U.S. Attorney's April 24, 2026 announcement closing the investigation (from
+  an X post that was not fetched): "Note well," she warned, "that I will not hesitate to restart a
+  criminal investigation should the facts warrant doing so." It also records that she declined, in a
+  May 3, 2026 CNN interview, to commit not to restart the investigation: "It depends on what he
+  finds." Follows DEC-2026-03-11-in-re-grand-jury-subpoenas-fed-reserve.
+verification:
+  status: draft

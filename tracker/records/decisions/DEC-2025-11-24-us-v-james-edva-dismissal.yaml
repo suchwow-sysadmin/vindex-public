@@ -1,0 +1,30 @@
+kind: Decision
+id: DEC-2025-11-24-us-v-james-edva-dismissal
+court: district_court
+court_name: >-
+  United States District Court for the Eastern District of Virginia, Norfolk Division (Senior Judge
+  Currie, of the District of South Carolina, sitting by designation)
+case_name: United States v. James
+docket_number: 2:25-cr-00122
+decision_date: "2025-11-24"
+docket_type: other
+order_type: dismissal
+reasoning_provided: true
+citation: >-
+  United States v. James, No. 2:25-cr-00122-JKW-DEM, ECF 140 (E.D. Va. Nov. 24, 2025) (opinion and order granting motion to dismiss indictment)
+summary: >-
+  "The appointment of Ms. Halligan as Interim U.S. Attorney violated 28 U.S.C. § 546 and the
+  Appointments Clause of the U.S. Constitution." The indictment was "dismissed without prejudice."
+judges:
+  - ACT-cameron-mcgowan-currie
+sources:
+  - SRC-courtlistener-vaed-25cr122-james-opinion-2025-11-24
+notes: >-
+  The court describes the charges as "bank fraud and making false statements to a financial institution"
+  and says the grand jury appeared on Oct. 9, 2025. Ms. James's separate motion for vindictive and selective
+  prosecution (ECF 53, filed Nov. 7, 2025) was not decided in this order. The order also says "Ms. James's
+  request for an injunction barring Ms. Halligan from participating in the prosecution of this case is denied
+  as moot." Press reports (not recorded as sources) say grand juries twice declined to re-indict her in
+  December 2025; no official record of that was located. Subsequent history of the appeal is a gap.
+verification:
+  status: draft

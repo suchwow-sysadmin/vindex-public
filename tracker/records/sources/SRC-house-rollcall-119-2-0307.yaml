@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-rollcall-119-2-0307
+title: "U.S. House of Representatives Roll Call 307, 119th Congress, 2nd Session: H.Con.Res. 93, Iran hostilities (Sept. 15, 2026)"
+url: https://clerk.house.gov/Votes/2026307
+source_type: government_publication
+publisher: Office of the Clerk, U.S. House of Representatives
+published_on: 2026-09-15
+retrieved_on: 2026-11-19
+content_sha256: c3ead9b98ccd80e57dc67940783165fb1a8f8da8715cfeb082821f9b0b6ad422
+verification:
+  status: cited

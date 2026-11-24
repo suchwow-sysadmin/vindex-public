@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-judiciary-hearing-page-2025-09-16
+title: Senate Judiciary Committee hearing page, Oversight of the Federal Bureau of Investigation (Sept. 16, 2025)
+url: https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-the-federal-bureau-of-investigation-09-16-2025
+source_type: government_publication
+publisher: U.S. Senate Committee on the Judiciary
+published_on: "2025-09-16"
+retrieved_on: "2026-11-19"
+content_sha256: 6f1513b47bda1ab6ba3afd7074274c6719241c8ec8449dd9471977c34aa45ea4
+verification:
+  status: cited

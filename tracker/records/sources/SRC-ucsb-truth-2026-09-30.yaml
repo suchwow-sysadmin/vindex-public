@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ucsb-truth-2026-09-30
+title: >-
+  Truth Social Posts of September 30, 2026 (The American Presidency Project archive)
+url: https://www.presidency.ucsb.edu/documents/truth-social-posts-september-30-2026
+source_type: government_publication
+publisher: The American Presidency Project, University of California, Santa Barbara
+published_on: "2026-09-30"
+retrieved_on: "2026-11-19"
+content_sha256: 9c603d6b9d3f43ee14f08e52308d6122edd209b42e2c8499c5c83ec62819f76f
+verification:
+  status: cited

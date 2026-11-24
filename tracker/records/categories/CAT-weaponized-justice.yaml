@@ -1,0 +1,13 @@
+kind: Category
+id: CAT-weaponized-justice
+title: Weaponized Justice
+focus: Using DOJ and FBI against the President's opponents, and purging those who investigated him
+description: >-
+  Prosecutions and investigations of the President's critics and opponents; dismissals of cases against
+  allies; and the removal of prosecutors, agents and officials who worked on investigations of the
+  President or of January 6. Each record rests on official records (indictments, court rulings,
+  termination letters as filed in court, inspector-general findings, DOJ statements) and states the
+  government's stated reason in its own words.
+verification:
+  status: draft
+  notes: Created 2026-11-19 at the maintainer's direction.

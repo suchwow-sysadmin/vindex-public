@@ -1,0 +1,15 @@
+kind: Loophole
+id: LOOP-special-government-employee
+title: Special Government Employee
+loophole_type: statutory
+basis: 18 U.S.C. §202
+exploitation_pattern: Stretched to cover operational roles (DOGE)
+provisions:
+  - PROV-usc-18-202
+categories:
+  - CAT-unelected-authority
+fix_difficulty: legislation
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

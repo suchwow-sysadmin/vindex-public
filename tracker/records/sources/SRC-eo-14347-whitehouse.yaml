@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-eo-14347-whitehouse
+title: Executive Order 14347, Restoring the United States Department of War (whitehouse.gov, Sept.
+  5, 2025)
+url: https://www.whitehouse.gov/presidential-actions/2025/09/restoring-the-united-states-department-of-war/
+source_type: government_publication
+publisher: The White House
+published_on: 2025-09-05
+retrieved_on: 2026-11-19
+content_sha256: b98c76bc1effa18f3f0311454075e41728c20f9e2af64434b2d9c6b0e217e632
+verification:
+  status: cited

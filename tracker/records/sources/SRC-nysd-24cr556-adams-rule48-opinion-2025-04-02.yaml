@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-nysd-24cr556-adams-rule48-opinion-2025-04-02
+title: United States v. Adams, No. 24-CR-556 (S.D.N.Y. Apr. 2, 2025), Opinion and Order on Rule 48(a) motion (ECF 177)
+url: https://www.nysd.uscourts.gov/sites/default/files/2025-04/24cr556%20Rule%2048%20Opinion%20and%20Order%20-%20Docketed%204.2.25.pdf
+source_type: court_opinion
+publisher: U.S. District Court, S.D.N.Y.
+published_on: "2025-04-02"
+retrieved_on: "2026-11-19"
+content_sha256: 445cb7df57dab6c4bb92742a0093e9f682d46d5a57ae7342b217ab2f30abda15
+verification:
+  status: cited

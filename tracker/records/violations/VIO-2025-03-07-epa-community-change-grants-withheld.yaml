@@ -1,0 +1,44 @@
+kind: Violation
+id: VIO-2025-03-07-epa-community-change-grants-withheld
+title: EPA paused payments and terminated Community Change Grants without a special message, which GAO found violated the Impoundment Control Act
+date_occurred: 2025-03-07
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  GAO found EPA withheld funds from expenditure for the Community Change Grants Program after
+  deciding to terminate it, and withheld funds from obligation by terminating the grants,
+  without submitting a special message to Congress.
+description: >-
+  GAO conclusion (B-337485, 2026-10-07): "We find that EPA violated the ICA when the agency,
+  without submitting a special message to Congress: (1) withheld funds from expenditure for
+  the CCG Program after deciding to terminate the program; and (2) withheld funds from
+  obligation by terminating the CCGs." The date is when payments were paused (on or about
+  March 7, 2025); GAO says EPA decided to terminate the program in February 2025.
+actors:
+  - actor: ACT-lee-zeldin
+    role: primary
+defense_claimed: >-
+  EPA told GAO that although the funds were initially available for new obligations, “those
+  funds were rescinded by OBBBA on July 4, 2025, and were no longer available for obligation,”
+  and that it had been working “on plans to fulfill statutory requirements and spend these
+  funds as directed by law.” An August 22, 2025 EPA letter said the terminated grants were
+  “inconsistent with, and no longer effectuates, Agency priorities.” GAO did not opine on the
+  status of funds after the rescission, which is in active litigation.
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+legal_status: found_by_official_body
+finding_source: SRC-gao-b-337485
+status: contested
+sources:
+  - SRC-gao-b-337485
+notes: >-
+  Draft written 2026-11-19 from the fetched, hashed GAO decision. GAO's finding is an
+  official-body finding, not a court ruling; the GAO decision itself says the burden to
+  justify withholdings rests with the executive branch where it so states. Department heads
+  are linked as the officials responsible for the department; GAO attributes the act to the
+  agency and does not name the individual.
+verification:
+  status: draft

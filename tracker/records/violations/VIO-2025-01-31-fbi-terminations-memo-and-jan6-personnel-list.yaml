@@ -1,0 +1,68 @@
+kind: Violation
+id: VIO-2025-01-31-fbi-terminations-memo-and-jan6-personnel-list
+title: >-
+  The Acting Deputy Attorney General's Jan. 31, 2025 "Terminations" memo ordering eight FBI employees fired and demanding a list of all
+  FBI personnel who worked on January 6 investigations (alleged in pending suits)
+date_occurred: "2025-01-31"
+branch: executive
+category: CAT-weaponized-justice
+subcategory: Removal of FBI officials; demand for lists of agents who worked January 6 cases
+severity: high
+summary: >-
+  The memo, as described by the D.D.C., "ordering the Acting Director of the FBI to fire eight named FBI employees" and directed him to
+  "identify to the Office of the Deputy Attorney General ... all current and former FBI personnel assigned at any time to
+  investigations and/or prosecutions relating to (1) events that occurred at or near the United States Capitol on
+  January 6, 2021; and (2) United States v. Haniyeh, et al., 24 Mag. 438 (S.D.N.Y.)." Plaintiffs allege both were unlawful. No court has ruled on
+  the lawfulness of the memo in the sources reviewed.
+description: >-
+  The court, drawing on the plaintiffs' pleadings and the memo (ECF 25-5), says the memo "(quoting an Executive Order
+  titled 'Ending the Weaponization of the Federal Government') stated that the prior administration had engaged in a
+  'systemic campaign against its perceived political opponents,'" that the FBI "actively participated in what President
+  Trump appropriately described as 'a grave national injustice'" regarding January 6, and that the Acting Deputy AG
+  "d[id] not believe that the current leadership of the Justice Department can trust these FBI employees to assist in
+  implementing the President's agenda faithfully." For each listed employee the memo required "the current title,
+  office to which the person is assigned, role in the investigation or prosecution, and date of last activity," after which
+  "the Office of the Deputy Attorney General will commence a review process to determine whether any additional
+  personnel actions are necessary." On Feb. 2, 2025 certain agents were ordered to answer a questionnaire on their
+  January 6 work (13 questions) by 3:00 p.m. the next day. The Feb. 4 suits by FBI agents and the FBI Agents Association sought to bar
+  disclosure of agents' names. Separately, the Driscoll complaint (Sept. 10, 2025) alleges that Bove told the acting FBI
+  leadership on Jan. 29 to provide a list of January 6 personnel, that the list delivered Feb. 3 "included approximately
+  6,000 employees" identified by employee ID rather than name, and that Bove said creating "panic and anxiety in the
+  workforce 'was the intent.'" Those are the plaintiffs' allegations, not findings. The Senate Judiciary Democrats' Feb. 4, 2025
+  letter states that on Jan. 31 Bove "removed all six FBI Executive Assistant Directors (EADs), including the EADs who
+  oversee the National Security Branch, the Intelligence Branch, and the Criminal, Cyber, Response, and Services
+  Branch" (see VIO-2025-01-31-fbi-cyber-leadership-removals-and-patel-testimony).
+actors:
+  - actor: ACT-emil-bove
+    role: primary
+  - actor: ACT-brian-driscoll
+    role: target
+defense_claimed: >-
+  In the memo, as quoted by the court: Bove "deem[ed] these terminations necessary, pursuant to President Trump's January 20,
+  2025 Executive Order entitled, 'Ending The Weaponization Of The Federal Government.'" His Feb. 5, 2025 email to all FBI
+  personnel, as quoted by the court: "The purpose of the requests was to permit the Justice Department to conduct a
+  review of those particular agents' conduct pursuant to President Trump's Executive Order concerning weaponization in
+  the prior administration. FBI acting leadership refused to comply. That insubordination necessitated, among other things, the directive in my January
+  31, 2025 memo to identify all agents assigned to investigations relating to January 6, 2021."
+provisions:
+  - PROV-const-amend5-due-process
+decisions:
+  - DEC-2025-03-22-does-v-doj-ddc-discovery-order
+legal_status: alleged
+status: contested
+sources:
+  - SRC-govinfo-dcd-25cv325-doe-opinion-2025-03-22
+  - SRC-courtlistener-ddc-25cv3109-driscoll-complaint-2025-09-10
+  - SRC-senate-judiciary-durbin-letter-2025-02-04
+notes: >-
+  Draft written 2026-11-19. The court's order is a discovery order and does not decide lawfulness; the court describes
+  the memo's contents from the plaintiffs' attachments, so the memo itself (ECF 25-5) was not fetched. The Fifth
+  Amendment link reflects the claims pleaded in the Driscoll complaint (due process; also First Amendment and
+  statutory removal claims under 5 U.S.C. §§ 3151, 7543 per that docket's public summary, not fetched), not a
+  finding. The eight employees are not named here: the court's description does not name them, and the group is recorded
+  without names. Fired former acting-leadership plaintiffs are named only in the complaint caption (Driscoll v. Patel).
+  Status of the disclosure of names: a Reuters report of a court-approved agreement not to release names until late March 2025 was
+  seen but is not recorded as a source. Rulings after Mar. 22, 2025 in Does 1-9 v. DOJ and rulings in Driscoll v. Patel (Judge Cobb) were not located;
+  that is a gap.
+verification:
+  status: draft

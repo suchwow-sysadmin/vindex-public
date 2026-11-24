@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-clarence-thomas
+name: Clarence Thomas
+actor_type: person
+offices:
+  - title: Associate Justice
+    body: Supreme Court of the United States
+    branch: judicial
+    start: 1991-10-23
+sources:
+  - SRC-scotus-current-members
+verification:
+  status: draft

@@ -1,0 +1,7 @@
+kind: Category
+id: CAT-shadow-docket
+title: Shadow Docket Abuse
+focus: Emergency rulings without briefing
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed.

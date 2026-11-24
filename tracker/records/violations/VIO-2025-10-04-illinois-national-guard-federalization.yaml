@@ -1,0 +1,51 @@
+kind: Violation
+id: VIO-2025-10-04-illinois-national-guard-federalization
+title: National Guard federalized for deployment in Illinois on October 4, 2025; Seventh Circuit and
+  Supreme Court declined to let the deployment proceed at the preliminary stage
+date_occurred: 2025-10-04
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: "On October 4, 2025 the President invoked 10 U.S.C. § 12406 to federalize and deploy
+  National Guard members in Illinois over the Governor's objection. The Seventh Circuit held on
+  October 16 that \"the facts do not justify the President's actions in Illinois under § 12406, even
+  giving substantial deference to his assertions.\" On December 23, 2025 the Supreme Court denied
+  the Government's stay application: \"At this preliminary stage, the Government has failed to
+  identify a source of authority that would allow the military to execute the laws in Illinois.\"
+  Both rulings are preliminary; no final judgment appears in the sources reviewed."
+description: "The Seventh Circuit: \"On October 4, 2025, President Donald Trump invoked his
+  authority under 10 U.S.C. § 12406 to federalize and deploy members of the National Guard within
+  Illinois, over the objection of the state's Governor. He asserted that deploying the Guard in the
+  state was necessary to quell violent assaults against federal immigration agents and property.\"
+  The Supreme Court (unsigned order): \"We conclude that the term 'regular forces' in §12406(3)
+  likely refers to the regular forces of the United States military.\" Three justices dissented in
+  writing (Alito, joined by Thomas; Gorsuch) and Justice Kavanaugh concurred in the judgment on
+  narrower grounds."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+defense_claimed: "The Seventh Circuit records the administration's position that the deployment
+  \"was necessary to quell violent assaults against federal immigration agents and property.\" The
+  Supreme Court order records: the Government \"argues that the term refers to civilian law
+  enforcement officers, such as those employed by Immigration and Customs Enforcement or the Federal
+  Protective Service.\" Justice Alito, dissenting: \"the protection of federal officers from
+  potentially lethal attacks should not be thwarted.\""
+provisions:
+  - PROV-usc-10-12406
+  - PROV-usc-18-1385
+legal_status: contested
+status: contested
+sources:
+  - SRC-ca7-illinois-2025-10-16-opinion
+  - SRC-scotus-25a443-order
+decisions:
+  - DEC-2025-10-16-illinois-v-trump-ca7
+  - DEC-2025-12-23-trump-v-illinois-stay
+notes: Draft written 2026-11-19. legal_status is contested, not found_by_court, because the rulings
+  are stay-stage and use "likely" and "at this preliminary stage." The Posse Comitatus Act is listed
+  because the Supreme Court analyzed § 12406(3) through it, not because a court held it violated in
+  Illinois. The district court opinion (N.D. Ill., Judge Perry, No. 1:25-cv-12174) was not retrieved
+  as readable text. No source here says whether the Guard remained federalized after the stay
+  denial.
+verification:
+  status: draft

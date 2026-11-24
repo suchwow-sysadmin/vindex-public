@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-nm-v-musk-opinion-2025-02-18
+title: "Memorandum Opinion and Order denying TRO, New Mexico v. Musk, No. 25-cv-429 (D.D.C. Feb. 18, 2025)"
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.277463/gov.uscourts.dcd.277463.29.0.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Columbia (copy via CourtListener RECAP)
+published_on: 2025-02-18
+retrieved_on: 2026-11-19
+content_sha256: f91bc60a699d51501a3915ad4610303bcece07b25c52540084f5657a63acf81b
+verification:
+  status: cited

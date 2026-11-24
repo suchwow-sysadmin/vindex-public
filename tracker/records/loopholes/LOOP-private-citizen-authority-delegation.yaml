@@ -1,0 +1,12 @@
+kind: Loophole
+id: LOOP-private-citizen-authority-delegation
+title: Private Citizen Authority Delegation
+loophole_type: norm
+basis: Discovered in DOGE/Musk context
+exploitation_pattern: No law prohibits delegating executive power to unelected private citizens
+categories:
+  - CAT-unelected-authority
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

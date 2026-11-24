@@ -1,0 +1,33 @@
+kind: Decision
+id: DEC-2025-09-03-avac-v-state-ddc
+court: district_court
+court_name: U.S. District Court for the District of Columbia
+case_name: AIDS Vaccine Advocacy Coalition v. United States Department of State; Global Health Council v. Trump
+docket_number: 1:25-cv-00400 and 1:25-cv-00402
+decision_date: 2025-09-03
+docket_type: preliminary_injunction
+order_type: injunction
+reasoning_provided: true
+citation: Nos. 25-cv-00400 and 25-cv-00402 (AHA) (D.D.C. Sept. 3, 2025), Memorandum Opinion and Order
+summary: >-
+  Judge Ali granted the AIDS Vaccine Plaintiffs' motion for a preliminary injunction and granted in
+  part the Global Health Plaintiffs' motion. He enjoined the agency defendants (all except the
+  President) "to make available for obligation and obligate, by September 30, 2025, for the uses and
+  purposes specified by Congress" expiring foreign-assistance funds, unless Congress rescinds them by
+  enacted legislation. On the Impoundment Control Act he wrote: "unless and until Congress votes to
+  rescind the budget authority, the funds appropriated 'shall be made available for obligation.'"
+judges:
+  - ACT-amir-h-ali
+sources:
+  - SRC-ddc-2025-09-03-avac-global-health-opinion
+notes: >-
+  A preliminary ruling, based on likelihood of success, not a final judgment. The court records the
+  Government's position that its agencies would "respect the special message by withholding the funds
+  from obligation and otherwise refraining from taking steps to obligate funds proposed for
+  rescission," and that "they openly state that they have no intention to spend a substantial portion of
+  the appropriated funds and intend to let them expire." The Supreme Court stayed this injunction as to
+  the funds covered by the special message on Sept. 26, 2025 (DEC-2025-09-26-state-v-avac). The
+  opinion's treatment of the D.C. Circuit's earlier decision is described from the opinion itself;
+  the court's earlier orders (Feb. 13 TRO, Feb. 25 and Mar. 10, 2025) were not fetched.
+verification:
+  status: draft

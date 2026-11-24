@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-40-8722
+title: "40 U.S.C. § 8722 (Legal Information Institute)"
+url: "https://www.law.cornell.edu/uscode/text/40/8722"
+source_type: primary_law
+publisher: Cornell Legal Information Institute
+retrieved_on: 2026-11-19
+content_sha256: ef77a980cc5da2087020e163a28e01ee82bd24d1bc05b7440d08e76f3ce3367b
+verification:
+  status: cited

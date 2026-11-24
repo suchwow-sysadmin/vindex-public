@@ -1,0 +1,32 @@
+kind: Decision
+id: DEC-2025-04-06-abrego-garcia-ddmd-preliminary-injunction
+court: district_court
+court_name: U.S. District Court for the District of Maryland
+case_name: Abrego Garcia v. Noem
+docket_number: 8:25-cv-00951-PX
+decision_date: 2025-04-06
+docket_type: preliminary_injunction
+order_type: injunction
+reasoning_provided: true
+citation: No. 8:25-cv-00951-PX, ECF No. 31 (D. Md. Apr. 6, 2025)
+summary: "Memorandum Opinion supporting the April 4, 2025 order that the Government facilitate and
+  effectuate the plaintiff's return. On the removal: \"the record plainly reflects that Defendants'
+  forced migration to El Salvador violates Section 1231(b)(3)(A). He is guaranteed success on the
+  merits of Count I.\" On the Government's concession at the April 4 hearing: \"We concede he should
+  not have been removed to El Salvador.\" On the facts: \"Defendants seized Abrego Garcia without
+  any lawful authority; held him in three separate domestic detention centers without legal basis;
+  failed to present him to any immigration judge or officer; and forcibly transported him to El
+  Salvador in direct contravention of the INA.\" On process: \"nothing in the record suggests that
+  Abrego Garcia received any process at all. Accordingly, he is likely to succeed on the merits of
+  Count II.\""
+judges:
+  - ACT-paula-xinis
+sources:
+  - SRC-ddmd-abrego-opinion-2025-04-06
+notes: A preliminary-injunction opinion, so the statements are findings at that stage, made largely
+  on the Government's concessions. The April 4 order itself was not fetched; the Supreme Court
+  quotes it ("facilitate and effectuate the return") in DEC-2025-04-10-noem-v-abrego-garcia. The
+  Supreme Court on April 10 left the order in place except for its deadline and the word
+  "effectuate." The plaintiff's name is the caption's.
+verification:
+  status: draft

@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-scotus-current-members
+title: Members of the Supreme Court of the United States (Justices 1789 to Present)
+url: https://www.supremecourt.gov/about/members_text.aspx
+source_type: government_publication
+publisher: Supreme Court of the United States
+retrieved_on: 2026-11-18
+content_sha256: 2ac2684db473e2cb045cf26303d44ee8b612c9934023d71ee90f956125eee8d0
+verification:
+  status: cited

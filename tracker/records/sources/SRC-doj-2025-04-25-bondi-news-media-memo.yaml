@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-doj-2025-04-25-bondi-news-media-memo
+title: Attorney General Memorandum, Updated Policy Regarding Obtaining Information From, or Records of, Members of the News Media (Apr. 25, 2025)
+url: https://www.justice.gov/oip/media/1399681/dl?inline
+source_type: government_publication
+publisher: U.S. Department of Justice, Office of Information Policy
+published_on: 2025-04-25
+retrieved_on: 2026-11-19
+content_sha256: be8b0dc88fd3cb77dfd9f949342f92bcbde422ea409fc0955ae5f993c5b80c02
+verification:
+  status: cited

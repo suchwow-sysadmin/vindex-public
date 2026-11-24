@@ -1,0 +1,69 @@
+kind: Violation
+id: VIO-2025-02-07-special-counsel-dellinger-removal
+title: >-
+  The Special Counsel of the Office of Special Counsel was removed on February 7, 2025 with no
+  stated cause
+date_occurred: "2025-02-07"
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: >-
+  The Special Counsel can be removed by the President "only for inefficiency, neglect of duty, or
+  malfeasance in office" (5 U.S.C. 1211(b)). The White House emailed Special Counsel Dellinger on
+  Feb. 7, 2025: "On behalf of President Donald J. Trump, I am writing to inform you that your
+  position as Special Counsel of the US Office of Special Counsel is terminated, effective
+  immediately." Judge Amy Berman Jackson entered judgment for him on Mar. 1, 2025; that decision was
+  later vacated as moot, so no court finding is currently in force. The government says the removal
+  protection is unconstitutional.
+description: >-
+  The district court wrote: "There is no dispute that the statute establishing the Office of Special
+  Counsel provides that the Special Counsel may be removed by the President only for inefficiency,
+  neglect of duty, or malfeasance in office, and that the curt email from the White House informing
+  the Special Counsel that he was terminated contained no reasons whatsoever." and "The Court will
+  grant plaintiff’s motion and enter judgment in his favor." The D.C. Circuit panel dismissed the
+  government's appeal of the TRO on Feb. 15, 2025 (Katsas, J., dissenting). On Feb. 21, 2025 the
+  Supreme Court held the government's application "in abeyance until February 26, when the TRO is
+  set to expire," with Gorsuch, joined by Alito, dissenting. The Storch opinion later cites the Mar.
+  1 decision as "Dellinger v. Bessent, 766 F. Supp. 3d 57 (D.D.C. 2025), vacated as moot by 768 F.
+  Supp. 3d 33 (D.D.C. 2025)".
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-sergio-gor
+    role: enabling
+  - actor: ACT-hampton-dellinger
+    role: target
+defense_claimed: >-
+  From the government's application to the Supreme Court: "Thus, when President Trump, on February
+  7, 2025, removed respondent Hampton Dellinger as the single head of the Office of Special Counsel,
+  he engaged in an uncontroversial exercise of his Article II powers." And: "Since the Carter
+  Administration, the Executive Branch has repeatedly expressed the view that tenure protections for
+  the head of the Office of Special Counsel in 5 U.S.C. 1211(b) violate the Constitution."
+provisions:
+  - PROV-usc-5-1211
+  - PROV-case-humphreys-executor
+decisions:
+  - DEC-2025-02-15-dellinger-v-bessent-dc-cir
+  - DEC-2025-02-21-bessent-v-dellinger
+  - DEC-2025-03-01-dellinger-v-bessent-ddc
+legal_status: contested
+status: contested
+sources:
+  - SRC-govinfo-dcd-25-385-opinion
+  - SRC-scotus-24a790-application
+  - SRC-scotus-24a790-order
+  - SRC-scotus-24a790-appendix
+  - SRC-govinfo-dcd-25-415-opinion
+  - SRC-lii-usc-5-1211
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. History for the reader: the district
+  court found the removal unlawful on Mar. 1, 2025 (a merits judgment after consolidating the
+  preliminary-injunction motion with the merits), but the Storch opinion says that decision was
+  "vacated as moot"; the vacatur order was not fetched and why it was moot is a gap. legal_status is
+  therefore contested, not found_by_court. The D.C. Circuit's Mar. 10, 2025 decision (cited in
+  Storch as 2025 WL 887518) was not fetched. After Trump v. Slaughter overruled Humphrey's Executor
+  to the extent anything was left of it, whether the Special Counsel's protection survives is not
+  decided in any source here. The Special Counsel is recorded as an office-holder in
+  ACT-hampton-dellinger.
+verification:
+  status: draft

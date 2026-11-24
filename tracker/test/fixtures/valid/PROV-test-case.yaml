@@ -1,0 +1,7 @@
+kind: Provision
+id: PROV-test-case
+title: Fictional precedent
+provision_type: case
+citation: "Example v. Sample, 999 U.S. 1 (1999)"
+bluebook: { case_name: Example v. Sample, volume: 999, reporter: U.S., page: 1, year: 1999 }
+verification: { status: draft }

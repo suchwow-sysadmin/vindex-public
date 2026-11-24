@@ -1,0 +1,9 @@
+kind: Source
+id: SRC-npr-2026-01-03-venezuela-republicans
+title: NPR report on congressional reaction to the Venezuela strikes
+url: https://www.npr.org/2026/01/03/g-s1-104407/top-republicans-back-trump-venezuela
+source_type: news
+publisher: NPR
+published_on: 2026-01-03
+verification:
+  status: draft

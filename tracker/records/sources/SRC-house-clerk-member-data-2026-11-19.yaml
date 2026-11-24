@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-clerk-member-data-2026-11-19
+title: Member Data, 119th Congress (Office of the Clerk)
+url: https://clerk.house.gov/xml/lists/MemberData.xml
+source_type: government_publication
+publisher: Office of the Clerk, U.S. House of Representatives
+published_on: 2026-11-03
+retrieved_on: 2026-11-19
+content_sha256: 84458803178118dd612e41ff119daf2976e59d9f96780d8c794eba52d717711d
+verification:
+  status: cited

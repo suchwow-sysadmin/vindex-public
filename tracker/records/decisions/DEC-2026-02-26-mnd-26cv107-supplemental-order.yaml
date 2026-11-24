@@ -1,0 +1,33 @@
+kind: Decision
+id: DEC-2026-02-26-mnd-26cv107-supplemental-order
+court: district_court
+court_name: U.S. District Court for the District of Minnesota
+case_name: Juan T.R. v. Noem
+docket_number: 26-cv-0107 (PJS/DLM)
+decision_date: 2026-02-26
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: No. 26-cv-0107 (PJS/DLM), ECF No. 12 (D. Minn. Feb. 26, 2026)
+summary: "Supplemental order after the U.S. Attorney disputed the January 28 count. The court
+  re-checked its appendix: \"the bottom line is that ICE violated 97 orders in 66 of the cases
+  referred to in the January 28 order.\" It added a second appendix: \"Appendix B documents 113
+  additional orders that ICE has violated in 77 additional cases—again, above and beyond the 97
+  orders that ICE violated in the 66 cases identified in Appendix A.\" The U.S. Attorney's position,
+  as the order quotes his February 9 email: the January 28 order's information was \"far beyond the
+  pale of accuracy.\" The court's response: \"If anything is 'beyond the pale,' it is ICE's
+  continued violation of the orders of this Court.\" It warned: \"This Court will continue to do
+  whatever is required to protect the rule of law, including, if necessary, moving to the use of
+  criminal contempt.\""
+judges:
+  - ACT-patrick-j-schiltz
+sources:
+  - SRC-mnd-26cv107-order-2026-02-26
+notes: The two appendices were not reviewed; counts are as the order states them. The order says
+  "Increasingly, this Court has had to resort to using the threat of civil contempt to force ICE to
+  comply with orders" and that it is "not aware of another occasion in the history of the United
+  States in which a federal court has had to threaten contempt—again and again and again—to force
+  the United States government to comply with court orders." Those are the judge's statements. No
+  contempt finding against an individual official appears in the order.
+verification:
+  status: draft

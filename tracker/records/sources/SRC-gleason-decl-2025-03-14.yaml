@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gleason-decl-2025-03-14
+title: "Declaration of Amy Gleason, CREW v. U.S. DOGE Service, No. 1:25-cv-511 (D.D.C.), ECF 20-2"
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.277646/gov.uscourts.dcd.277646.20.2_1.pdf
+source_type: court_filing
+publisher: U.S. District Court for the District of Columbia (copy via CourtListener RECAP)
+published_on: 2025-03-14
+retrieved_on: 2026-11-19
+content_sha256: 9377e882bd964f356df8a437f6428eb2f9d59fa0c7af76d937ab95a677d1de40
+verification:
+  status: cited

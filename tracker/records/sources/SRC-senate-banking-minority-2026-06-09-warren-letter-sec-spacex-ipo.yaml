@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-banking-minority-2026-06-09-warren-letter-sec-spacex-ipo
+title: "Letter from Sen. Elizabeth Warren, Ranking Member, Senate Banking Committee, to SEC Chair Paul Atkins on the SpaceX initial public offering, June 9, 2026"
+url: https://www.banking.senate.gov/imo/media/doc/2026.06.09%20FINAL%20Letter%20to%20SEC%20re%20SpaceX%20IPO%20v3.pdf
+source_type: government_publication
+publisher: "U.S. Senate Committee on Banking, Housing, and Urban Affairs (minority)"
+published_on: 2026-06-09
+retrieved_on: 2026-11-19
+content_sha256: 7591992e4987ea27e074656b05c2e3c696dba0fb89757e97d9e4fc3f573055c2
+verification:
+  status: cited

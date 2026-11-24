@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337485
+title: 'GAO B-337485, U.S. Environmental Protection Agency—Application of Impoundment Control Act to the Administration of Community Change Grants (decision of 2026-10-07)'
+url: https://www.gao.gov/assets/900/890759.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2026-10-07
+retrieved_on: 2026-11-19
+content_sha256: 89895f01f7d03904b04d45cfce677e1116714adfd84cd3cf99c0e4a1ede38545
+verification:
+  status: cited

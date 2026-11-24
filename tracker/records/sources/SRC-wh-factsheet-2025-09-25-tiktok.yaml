@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-wh-factsheet-2025-09-25-tiktok
+title: >-
+  Fact Sheet: President Donald J. Trump Saves TikTok While Protecting National Security (Sept. 25,
+  2025)
+url: https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-saves-tiktok-while-protecting-national-security/
+source_type: government_publication
+publisher: >-
+  The White House
+published_on: 2025-09-25
+retrieved_on: 2026-11-19
+content_sha256: 65d21f4dd7e3f9ccec9fd84d04bedf371274e2524bc71ee338fe2d567985e0ab
+verification:
+  status: draft

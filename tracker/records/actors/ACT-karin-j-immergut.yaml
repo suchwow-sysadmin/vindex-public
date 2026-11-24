@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-karin-j-immergut
+name: Karin J. Immergut
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: United States District Court for the District of Oregon
+    branch: judicial
+sources:
+  - SRC-dor-oregon-2025-11-07-findings
+notes: Named as a judge in the opinion cited. Listed as a judge on decision records only.
+verification:
+  status: draft

@@ -1,0 +1,7 @@
+kind: Category
+id: CAT-emoluments
+title: Emoluments Clause
+focus: Foreign payments, business dealings
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed.

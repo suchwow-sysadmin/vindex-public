@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-house-doc-119-124
+title: "H.R. Doc. No. 119-124, presidential report to Congress on the Venezuela operation"
+url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc124/pdf/CDOC-119hdoc124.pdf
+source_type: government_publication
+publisher: U.S. Government Publishing Office
+retrieved_on: 2026-11-18
+content_sha256: 87d6cfb4afd7daa7c9d2ad2a501791d1c0cb13c3708f1976e3f9ff320cdd9be4
+verification:
+  status: cited

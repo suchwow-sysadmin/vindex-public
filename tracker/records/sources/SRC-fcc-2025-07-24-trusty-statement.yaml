@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-fcc-2025-07-24-trusty-statement
+title: >-
+  Statement of Commissioner Trusty on FCC approval of merger between Skydance Media and Paramount
+  Global (July 24, 2025)
+url: https://docs.fcc.gov/public/attachments/DOC-413227A1.pdf
+source_type: government_publication
+publisher: >-
+  Federal Communications Commission
+published_on: 2025-07-24
+retrieved_on: 2026-11-19
+content_sha256: 427b4f471805d410c9e6d6481ab3d0c4009d74add842d522989ca05f047acc55
+verification:
+  status: draft

@@ -1,0 +1,21 @@
+kind: Actor
+id: ACT-us-doge-service
+name: United States DOGE Service (USDS)
+actor_type: institution
+offices:
+  - title: United States DOGE Service
+    body: Executive Office of the President
+    branch: executive
+    start: 2025-01-20
+sources:
+  - SRC-eo-14158
+notes: 'EO 14158 sec. 3(a) renamed the United States Digital Service as the United States DOGE Service
+  and placed it in the Executive Office of the President. Its Administrator reports to the White House
+  Chief of Staff (sec. 3(b)). Sec. 3(c) directs every agency head to set up a DOGE Team of at least four,
+  which may include Special Government Employees. Sec. 4(b) orders agencies to give USDS "full and
+  prompt access to all unclassified agency records, software systems, and IT systems." Named
+  personnel: Amy Gleason (Administrator since 2025-02-18, by her sworn declaration) and
+  ACT-elon-musk (Senior Advisor to the President in the White House Office, which the government says
+  is separate from USDS). Team leads are added once each is sourced.'
+verification:
+  status: draft

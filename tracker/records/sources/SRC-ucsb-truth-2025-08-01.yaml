@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ucsb-truth-2025-08-01
+title: >-
+  Truth Social Posts of August 1, 2025 (The American Presidency Project archive)
+url: https://www.presidency.ucsb.edu/documents/truth-social-posts-august-1-2025
+source_type: government_publication
+publisher: The American Presidency Project, University of California, Santa Barbara
+published_on: "2025-08-01"
+retrieved_on: "2026-11-19"
+content_sha256: 01dd4a0e0234a8de2f2605f74727a24218983e79c28dff5a7ebc9e27182654d1
+verification:
+  status: cited

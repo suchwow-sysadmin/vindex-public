@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-brett-m-kavanaugh
+name: Brett M. Kavanaugh
+actor_type: person
+offices:
+  - title: Associate Justice
+    body: Supreme Court of the United States
+    branch: judicial
+    start: 2018-10-06
+sources:
+  - SRC-scotus-current-members
+verification:
+  status: draft

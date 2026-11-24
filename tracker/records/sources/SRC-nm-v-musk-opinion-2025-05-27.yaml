@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-nm-v-musk-opinion-2025-05-27
+title: "Memorandum Opinion on motion to dismiss, New Mexico v. Musk, No. 25-cv-429 (D.D.C. May 27, 2025)"
+url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00429/pdf/USCOURTS-dcd-1_25-cv-00429-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-05-27
+retrieved_on: 2026-11-19
+content_sha256: f1fef66f777b6010c4c09265da7ede9babd3407238aa30ad53bc57560e7d3abe
+verification:
+  status: cited

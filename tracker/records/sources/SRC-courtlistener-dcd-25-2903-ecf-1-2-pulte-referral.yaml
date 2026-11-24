@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-courtlistener-dcd-25-2903-ecf-1-2-pulte-referral
+title: >-
+  Cook v. Trump, No. 25-cv-2903, ECF 1-2 (Exhibit A to the complaint: FHFA Director Pulte criminal referral letter, Aug. 15, 2025)
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284270/gov.uscourts.dcd.284270.1.2_4.pdf
+source_type: court_filing
+publisher: U.S. District Court for the District of Columbia, via CourtListener
+published_on: "2025-08-28"
+retrieved_on: "2026-11-19"
+content_sha256: 3e8e59f28f1770707da33eb8ef5a4ca9cd39ae939a7ea4ac288892198c0c42a0
+verification:
+  status: cited

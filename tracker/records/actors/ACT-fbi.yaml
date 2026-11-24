@@ -1,0 +1,10 @@
+kind: Actor
+id: ACT-fbi
+name: Federal Bureau of Investigation
+actor_type: institution
+sources:
+  - SRC-govinfo-plaw-119-38
+notes: >-
+  Named in sec. 2(a) of the Act as part of the Department of Justice whose records are covered. Joint author with DOJ of the July 2025 memorandum (SRC-doj-fbi-2025-07-epstein-memo).
+verification:
+  status: draft

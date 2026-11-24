@@ -1,0 +1,19 @@
+kind: Actor
+id: ACT-william-j-pulte
+name: William J. Pulte
+actor_type: person
+offices:
+  - title: Director
+    body: Federal Housing Finance Agency
+    branch: executive
+sources:
+  - SRC-courtlistener-dcd-25-2903-ecf-1-2-pulte-referral
+  - SRC-scotus-25a312-opinion
+notes: >-
+  Office as stated in the August 15, 2025 referral letter (SRC-courtlistener-dcd-25-2903-ecf-1-2-pulte-referral:
+  "Director of the U.S. Federal Housing Finance Agency") and in the Supreme Court's opinion in
+  Trump v. Cook. Start date not stated in either. The March 11, 2026 grand-jury opinion also
+  describes a July 2, 2025 post by him asking Congress to investigate Powell
+  (SRC-courtlistener-dcd-26-mc-12-opinion-2026-03-11); the post itself was not fetched.
+verification:
+  status: draft

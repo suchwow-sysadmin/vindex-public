@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-doj-pr-2025-09-25-comey-indictment-statements
+title: DOJ press release, Attorney General Bondi, Director Patel Statements Regarding Indictment of Former FBI Director James Comey (Sept. 25, 2025)
+url: https://www.justice.gov/opa/pr/attorney-general-bondi-director-patel-statements-regarding-indictment-former-fbi-director
+source_type: government_publication
+publisher: U.S. Department of Justice, Office of Public Affairs
+published_on: "2025-09-25"
+retrieved_on: "2026-11-19"
+content_sha256: 81a5e309debae30521de854368119614c64dc65ce1aeaac89faa522f103984aa
+verification:
+  status: cited

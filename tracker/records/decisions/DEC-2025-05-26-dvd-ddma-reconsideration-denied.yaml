@@ -1,0 +1,27 @@
+kind: Decision
+id: DEC-2025-05-26-dvd-ddma-reconsideration-denied
+court: district_court
+court_name: U.S. District Court for the District of Massachusetts
+case_name: D.V.D. v. U.S. Department of Homeland Security
+docket_number: 1:25-cv-10676-BEM
+decision_date: 2025-05-26
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: No. 1:25-cv-10676-BEM, ECF No. 135 (D. Mass. May 26, 2025)
+summary: "Judge Murphy denied the Government's motions for reconsideration and for a stay pending
+  appeal: \"Defendants have mischaracterized this Court's order, while at the same time
+  manufacturing the very chaos they decry. By racing to get six class members onto a plane to
+  unstable South Sudan, clearly in breach of the law and this Court's order, Defendants gave this
+  Court no choice but to find that they were in violation of the Preliminary Injunction.\" Even
+  after that finding, \"the Court stayed its hand and did not require Defendants to bring the
+  individuals back to the United States, as requested by Plaintiffs.\" Disposition: \"Defendants'
+  motions for reconsideration and for stay pending appeal are DENIED.\""
+judges:
+  - ACT-brian-e-murphy
+sources:
+  - SRC-ddma-dvd-order-2025-05-26
+notes: The court says it accepted the Government's own suggestion that the individuals be kept
+  outside the country while their process finished abroad.
+verification:
+  status: draft

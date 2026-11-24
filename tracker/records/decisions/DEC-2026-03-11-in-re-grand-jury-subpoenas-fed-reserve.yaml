@@ -1,0 +1,42 @@
+kind: Decision
+id: DEC-2026-03-11-in-re-grand-jury-subpoenas-fed-reserve
+court: district_court
+court_name: U.S. District Court for the District of Columbia
+case_name: In re Grand Jury Subpoenas & Board of Governors of the Federal Reserve System v. United States
+docket_number: 26-mc-12
+decision_date: "2026-03-11"
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: >-
+  In re Grand Jury Subpoenas, No. 26-mc-12 (JEB) (D.D.C. Mar. 11, 2026) (Boasberg, C.J.)
+  (memorandum opinion, ECF 23; publicly released Mar. 13, 2026), 2026 WL 710202
+summary: >-
+  Motion to quash granted. The court: "There is abundant evidence that the subpoenas’ dominant (if
+  not sole) purpose is to harass and pressure Powell either to yield to the President or to resign
+  and make way for a Fed Chair who will." And: "On the other side of the scale, the Government has
+  offered no evidence whatsoever that Powell committed any crime other than displeasing the
+  President." And: "The Court must thus conclude that the asserted justifications for these
+  subpoenas are mere pretexts." Its conclusion on purpose: "it is hard to see the renovations and
+  testimony as anything other than a convenient pretext for launching a criminal investigation that
+  the Government launched for another, unstated purpose: pressuring Powell to knuckle under." The
+  court's order: "The Court will therefore grant the Motion to Quash."
+judges:
+  - ACT-james-e-boasberg
+sources:
+  - SRC-courtlistener-dcd-26-mc-12-opinion-2026-03-11
+notes: >-
+  The ruling is on a motion to quash two grand-jury subpoenas served on the Board of Governors, one
+  for records about the Board's building renovations and one for records related to Powell's
+  testimony to the Senate Banking Committee. The standard applied: whether the subpoenas' "sole or
+  dominant purpose" is improper (Fed. R. Crim. P. 17(c)(2), PROV-frcrmp-17-c-2). The court noted
+  that "most of the evidence above speaks to the motives of the President, not the U.S. Attorney’s
+  Office" and drew the inference that "the President’s appointee was responding to his desires
+  (whether real or perceived)"; it did not find that the President directed the subpoenas. The
+  opinion collects statements by the President and officials and says "That is one of at least 100
+  statements that the President or his deputies have made attacking the Chair of the Federal Reserve
+  and pressuring him to lower interest rates." The Government did not appeal; see
+  DEC-2026-04-03-in-re-grand-jury-subpoenas-reconsideration and
+  DEC-2026-06-11-in-re-grand-jury-subpoenas-vacatur.
+verification:
+  status: draft

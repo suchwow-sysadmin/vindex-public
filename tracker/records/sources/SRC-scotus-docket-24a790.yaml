@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-scotus-docket-24a790
+title: Supreme Court docket for No. 24A790 (Bessent v. Dellinger)
+url: >-
+  https://www.supremecourt.gov/docket/docketfiles/html/public/24a790.html
+source_type: government_publication
+publisher: Supreme Court of the United States
+retrieved_on: "2026-11-19"
+content_sha256: 1990f80c16f2921081a783318d666f10fe27a1fb4b21c8b52d2f6f5619021d6b
+verification:
+  status: cited

@@ -1,0 +1,19 @@
+kind: Actor
+id: ACT-us-doge-service-temporary-organization
+name: U.S. DOGE Service Temporary Organization
+actor_type: institution
+offices:
+  - title: U.S. DOGE Service Temporary Organization
+    body: United States DOGE Service, Executive Office of the President
+    branch: executive
+    start: 2025-01-20
+    end: 2026-07-04
+sources:
+  - SRC-eo-14158
+notes: 'Created under 5 U.S.C. 3161 by EO 14158 sec. 3(b), headed by the USDS Administrator, to advance
+  "the President''s 18-month DOGE agenda." The end date is the termination date the order sets ("shall
+  terminate on July 4, 2026"). Whether it actually wound down on that date has not been checked against
+  a source. The order says termination does not end any other authority in it, so USDS and the agency
+  DOGE Teams continue.'
+verification:
+  status: draft

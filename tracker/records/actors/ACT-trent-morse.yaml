@@ -1,0 +1,18 @@
+kind: Actor
+id: ACT-trent-morse
+name: Trent Morse
+actor_type: person
+offices:
+  - title: Deputy Director of Presidential Personnel
+    body: The White House
+    branch: executive
+sources:
+  - SRC-govinfo-dcd-25-415-opinion
+  - SRC-govinfo-dcd-25-909-opinion
+notes: >-
+  Slaughter opinion: "In March 2025, Commissioners Slaughter and Bedoya received identical emails
+  from Deputy Director of Presidential Personnel Trent Morse purportedly removing them from ..." The
+  Storch opinion names him with Gor as a sender of the Jan. 24, 2025 IG termination emails. Start
+  and end dates are not stated in the sources reviewed.
+verification:
+  status: draft

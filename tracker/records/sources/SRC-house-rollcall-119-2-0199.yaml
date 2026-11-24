@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-rollcall-119-2-0199
+title: "U.S. House of Representatives Roll Call 199, 119th Congress, 2nd Session: H.Con.Res. 86, Iran hostilities (June 3, 2026)"
+url: https://clerk.house.gov/Votes/2026199
+source_type: government_publication
+publisher: Office of the Clerk, U.S. House of Representatives
+published_on: 2026-06-03
+retrieved_on: 2026-11-19
+content_sha256: 2c6128b6dbeeee0e4fde0c0ba65bdb64ae79ef9398f4300212d7193f524e93f5
+verification:
+  status: cited

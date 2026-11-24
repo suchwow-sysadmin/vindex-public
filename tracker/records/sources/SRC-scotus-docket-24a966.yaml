@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-scotus-docket-24a966
+title: Supreme Court docket for No. 24A966 (Trump v. Wilcox)
+url: >-
+  https://www.supremecourt.gov/docket/docketfiles/html/public/24a966.html
+source_type: government_publication
+publisher: Supreme Court of the United States
+retrieved_on: "2026-11-19"
+content_sha256: 80cfdd04b44c497ec17f77320ab735289f689a94f958459ed7930092492cd40e
+verification:
+  status: cited

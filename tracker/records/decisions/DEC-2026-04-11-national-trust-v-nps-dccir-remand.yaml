@@ -1,0 +1,23 @@
+kind: "Decision"
+id: "DEC-2026-04-11-national-trust-v-nps-dccir-remand"
+court: "court_of_appeals"
+court_name: "U.S. Court of Appeals for the D.C. Circuit"
+case_name: "National Trust for Historic Preservation in the United States v. National Park Service"
+docket_number: "26-5101 (consolidated with 26-5108)"
+decision_date: "2026-04-11"
+docket_type: "other"
+order_type: "other"
+reasoning_provided: true
+citation: "No. 26-5101 (D.C. Cir. Apr. 11, 2026) (per curiam order; Rao, J., dissenting statement)"
+summary: "On defendants' emergency stay motion the panel ordered: ORDERED that the district court’s stay of its March 31, 2026 preliminary injunction be extended to April 17, 2026. It also remanded the cases to the district court for further proceedings. The order recites: On July 31, 2025, the President announced plans to build a 90,000 square-foot ballroom at the site of the White House’s East Wing to be paid for by private donors. and that the district court denied the TRO \"in express reliance on\" defendants' representations that above-ground construction \"will not begin until April 2026, at the earliest\"."
+judges:
+  - "ACT-patricia-a-millett"
+  - "ACT-neomi-rao"
+  - "ACT-bradley-n-garcia"
+dissents:
+  - author: "ACT-neomi-rao"
+sources:
+  - "SRC-dccir-26-5101-order-2026-04-11"
+notes: "Procedural order; no ruling on the merits. Judge Rao attached a dissenting statement; its text was not read closely enough here to quote beyond its first lines. The remand led to the Apr. 16, 2026 clarification (DEC-2026-04-16-national-trust-v-nps-ddc-clarification)."
+verification:
+  status: "draft"

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-doc-119-169
+title: "H.R. Doc. No. 119-169, presidential War Powers Resolution letter: July 7, 2026 strikes in Iran (letter dated July 10, 2026)"
+url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc169/html/CDOC-119hdoc169.htm
+source_type: government_publication
+publisher: U.S. Government Publishing Office
+published_on: 2026-07-10
+retrieved_on: 2026-11-19
+content_sha256: 34e8daba17353e57eb1737670ab271530eb5b1b47070996cede042490008285a
+verification:
+  status: cited

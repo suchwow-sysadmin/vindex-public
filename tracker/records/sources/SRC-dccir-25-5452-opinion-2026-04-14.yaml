@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-dccir-25-5452-opinion-2026-04-14
+title: In re Trump, No. 25-5452 (D.C. Cir. Apr. 14, 2026), opinion granting writ of mandamus, with
+  Walker concurrence and Childs dissent
+url: https://media.cadc.uscourts.gov/opinions/docs/2026/04/25-5452.pdf
+source_type: court_opinion
+publisher: U.S. Court of Appeals for the D.C. Circuit
+published_on: 2026-04-14
+retrieved_on: 2026-11-19
+content_sha256: 3aca39db46899f4f54f276ef594a0a3ac9c14ffafddefd906b52f8f99ce07d6b
+verification:
+  status: draft

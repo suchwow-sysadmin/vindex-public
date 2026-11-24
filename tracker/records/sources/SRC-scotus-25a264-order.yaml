@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-25a264-order
+title: >-
+  Trump v. Slaughter, No. 25A264 (order and Kagan, J., dissenting, Sept. 22, 2025)
+url: https://www.supremecourt.gov/opinions/24pdf/25a264_o759.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: "2025-09-22"
+retrieved_on: "2026-11-19"
+content_sha256: 14809ac341ce325c44e3396cd843ceb394070601a6040108e3d0ff3bae581f84
+verification:
+  status: cited

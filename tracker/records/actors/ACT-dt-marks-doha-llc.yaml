@@ -1,0 +1,11 @@
+kind: Actor
+id: ACT-dt-marks-doha-llc
+name: DT Marks Doha LLC
+actor_type: company
+sources:
+  - SRC-oge-278e-trump-annual-2025
+notes: Licensing entity named on OGE Form 278e (calendar 2025) for the Doha project. The filing
+  shows DTTM Operations LLC as limited partner at 79% and Trump family members at 20%, with DT Marks
+  Doha Member Corp at 1%.
+verification:
+  status: draft

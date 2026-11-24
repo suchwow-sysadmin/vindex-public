@@ -1,0 +1,38 @@
+kind: Violation
+id: VIO-2026-01-07-ice-shooting-of-renee-good-minneapolis
+title: ICE officer fatally shot Renee Good, a U.S. citizen, in Minneapolis; DHS officials called the act "domestic terrorism"
+date_occurred: 2026-01-07
+branch: executive
+category: CAT-unidentified-agents
+severity: critical
+summary: >-
+  On January 7, 2026, during Operation Metro Surge, an ICE officer shot and killed Renee Good, a U.S. citizen, in her car on a Minneapolis street. DHS said on its official X account that she "weaponized her vehicle, attempting to run over our law enforcement officers in an attempt to kill them" and called it "an act of domestic terrorism." The Minnesota BCA was pushed out of the investigation the same day, and as of the sources reviewed no court, state prosecutor or federal body has made a finding on whether the shooting was lawful. The Hennepin County Attorney said in July 2026 that its analysis of newly received evidence "is ongoing." Whether the use of force was lawful is contested and undecided.
+description: >-
+  The event. The State of Minnesota's court filing (ECF No. 17, D.D.C., para. 49) alleges "ICE Agent Jonathan Ross shot and killed 37-year-old U.S. citizen Renee Good in her car on a public street in Minneapolis, Hennepin County, Minnesota." The BCA's Jan. 8, 2026 statement refers to "the Jan 7 ICE-involved shooting that resulted in the death of Renee Nicole Good."
+  What DHS said (official account, Jan. 7, 2026; SRC-dhs-x-2026-01-07-ice-minneapolis-statement). "Today, ICE officers in Minneapolis were conducting targeted operations when rioters began blocking ICE officers and one of these violent rioters weaponized her vehicle, attempting to run over our law enforcement officers in an attempt to kill them—an act of domestic terrorism." "An ICE officer, fearing for his life, the lives of his fellow law enforcement and the safety of the public, fired defensive shots." "The alleged perpetrator was hit and is deceased."
+  What other officials said, as quoted in a Senate letter (SRC-hassan-2026-02-19-letter-to-dhs-oig; the letter is the source for the quotations, not the original posts or video, which were not fetched). Secretary Kristi Noem at a Jan. 7 press conference: "this appears as an attempt to kill or to cause bodily harm to agents. An act of domestic terrorism." Secretary Noem on her official X account, Jan. 11: "You don't get to change the facts because you don't like them. What happened in Minneapolis was an act of domestic terrorism. Acts of domestic terrorism like this should be condemned by every politician and elected official. It shouldn't be hard or remotely controversial." Deputy Chief of Staff Stephen Miller on X, Jan. 7: the letter says he "retweeted a video of Ms. Good's killing along with the words 'domestic terrorism'"; the exact post was not fetched.
+  What other officials said, as quoted in a private plaintiffs' complaint (SRC-mnd-26cv4231-ganger-complaint-2026-10-01, para. 23; allegations of what was said, not fetched from the originals). Secretary Noem: "Domestic acts of terrorism like this will not stand." The President: a "professional agitator" who "violently, willfully, and viciously ran over the ICE Officer." The Vice President: "brainwashed," a "victim of left-wing ideology," and her death "a tragedy of her own making." Gregory Bovino: the shooter "had no clue that that was going to happen, but he was put into that violent situation and reacted when a 4,000-pound missile came right at him."
+  The official record. BCA Jan. 8, 2026: the BCA was told that "the investigation would now be led solely by the FBI, and the BCA would no longer have access to the case materials, scene evidence or investigative interviews," and "has reluctantly withdrawn from the investigation." BCA Jan. 9: "the BCA is not conducting a use-of-force incident investigation into the Jan 7 ICE-involved shooting." The State's filing (para. 57) alleges that Deputy Attorney General Todd Blanche said in a news interview: "We investigate when it's appropriate to investigate. And that is not the case here. . . . So no, we are not investigating." HCAO, July 13, 2026: it, the BCA and the Attorney General's Office "have obtained hard drives of previously withheld evidence in the killings of Renee Good and Alex Pretti," and "Renee Good's car, along with some of the other physical evidence originally kept from state investigators, is now in the BCA's custody." The Hennepin County Attorney: "This analysis is ongoing." No charging decision on this shooting was found in the sources reviewed. The Ganger v. Ross and Ganger v. United States civil suits were filed Oct. 1, 2026 (the first is in the sources; the second was not fetched).
+  The characterization. No court, state investigator or other official body in the sources reviewed has adopted DHS's "domestic terrorism" characterization or ruled against it. A Senate letter says ICE's senior official, testifying Feb. 12, 2026, confirmed that "to his knowledge, Renee Good and Alex Pretti were not domestic terrorists"; that is the letter's description of the testimony, and the hearing transcript was not fetched.
+actors:
+  - actor: ACT-unidentified-agent-1-ice-minneapolis-2026-01-07
+    role: primary
+  - actor: ACT-us-ice
+    role: enabling
+defense_claimed: >-
+  DHS, Jan. 7, 2026: "An ICE officer, fearing for his life, the lives of his fellow law enforcement and the safety of the public, fired defensive shots. He used his training and saved his own life and that of his fellow officers." Also: "one of these violent rioters weaponized her vehicle, attempting to run over our law enforcement officers in an attempt to kill them."
+provisions:
+  - PROV-const-amend4-unreasonable-seizures
+legal_status: contested
+status: resolved
+sources:
+  - SRC-dhs-x-2026-01-07-ice-minneapolis-statement
+  - SRC-bca-2026-01-08-ice-shooting-statement
+  - SRC-ddc-26cv1007-amended-complaint-2026-06-18
+  - SRC-hcao-2026-07-13-evidence-sharing
+  - SRC-hassan-2026-02-19-letter-to-dhs-oig
+  - SRC-mnd-26cv4231-ganger-complaint-2026-10-01
+notes: >-
+  Draft written 2026-11-19. Confidence: the shooting, the DHS statement and the BCA's exclusion rest on fetched, hashed official sources. The DOJ civil-rights decision on this shooting (press reports say none was opened) rests on no fetched official source. Noem's and Miller's original posts and press-conference video, the President's Truth Social post, and the Senate hearing transcript were not retrievable or not fetched; their words appear only as quoted in the Senate letter and the private complaint, marked above. Status "resolved" refers to the shooting itself; the investigations are open. The decedent is a private person: no Actor record is kept for her and no personal detail beyond what official sources state is recorded. The ICE officer is named only because a court filing by the State names him; that is an allegation, not a finding.
+verification:
+  status: draft

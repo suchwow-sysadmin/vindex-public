@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vindex.local/schema/Actor",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "kind",
+    "id",
+    "name",
+    "actor_type",
+    "verification"
+  ],
+  "properties": {
+    "kind": {
+      "const": "Actor"
+    },
+    "id": {
+      "$ref": "common#/$defs/actId"
+    },
+    "name": {
+      "$ref": "common#/$defs/text"
+    },
+    "actor_type": {
+      "enum": [
+        "person",
+        "institution",
+        "company",
+        "unidentified"
+      ]
+    },
+    "offices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "body",
+          "branch"
+        ],
+        "properties": {
+          "title": {
+            "$ref": "common#/$defs/text"
+          },
+          "body": {
+            "$ref": "common#/$defs/text"
+          },
+          "branch": {
+            "$ref": "common#/$defs/branch"
+          },
+          "start": {
+            "$ref": "common#/$defs/date"
+          },
+          "end": {
+            "$ref": "common#/$defs/date"
+          }
+        }
+      }
+    },
+    "agency": {
+      "$ref": "common#/$defs/actId"
+    },
+    "incident_date": {
+      "$ref": "common#/$defs/date"
+    },
+    "identified_as": {
+      "$ref": "common#/$defs/actId"
+    },
+    "identified_by": {
+      "$ref": "common#/$defs/srcId"
+    },
+    "sources": {
+      "$ref": "common#/$defs/srcIds"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "verification": {
+      "$ref": "common#/$defs/verification"
+    }
+  },
+  "dependentRequired": {
+    "identified_as": [
+      "identified_by"
+    ]
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "actor_type": {
+            "const": "unidentified"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "agency",
+          "incident_date",
+          "sources"
+        ],
+        "properties": {
+          "sources": {
+            "minItems": 1
+          }
+        }
+      },
+      "else": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "agency"
+              ]
+            },
+            {
+              "required": [
+                "incident_date"
+              ]
+            },
+            {
+              "required": [
+                "identified_as"
+              ]
+            },
+            {
+              "required": [
+                "identified_by"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

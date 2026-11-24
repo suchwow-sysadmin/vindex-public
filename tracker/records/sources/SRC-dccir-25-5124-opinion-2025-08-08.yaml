@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-dccir-25-5124-opinion-2025-08-08
+title: J.G.G. v. Trump, No. 25-5124 (D.C. Cir. Aug. 8, 2025), per curiam with Katsas and Rao
+  concurrences and Pillard dissent
+url: https://media.cadc.uscourts.gov/opinions/docs/2025/08/25-5124-2129262.pdf
+source_type: court_opinion
+publisher: U.S. Court of Appeals for the D.C. Circuit
+published_on: 2025-08-08
+retrieved_on: 2026-11-19
+content_sha256: 36ec30a5214e73ac82c443b574d806dad289a631bfe2d7e9294501940e8829f1
+verification:
+  status: draft

@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-jia-m-cobb
+name: Jia M. Cobb
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: U.S. District Court for the District of Columbia
+    branch: judicial
+sources:
+  - SRC-govinfo-dcd-25-2903-opinion
+notes: >-
+  Office as stated in the signature block of the cited opinion ("JIA M. COBB" over "United States District Judge").
+  Start date not stated there. Recorded as the judge in Cook v. Trump, not as an accused official.
+verification:
+  status: draft

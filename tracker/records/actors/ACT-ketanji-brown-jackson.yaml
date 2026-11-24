@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-ketanji-brown-jackson
+name: Ketanji Brown Jackson
+actor_type: person
+offices:
+  - title: Associate Justice
+    body: Supreme Court of the United States
+    branch: judicial
+    start: 2022-06-30
+sources:
+  - SRC-scotus-current-members
+verification:
+  status: draft

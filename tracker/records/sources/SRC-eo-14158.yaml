@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-eo-14158
+title: 'Executive Order 14158 of 2025-01-20: Establishing and Implementing the President''s "Department of Government Efficiency"'
+url: https://www.federalregister.gov/documents/full_text/text/2025/01/29/2025-02005.txt
+source_type: primary_law
+publisher: Office of the Federal Register
+published_on: 2025-01-29
+retrieved_on: 2026-11-19
+content_sha256: dccc77c00c559795886b471236a1ab13e12b50d2c8983fd2672e817a1c6b428a
+verification:
+  status: cited

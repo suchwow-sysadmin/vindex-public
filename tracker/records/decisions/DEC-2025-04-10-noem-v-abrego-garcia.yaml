@@ -1,0 +1,47 @@
+kind: Decision
+id: DEC-2025-04-10-noem-v-abrego-garcia
+case_name: Noem v. Abrego Garcia
+docket_number: 24A949
+decision_date: 2025-04-10
+docket_type: shadow
+order_type: other
+reasoning_provided: true
+citation: 145 S. Ct. 1017 (2025) (No. 24A949)
+summary: "The Court granted in part and denied in part the Government's application to vacate the
+  District of Maryland's April 4, 2025 order. Recited facts: \"The United States acknowledges that
+  Abrego Garcia was subject to a withholding order forbidding his removal to El Salvador, and that
+  the removal to El Salvador was therefore illegal. The United States represents that the removal to
+  El Salvador was the result of an 'administrative error.'\" Operative words: \"The order properly
+  requires the Government to 'facilitate' Abrego Garcia's release from custody in El Salvador and to
+  ensure that his case is handled as it would have been had he not been improperly sent to El
+  Salvador. The intended scope of the term 'effectuate' in the District Court's order is, however,
+  unclear, and may exceed the District Court's authority.\" The Government \"should be prepared to
+  share what it can concerning the steps it has taken and the prospect of further steps.\""
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-sonia-sotomayor
+    vote: not_recorded
+  - justice: ACT-elena-kagan
+    vote: not_recorded
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: not_recorded
+sources:
+  - SRC-scotus-24a949-opinion
+notes: "The order is unsigned and states no vote tally, so all nine are not_recorded. Sotomayor
+  wrote a statement, with Kagan and Jackson joining, \"respecting the Court's disposition of the
+  application\": she would have denied the application in full but agreed that the remedy is the
+  process Abrego Garcia would have had absent the removal. Her statement is not a dissent from the
+  judgment. The case name is the caption's name."
+verification:
+  status: draft

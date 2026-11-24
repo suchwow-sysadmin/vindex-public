@@ -1,0 +1,15 @@
+kind: Payment
+id: PAY-2026-fy2026-nasa-to-spacex
+payer: ACT-us-nasa
+payee: ACT-spacex
+amount: 1340633651.34
+currency: USD
+period_start: 2025-10-01
+period_end: 2026-09-30
+purpose: "Federal contract and other award obligations to SpaceX, NASA, fiscal 2026 (2025-10-01 to 2026-09-30)"
+basis: official_disclosure
+sources:
+  - SRC-usaspending-spacex-by-agency-2025-10-01-to-2026-09-30
+notes: "Figure is the net sum of federal action obligations (USAspending transaction level, including modifications and deobligations) with action dates in the period, as of retrieval 2026-11-19. It is obligated money, not cash paid or outlays, and USAspending data can be revised. A contract award is not evidence of wrongdoing, and no source reviewed alleges that this award was improper. Query: POST https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/ with the request body in the cited Source title; the agency row is taken from the response. Recipients matching 'SPACE EXPLORATION TECHNOLOGIES' (all award types). Other agencies obligated 10674308.69 USD net to SpaceX in the period (the Department of Defense total is PAY-2026-fy2026-dod-to-spacex; State 8381700.60, DHS 1511568.00, Justice 900000.00, Transportation 9000.00, FCC -128403.98, others under 300 USD) and are not recorded separately. The largest NASA action in the period, 519393669.31 USD on 2026-09-18, is itemized as PAY-2026-09-18-nasa-cctcap-mod-72-to-spacex and is part of this total. This period falls after Musk's special Government employee service ended on 2025-05-28 (ACT-elon-musk); no source reviewed ties him to these awards."
+verification:
+  status: draft

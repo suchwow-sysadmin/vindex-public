@@ -1,0 +1,81 @@
+kind: Violation
+id: VIO-2025-09-02-caribbean-pacific-vessel-strikes
+title: U.S. military began lethal strikes on vessels in the Caribbean and Eastern Pacific on
+  September 2, 2025; the legal basis is disputed in Congress and the OLC memorandum is withheld
+date_occurred: 2025-09-02
+branch: executive
+category: CAT-separation-of-powers
+severity: critical
+summary: Beginning September 2, 2025, U.S. forces struck vessels the Department said were affiliated
+  with designated terrorist organizations. The President's September 4, 2025 War Powers letter
+  reported the first strike and said forces "remain postured to carry out further military
+  operations." The Lead Inspector General reports that in April-June 2026 alone the military "struck
+  at least 19 vessels, resulting in an estimated 56 individuals killed or presumed dead." The
+  administration's stated authority is the President's Article II power; Congress has not authorized
+  these strikes. The Senate rejected two War Powers motions to discharge (48-51 on S.J.Res. 83;
+  49-51 on S.J.Res. 90). No court ruling on legality appears in the sources reviewed.
+description: "Stated legal basis. The President's September 4, 2025 letter to the Speaker: \"we have
+  now reached a critical point where we must meet this threat to our citizens and our most vital
+  national interests with United States military force in self-defense,\" and he directed the action
+  \"pursuant to my constitutional authority as Commander in Chief and Chief Executive to conduct
+  United States foreign relations.\" The letter was sent \"consistent with the War Powers Resolution
+  (Public Law 93-148)\" and cites 50 U.S.C. 1543(a)(3). OLC: a federal court describes \"a September
+  2025 memorandum authored by the Office of Legal Counsel ... regarding the Executive Branch's legal
+  authority to order lethal drone strikes on boats allegedly engaged in narcotics trafficking\";
+  \"The agencies withheld the Memo in full.\" On September 30, 2026 the court rejected the
+  deliberative-process and attorney-client privilege claims and ordered more information on the
+  presidential communications privilege. Scale, per the Lead IG (Q3 2026 report): \"Only groups
+  designated as a DTO are subject to strikes under OSS,\" \"The full list of DTOs and their
+  activities is not publicly releasable,\" and \"Since November 2025 through the end of the quarter,
+  the DoW has spent approximately $820.9 million on OSS.\" The CRS reported on Dec. 1, 2025 that
+  \"the U.S. military reportedly has launched 21 lethal strikes on vessels\" that \"reportedly have
+  killed more than 80 people.\" The S.D.N.Y. opinion records plaintiffs' own tally of \"at least 54
+  lethal strikes on boats in the Caribbean and eastern Pacific, killing 185 people\" as of September
+  2026; that is plaintiffs' calculation, not an official count. Congress: CRS: \"Since October, the
+  Senate has considered but not approved two resolutions pursuant to the War Powers Resolution.\"
+  Senate roll call: vote 555 (Oct. 8, 2025), motion to discharge S.J.Res. 83, \"A joint resolution
+  to direct the removal of United States Armed Forces from hostilities that have not been authorized
+  by Congress,\" rejected 48-51; vote 608 (Nov. 6, 2025), motion to discharge S.J.Res. 90
+  (hostilities within or against Venezuela), rejected 49-51. The second resolution concerns
+  Venezuela, not vessel strikes as such. Follow-up strike: the S.D.N.Y. opinion recites that on
+  September 2 \"the strikes that day included, at Secretary Hegseth's direction, two rounds of
+  strikes directed at a vessel, with the second set aimed at two survivors of the initial strike,\"
+  citing a White House briefing and plaintiffs' brief; that is the court's recital of the record in
+  a FOIA case, not a finding. The Pentagon's own statements on that strike (war.gov, Dec. 2, 2025)
+  could not be fetched."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pete-hegseth
+    role: primary
+  - actor: ACT-us-executive-branch
+    role: enabling
+defense_claimed: 'The September 4, 2025 letter: the strikes were a response to "Extraordinarily
+  violent drug trafficking cartels that the United States has designated as terrorist organizations"
+  and were "in self-defense"; "I appreciate the support of the Congress in this action."'
+provisions:
+  - PROV-const-art1-s8-c11
+  - PROV-const-art2-s2-c1
+  - PROV-usc-50-1541-1548
+legal_status: contested
+status: ongoing
+sources:
+  - SRC-govinfo-hdoc-119-92
+  - SRC-leadig-oss-q3-2026
+  - SRC-sdny-25cv10189-2026-09-30
+  - SRC-crs-in12618
+  - SRC-senate-rollcall-menu-119-1
+  - SRC-crec-2025-11-06-s7945
+decisions:
+  - DEC-2026-09-30-aclu-v-doj-sdny-olc-boat-strike-memo
+notes: 'Draft written 2026-11-19. Gaps: (1) DoD/SOUTHCOM announcements with per-strike dates and
+  counts (war.gov, southcom.mil, media.defense.gov all refused scripted downloads), so no official
+  cumulative count is recorded; (2) the October 2, 2025 notice to Congress describing a
+  "non-international armed conflict" is known only from press (not fetched); (3) the Lead IG reports
+  for Jan-Mar 2026 and Jul-Sep 2026 (media.defense.gov, stateoig.gov) were blocked; (4) the OLC
+  memorandum is not public; (5) no WPR-related court ruling was located. Status ongoing: the Lead IG
+  report for April-June 2026 shows strikes continuing in that quarter; nothing fetched shows they
+  stopped. Other agent covers the Venezuela strikes (VIO-2026-01-03-venezuela-strikes); this record
+  is vessel strikes only.'
+verification:
+  status: draft

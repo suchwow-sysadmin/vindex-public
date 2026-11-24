@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-pete-hegseth
+name: Pete Hegseth
+actor_type: person
+offices:
+  - title: Secretary of War
+    body: United States Department of War
+    branch: executive
+sources:
+  - SRC-whitehouse-cabinet
+notes: start date not stated on SRC-whitehouse-cabinet
+verification:
+  status: draft

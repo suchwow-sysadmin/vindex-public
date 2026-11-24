@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-doj-ednc-26cr16-comey-indictment-2026-04-28
+title: >-
+  Indictment, United States v. Comey, No. 4:26-cr-00016 (E.D.N.C. Apr. 28, 2026) (ECF 1), as posted by DOJ
+url: https://www.justice.gov/opa/media/1438481/dl
+source_type: court_filing
+publisher: U.S. Department of Justice (posting of the E.D.N.C. indictment)
+published_on: "2026-04-28"
+retrieved_on: "2026-11-19"
+content_sha256: e926f982dc5e22e8901639b35c654a5632e623496295c4a2ad0726ce4b14454e
+verification:
+  status: cited

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-oge-2025-02-07-warren-letter
+title: "OGE letter to Ranking Member Warren and Rep. Auchincloss on meme coins"
+url: https://www.oge.gov/web/oge.nsf/Congressional%20Correspondence/7261B4ADAC11672D85258C2D00606C30/$FILE/Letter%20to%20Ranking%20Member%20Warren%20and%20Representative%20Auchincloss%20in%20response%20to%20their%20letter%20dated%20January%2022,%202025.pdf?open=
+source_type: government_publication
+publisher: U.S. Office of Government Ethics
+published_on: 2025-02-07
+retrieved_on: 2026-11-18
+content_sha256: 1a7681d6a4984da6ffd5a1294664efe827fd500d0498d31b2cbe14f782e20aac
+verification:
+  status: cited

@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-24a1153-order-2025-07-03
+title: Department of Homeland Security v. D.V.D., No. 24A1153 (U.S. July 3, 2025), order on motion
+  for clarification, with Kagan concurrence and Sotomayor dissent
+url: https://www.supremecourt.gov/opinions/24pdf/24a1153_2co3.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: 2025-07-03
+retrieved_on: 2026-11-19
+content_sha256: 150986bf9c3df6ac6dba922080b135b5a28fa526cb17fe68dfc313dcf9860a93
+verification:
+  status: draft

@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-40-8106
+title: "Federal buildings or structures in D.C. parks and grounds require express authority of Congress"
+provision_type: statute
+citation: "40 U.S.C. § 8106"
+bluebook:
+  title: 40
+  code: "U.S.C."
+  sections: "8106"
+text_excerpt: "A building or structure shall not be erected on any reservation, park, or public grounds of the Federal Government in the District of Columbia without express authority of Congress"
+primary_source: SRC-lii-usc-40-8106
+notes: "Codified by Pub. L. 107-217, 116 Stat. 1206 (2002), per the LII page. The district court, the D.C. Circuit majority and the Chief Justice's dissent in No. 26A203 each treat this section as bearing on the ballroom; whether it applies as they say is contested."
+verification:
+  status: cited

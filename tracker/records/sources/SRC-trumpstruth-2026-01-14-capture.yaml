@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-trumpstruth-2026-01-14-capture
+title: Trump's Truth archive page for Truth Social status 115893625622462941 (post date and time capture)
+url: https://www.trumpstruth.org/statuses/34560
+source_type: other
+publisher: Trump's Truth (Defending Democracy Together), a third-party archive of Truth Social posts
+published_on: 2026-01-14
+retrieved_on: 2026-11-19
+content_sha256: 69c8170873f534306c2a37bf090bed112abadb0ce812fa97512851e7d2014c1c
+verification:
+  status: cited

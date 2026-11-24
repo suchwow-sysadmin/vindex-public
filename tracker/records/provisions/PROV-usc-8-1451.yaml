@@ -1,0 +1,18 @@
+kind: Provision
+id: PROV-usc-8-1451
+title: Revocation of naturalization (denaturalization)
+provision_type: statute
+citation: 8 U.S.C. § 1451
+bluebook:
+  title: 8
+  code: U.S.C.
+  sections: "1451"
+text_excerpt: It shall be the duty of the United States attorneys for the respective districts, upon
+  affidavit showing good cause therefor, to institute proceedings in any district court of the
+  United States
+primary_source: SRC-lii-usc-8-1451
+notes: Subsection (a). The statute routes revocation through a proceeding in a district court. No
+  denaturalization proceeding against Rep. Omar was found in any official source reviewed (as of
+  2026-11-19).
+verification:
+  status: cited

@@ -1,0 +1,7 @@
+kind: Provision
+id: PROV-test-clause
+title: Fictional use of a real clause format
+provision_type: constitution
+citation: "U.S. Const. art. II, § 2, cl. 2"
+bluebook: { article: 2, section: 2, clause: 2 }
+verification: { status: draft }

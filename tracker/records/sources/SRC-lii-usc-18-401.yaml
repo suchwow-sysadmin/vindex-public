@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-18-401
+title: 18 U.S.C. § 401, Power of court
+url: https://www.law.cornell.edu/uscode/text/18/401
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: 2026-11-20
+content_sha256: bd43c5106950d6fb4f781f96ad792b1d57d843ec06e3b8ce597bf18d9627cb30
+verification:
+  status: cited

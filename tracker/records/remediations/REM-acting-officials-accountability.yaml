@@ -1,0 +1,28 @@
+kind: Remediation
+id: REM-acting-officials-accountability
+title: Close the acting-official workarounds in the Vacancies Act
+remediation_type: legislation
+description: >-
+  A proposal, not reviewed by counsel. Four changes aimed at the patterns recorded under this loophole.
+  (1) Delegation: bar giving all the functions of a vacant Senate-confirmed office to an official who
+  could not lawfully serve as acting, which is the move the Third Circuit rejected in the Habba case.
+  (2) Dual-hatting: cap how long an official confirmed to one office may also run another agency as acting
+  head, as when the Deputy Secretary of Labor was made Acting Director of IMLS. (3) Notice: require every
+  acting designation, and every delegation of a vacant office's functions, to be published in the Federal
+  Register within ten days, with the legal authority relied on. (4) Enforcement: let GAO and either House of
+  Congress sue to enforce the Act, and void official actions taken in violation of it.
+loopholes:
+  - LOOP-fvra-acting-officials
+  - LOOP-interim-us-attorney-appointments
+political_feasibility: medium
+legal_complexity: medium
+precedent_examples:
+  - United States v. Comey and United States v. James (E.D. Va. Nov. 24, 2025) dismissed indictments brought by an interim U.S. Attorney appointed in violation of 28 U.S.C. § 546 and the Appointments Clause.
+  - United States v. Giraud (3d Cir. Dec. 1, 2025) affirmed the disqualification of an acting U.S. Attorney whose appointment was not FVRA-compliant (DEC-2025-12-01-us-v-giraud-3d-cir).
+status: proposed
+sources:
+  - SRC-govinfo-ca3-25-2635-opinion
+  - SRC-gao-b-337375
+verification:
+  status: draft
+  notes: Drafted 2026-11-19 at the maintainer's direction ("these acting oversight roles are exactly the loophole we need to close"). The four changes are VINDEX proposals; whether current law already covers any of them needs legal review.

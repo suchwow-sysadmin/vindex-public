@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-31-1301
+title: "31 U.S.C. § 1301 (Legal Information Institute)"
+url: "https://www.law.cornell.edu/uscode/text/31/1301"
+source_type: primary_law
+publisher: Cornell Legal Information Institute
+retrieved_on: 2026-11-19
+content_sha256: 460f000d104d791e78cc0d928eb2a7afd1b0c0d7075252ff822740ed44da0cc3
+verification:
+  status: cited

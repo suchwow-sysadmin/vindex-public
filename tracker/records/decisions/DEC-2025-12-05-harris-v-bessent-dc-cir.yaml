@@ -1,0 +1,28 @@
+kind: Decision
+id: DEC-2025-12-05-harris-v-bessent-dc-cir
+court: court_of_appeals
+court_name: United States Court of Appeals for the District of Columbia Circuit
+case_name: Harris v. Bessent; Wilcox v. Trump
+docket_number: 25-5037 (consolidated with 25-5055); 25-5057
+decision_date: "2025-12-05"
+docket_type: merits
+order_type: judgment
+reasoning_provided: true
+citation: >-
+  Harris v. Bessent, No. 25-5037 (D.C. Cir. Dec. 5, 2025) (Katsas, J.; Pan, J., dissenting)
+summary: >-
+  The D.C. Circuit reversed the two district-court judgments: "The district courts upheld the
+  constitutionality of statutory removal protections for members of these boards. We reverse." Its
+  reason: "So, Congress cannot restrict the President’s ability to remove NLRB or MSPB members."
+sources:
+  - SRC-cadc-25-5037-opinion
+notes: >-
+  Panel: "Before: KATSAS, WALKER, and PAN, Circuit Judges." "Opinion for the Court filed by Circuit
+  Judge KATSAS." "Dissenting opinion filed by Circuit Judge PAN." The court did not overrule
+  Humphrey's Executor; it held that the NLRB and MSPB wield powers different from those Humphrey's
+  treated as quasi-legislative or quasi-judicial. The D.C. Circuit site lists a second PDF
+  (25-5037_25-5057.pdf) for Wilcox, No. 25-5057; it has the same bytes as the one hashed here. This
+  is a D.C. Circuit panel ruling decided before Trump v. Slaughter (June 29, 2026). Whether
+  rehearing or certiorari followed is a gap.
+verification:
+  status: draft

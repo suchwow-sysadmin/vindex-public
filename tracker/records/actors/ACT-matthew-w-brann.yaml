@@ -1,0 +1,18 @@
+kind: Actor
+id: ACT-matthew-w-brann
+name: Matthew W. Brann
+actor_type: person
+offices:
+  - title: >-
+      Chief United States District Judge, Middle District of Pennsylvania (sitting by designation in
+      the District of New Jersey)
+    body: United States District Court for the Middle District of Pennsylvania
+    branch: judicial
+sources:
+  - SRC-govinfo-njd-24-cr-768-opinion
+notes: >-
+  Named as the judge in the Aug. 21, 2025 opinion. The Third Circuit opinion says the circuit
+  "designated and assigned" him for the New Jersey cases. Listed as a judge on decision records
+  only.
+verification:
+  status: draft

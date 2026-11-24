@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337082
+title: 'GAO B-337082, Department of Homeland Security—Legality of Service of the Senior Official Performing the Duties of the Administrator of the Federal Emergency Management Agency (decision of 2026-05-28)'
+url: https://www.gao.gov/assets/890/886039.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2026-05-28
+retrieved_on: 2026-11-19
+content_sha256: 124bc90028b062337f045346cba5adf88fa83719b6f6b19ab7481403317dc9ff
+verification:
+  status: cited

@@ -1,0 +1,28 @@
+kind: "Violation"
+id: "VIO-2025-09-01-duffy-great-american-road-trip-sponsored-by-regulated-companies"
+title: "Transportation Secretary's road-trip video series financed through a nonprofit by sponsors the Department regulates"
+date_occurred: "2025-09-01"
+branch: "executive"
+category: "CAT-conflicts-of-interest"
+severity: "medium"
+summary: "Secretary Sean Duffy appeared in a video series, The Great American Road Trip, whose costs were covered by a nonprofit, Great American Road Trip, Inc., that lists sponsors including companies DOT regulates. CREW (May 11, 2026) and six senators (June 8, 2026) asked the DOT Inspector General to investigate under the federal gift and ethics rules. Duffy says the nonprofit, not he, solicited the money, that sponsors get nothing from him, and that no taxpayer dollars were spent on his family. No official body has ruled, and no investigation by the DOT OIG has been announced as of November 2026."
+description: "Allegation by CREW (complaint to the DOT OIG, May 11, 2026): the venture “was sponsored by numerous private companies regulated by the department”. CREW asks the OIG to examine whether private funding violated agency authority to receive gifts and whether the Secretary or his family received gifts of travel or hospitality. It also argues that appearing in a video that features a Toyota vehicle in a project the company sponsored implies his support of Toyota (5 C.F.R. § 2635.702). The complaint is an allegation, not a finding. Senators' letter to the DOT OIG (June 8, 2026): the senators say the filming began in September 2025 and that the agreement between DOT and the nonprofit was signed in December 2025. They quote that agreement as providing that the nonprofit will receive “no compensation for the Gift, its use by DOT or any DOT-authorized third party, nor any favorable consideration for any future federal assistance, action, contract, or other financial award.” They say the sponsors, who gave “up to $1 million” or in-kind contributions, “were not subject to the same terms” and that “Many of the companies listed as sponsors are actively doing business with DOT or are directly regulated by DOT.” They quote Duffy at the May 19, 2026 Senate Appropriations hearing: “This was officially part of America 250 and you all sanctioned America 250.” The sponsors listed on the nonprofit's website, per the letter, include Boeing, Toyota, Shell, Google, Royal Caribbean Group, Comcast NBCUniversal, Enterprise and United Airlines. Sizemore of the Department of Transportation told NPR (May 12, 2026) that the nonprofit also covered “things like gas, car rentals, lodging and activities.” Not established by any source fetched here: the amount any named sponsor paid, the total raised, the production costs, whether any sponsor had business before DOT during the filming, and whether the Secretary held any role in the nonprofit."
+actors:
+  - actor: "ACT-sean-duffy"
+    role: "primary"
+defense_claimed: "Duffy at the May 19, 2026 Senate Appropriations hearing: “A nonprofit funded the Great American Road Trip.” Asked whether the nonprofit solicited funding from private organizations: “Yeah, I did not.” Asked about a sponsorship pitch deck: “That’s not mine. There’s a memo of understanding that says no one gets any benefit for anything.” Asked what a $1 million sponsor would get: “From me? Nothing.” Also: “I got nothing from anybody.” and “There is no benefit that anyone gets.” On the official character of the project: “This was officially part of America 250 and you all sanctioned America 250.” NPR (May 12, 2026) reports that Duffy wrote on social media, and DOT reiterated, that “zero taxpayer dollars were spent on my family.”"
+provisions:
+  - "PROV-cfr-5-2635-702"
+  - "PROV-cfr-5-2635-202"
+legal_status: "alleged"
+status: "ongoing"
+sources:
+  - "SRC-murray-2026-06-08-letter-to-dot-oig-road-trip"
+  - "SRC-senate-approps-minority-2026-05-19-duffy-road-trip-exchange"
+  - "SRC-crew-2026-05-11-complaint-to-dot-oig-duffy-road-trip"
+  - "SRC-npr-2026-05-12-duffy-road-trip-sponsors"
+  - "SRC-ecfr-5-cfr-2635-702"
+  - "SRC-ecfr-5-cfr-2635-202"
+notes: "Draft written 2026-11-22. date_occurred 2025-09-01 is a placeholder for September 2025, the month the senators' letter says filming began; no day is stated. No payment records: the Toyota and Boeing $1 million figures (reported by WSJ per a Forbes article, May 18, 2026) are not recorded because the Forbes page returned a bot challenge and was not fetched, and neither NPR, the senators' letter nor CREW states a per-sponsor amount (the letter says only “up to $1 million”). The Forbes Aug. 4, 2026 tier-pricing article was likewise not fetched. NPR reports that the nonprofit's spokesperson confirmed it covered production costs without specifying the amount; production costs have not been publicly disclosed in any fetched source. The two provisions are those the CREW complaint cites; their application to these facts is for the reviewer, and 5 C.F.R. § 2635.202 governs gifts to the employee, which no fetched source shows. No fetched source shows that the DOT OIG opened an investigation. The Appropriations release is a minority-staff page. This record names no private person."
+verification:
+  status: "draft"

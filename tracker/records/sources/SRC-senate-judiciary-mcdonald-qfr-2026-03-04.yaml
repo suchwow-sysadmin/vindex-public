@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-senate-judiciary-mcdonald-qfr-2026-03-04
+title: >-
+  Responses of Colin McDonald to Senator Durbin's written questions, nominee for Assistant Attorney General for the National Fraud Enforcement Division (Mar. 4, 2026)
+url: https://www.judiciary.senate.gov/imo/media/doc/6ef1d14f-f89e-0832-144e-ff899c82a46f/2026-02-25_QFR-Responses_McDonald.pdf
+source_type: government_publication
+publisher: U.S. Senate Committee on the Judiciary
+published_on: "2026-03-04"
+retrieved_on: "2026-11-19"
+content_sha256: 47f63c5e4c5b282171e79d918be48193f01ba0fe363b2cc4b5ffa73740268503
+verification:
+  status: cited

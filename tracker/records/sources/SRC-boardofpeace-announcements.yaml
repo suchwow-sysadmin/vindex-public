@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-boardofpeace-announcements
+title: "Board of Peace, official announcements page (Jan. 16 and Jan. 22, 2026 entries)"
+url: https://boardofpeace.org/announcements
+source_type: other
+publisher: Board of Peace
+retrieved_on: 2026-11-19
+content_sha256: 721778ff4b94c5e30c4009a9f6acfaf9187a4d687dc24129ca45e3b8691a5b79
+verification:
+  status: cited

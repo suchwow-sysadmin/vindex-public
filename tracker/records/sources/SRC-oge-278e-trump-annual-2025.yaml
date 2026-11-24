@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-oge-278e-trump-annual-2025
+title: OGE Form 278e, Donald J. Trump, President of the United States, annual report for calendar
+  year 2025 (847 pages)
+url: https://oge.box.com/shared/static/zycb5i2ny8kssm51uzqm8ygyq2zkpkqq.pdf
+source_type: government_publication
+publisher: U.S. Office of Government Ethics
+retrieved_on: 2026-11-19
+content_sha256: 84b5987e4c8a418188600bea1e1ba6b44e0d5735cdd757cee5aba551977ca402
+verification:
+  status: cited

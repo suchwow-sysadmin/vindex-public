@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-18-202
+title: 18 U.S.C. § 202, Definitions
+url: https://www.law.cornell.edu/uscode/text/18/202
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+verification:
+  status: cited
+retrieved_on: 2026-11-15
+content_sha256: 015f30068506d41e2c7e4adee6776102b67eb387ec396a5bd8e49c378a043b43

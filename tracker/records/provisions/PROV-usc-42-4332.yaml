@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-42-4332
+title: "National Environmental Policy Act: environmental review of major federal actions"
+provision_type: statute
+citation: "42 U.S.C. § 4332"
+bluebook:
+  title: 42
+  code: "U.S.C."
+  sections: "4332"
+text_excerpt: "major Federal actions significantly affecting the quality of the human environment"
+primary_source: SRC-lii-usc-42-4332
+notes: "NPS prepared an environmental assessment and FONSI (Aug. 28, 2025) for the project; NCPC adopted the EA and issued its own FONSI on Apr. 6, 2026. The National Trust's complaint alleged a NEPA violation (SRC-ddc-25cv4316-opinion-2026-02-26); no fetched court ruling decides it."
+verification:
+  status: cited

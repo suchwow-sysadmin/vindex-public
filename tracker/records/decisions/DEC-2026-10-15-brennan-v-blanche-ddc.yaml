@@ -1,0 +1,29 @@
+kind: Decision
+id: DEC-2026-10-15-brennan-v-blanche-ddc
+court: district_court
+court_name: United States District Court for the District of Columbia
+case_name: Brennan v. Blanche
+docket_number: 26-cv-2323
+decision_date: "2026-10-15"
+docket_type: other
+order_type: dismissal
+reasoning_provided: true
+citation: >-
+  Brennan v. Blanche, No. 26-cv-2323 (JMC), ECF 33 (D.D.C. Oct. 15, 2026) (memorandum opinion)
+summary: >-
+  "Defendants' motion to dismiss, ECF 21, is GRANTED. Brennan's motion for a preliminary injunction, ECF 2, is
+  DENIED AS MOOT." The court held that the plaintiff "lacks standing to pursue his claims."
+judges:
+  - ACT-jia-m-cobb
+sources:
+  - SRC-govinfo-dcd-26cv2323-brennan-opinion-2026-10-15
+notes: >-
+  A ruling on standing in a records-preservation suit, not on whether any investigation is vindictive. The court
+  wrote: "Brennan's allegations—that he is being targeted by the Trump Administration not because of his conduct,
+  but because he has opposed the current president—are deeply concerning. If he was eventually able to prove
+  those allegations true, that would certainly suggest that his potential prosecution is vindictive. But even
+  taking all of Brennan's allegations to be truthful at this stage, the injury he alleges is simply too
+  attenuated". The opinion records that, per the plaintiff, "to date" the inquiries "have not resulted in an
+  indictment." The court does not find the allegations true.
+verification:
+  status: draft

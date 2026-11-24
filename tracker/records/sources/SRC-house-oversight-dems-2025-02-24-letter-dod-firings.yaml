@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-oversight-dems-2025-02-24-letter-dod-firings
+title: "Letter from House Oversight Committee Democrats to Secretary Hegseth about the DoD firings (Feb. 24, 2025) [congressional letter, context only]"
+url: https://oversightdemocrats.house.gov/imo/media/doc/2025-02-24.GEC%20and%20MFA%20to%20Hegseth%20re%20DOD%20Firings%20FINAL.pdf
+source_type: other
+publisher: "House Committee on Oversight and Government Reform, minority members. Context only: no fact in any record rests on it."
+published_on: 2025-02-24
+retrieved_on: 2026-11-19
+content_sha256: 694488eb92e23dd84d2c894009fd208f9a17920fc3b229779b3bf4c5f623eaaf
+verification:
+  status: cited

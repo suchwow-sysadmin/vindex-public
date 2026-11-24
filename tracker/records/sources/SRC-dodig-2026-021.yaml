@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-dodig-2026-021
+title: DoD Inspector General, Evaluation of the Secretary of Defense's Reported Use of a Commercially Available Messaging Application for Official Business, Report No. DODIG-2026-021 (Dec. 2, 2025)
+url: https://media.defense.gov/2025/Dec/04/2003834916/-1/-1/1/DODIG_2026_021.PDF
+source_type: government_publication
+publisher: DoD Office of Inspector General (retrieved from media.defense.gov through a browser; byte-identical to the d3i6fh83elv35t.cloudfront.net copy fetched the same day)
+published_on: 2025-12-02
+retrieved_on: 2026-11-19
+content_sha256: 4645d07441f67d1ad2d2730da7f0b3ff6811cd6641d0fa318828264cfaa92f95
+verification:
+  status: cited

@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-scotus-docket-24a1007
+title: Docket for No. 24A1007, A.A.R.P. v. Trump (U.S.), including the April 19, 2025 order
+url: https://www.supremecourt.gov/docket/docketfiles/html/public/24a1007.html
+source_type: court_filing
+publisher: Supreme Court of the United States
+retrieved_on: 2026-11-19
+content_sha256: 22fae4464242797e170106b9dead72979383353df7d489620a58e4c69ca1821d
+verification:
+  status: draft

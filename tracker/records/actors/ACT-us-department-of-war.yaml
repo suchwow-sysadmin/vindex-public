@@ -1,0 +1,12 @@
+kind: Actor
+id: ACT-us-department-of-war
+name: United States Department of War (Department of Defense)
+actor_type: institution
+sources:
+  - SRC-courtney-2026-09-14-bridge-aircraft-fact-sheet
+  - SRC-sfrc-minority-2026-10-whose-interests
+notes: Recipient of record of the Qatar 747-8. The Secretary is ACT-pete-hegseth (office title
+  'Secretary of War' on the White House cabinet page). The Air Force operates the aircraft as the
+  VC-25B Bridge. Use this record for departmental acts not tied to a named officeholder.
+verification:
+  status: draft

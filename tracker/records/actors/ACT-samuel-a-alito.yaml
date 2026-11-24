@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-samuel-a-alito
+name: Samuel A. Alito, Jr.
+actor_type: person
+offices:
+  - title: Associate Justice
+    body: Supreme Court of the United States
+    branch: judicial
+    start: 2006-01-31
+sources:
+  - SRC-scotus-current-members
+verification:
+  status: draft

@@ -1,0 +1,14 @@
+kind: Payment
+id: PAY-2025-08-29-nasa-cctcap-mod-67-to-spacex
+payer: ACT-us-nasa
+payee: ACT-spacex
+amount: 400000000
+currency: USD
+date: 2025-08-29
+purpose: "NASA Commercial Crew Transportation Capability (CCtCap) contract NNK17MA01T, modification 67 (delivery order)"
+basis: official_disclosure
+sources:
+  - SRC-usaspending-spacex-top-transactions-2025-01-20-to-2026-11-19
+notes: "This is one contract action (modification or order) that is also counted inside the fiscal-year aggregate for NASA and SpaceX; do not add the two. Action date 2025-08-29, after Musk's special Government employee service ended (2025-05-28, ACT-elon-musk). Award ID NNK17MA01T, parent IDV NNK14MA74C, mod 67 (SRC-usaspending-spacex-top-transactions-2025-01-20-to-2026-11-19)."
+verification:
+  status: draft

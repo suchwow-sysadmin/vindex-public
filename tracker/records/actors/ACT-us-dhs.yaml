@@ -1,0 +1,11 @@
+kind: Actor
+id: ACT-us-dhs
+name: United States Department of Homeland Security
+actor_type: institution
+sources:
+  - SRC-mnd-26cv628-opinion-2026-02-02
+  - SRC-ddc-26cv1007-amended-complaint-2026-06-18
+notes: >-
+  Parent department of ICE, CBP and the U.S. Border Patrol. Named as a defendant in No. 26-cv-628 (D. Minn.) and No. 1:26-cv-01007 (D.D.C.). Its official X account posted the Jan. 7 and Jan. 24, 2026 statements quoted in the Minneapolis shooting records. Use for departmental acts not tied to a named officeholder.
+verification:
+  status: draft

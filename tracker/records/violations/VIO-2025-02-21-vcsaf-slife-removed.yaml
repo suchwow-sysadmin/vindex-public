@@ -1,0 +1,61 @@
+kind: Violation
+id: VIO-2025-02-21-vcsaf-slife-removed
+title: >-
+  Air Force Vice Chief of Staff Gen. Slife left the office after the Secretary of Defense
+  requested nominations on February 21, 2025
+date_occurred: "2025-02-21"
+date_discovered: "2025-02-21"
+branch: executive
+category: CAT-separation-of-powers
+severity: medium
+summary: >-
+  On Feb. 21, 2025 the Secretary of Defense requested nominations for the Air Force Vice Chief of
+  Staff and named Gen. James Slife as the incumbent, giving no reason beyond thanking him for his
+  service. Slife’s official Air Force biography lists the Vice Chief post as "December
+  2023-February 2025". The Vice Chief post then stayed without a Senate-confirmed holder until
+  Gen. John D. Lamontagne, whose biography lists the post from "February 2026". The legal
+  question: no statute or rule was identified in the records fetched that requires a reason for
+  ending a Vice Chief’s service, and the statute for the post (10 U.S.C. § 9034) was not
+  retrieved. Recorded as alleged for that reason only. No official statement fetched raises
+  civilian control or nonpartisanship.
+description: >-
+  Announcement and date: the Department’s release of Feb. 21, 2025 (quoted in the CNO record)
+  names "General James Slife" as the incumbent Air Force Vice Chief of Staff. Who decided: the
+  President’s Truth Social post says "I have also directed Secretary Hegseth to solicit
+  nominations for five additional high level positions"; the Secretary issued the request. Stated
+  reason: none. The Air Force biography of Slife (current as of July 2025) lists "26. December
+  2023-February 2025, Vice Chief of Staff of the U.S. Air Force". Replacement and appointment: the
+  Air Force biography of Gen. John D. Lamontagne (current as of March 2026) lists "February
+  2026-present, Vice Chief of Staff of the U.S. Air Force". The Senate list shows PN702, "Gen.
+  John D. Lamontagne, to be General", received 2025-12-15 and confirmed 2026-01-30; the list does
+  not name the position, so tying PN702 to the Vice Chief post rests on the dates and the
+  biography. Press reports that an earlier nominee for the post was withdrawn were not fetched and
+  are not recorded.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pete-hegseth
+    role: primary
+  - actor: ACT-james-c-slife
+    role: target
+defense_claimed: >-
+  No reason beyond the release line: "Under President Trump, we are putting in place new
+  leadership that will focus our military on its core mission of deterring, fighting and winning
+  wars."
+legal_status: alleged
+status: resolved
+sources:
+  - SRC-war-gov-2025-02-21-hegseth-general-officer-nominations
+  - SRC-truthsocial-2025-02-21-trump-caine-nomination
+  - SRC-af-bio-slife
+  - SRC-af-bio-lamontagne
+  - SRC-senate-noms-confirmed-noncivilian-xml
+  - SRC-ap-2025-02-22-trump-fires-brown
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources. Removed officer: ACT-james-c-slife.
+  Replacement: ACT-john-d-lamontagne. 10 U.S.C. § 9034 was not retrieved (HTTP 403 to a scripted
+  fetch), so no Provision is linked. Gaps: how the post was filled between Feb. 2025 and Feb. 2026
+  (no official source fetched), the Senate record of the Vice Chief nomination by title, any
+  written reason.
+verification:
+  status: draft

@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-const-amend1-speech-press
+title: Free Speech and Free Press Clauses (First Amendment)
+provision_type: constitution
+citation: U.S. Const. amend. I
+bluebook:
+  amendment: 1
+text_excerpt: or abridging the freedom of speech, or of the press
+primary_source: SRC-nara-bill-of-rights-transcript
+notes: Excerpt checked against the NARA Bill of Rights transcript. Added for the FCC and Paramount
+  record, where Commissioner Gomez's dissent asserts a First Amendment violation. No court has ruled
+  on that assertion in the sources reviewed.
+verification:
+  status: cited

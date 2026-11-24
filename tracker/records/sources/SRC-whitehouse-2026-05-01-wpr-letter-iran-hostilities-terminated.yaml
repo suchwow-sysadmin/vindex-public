@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-whitehouse-2026-05-01-wpr-letter-iran-hostilities-terminated
+title: "President Trump letter to the President pro tempore of the Senate, May 1, 2026, on U.S. forces posture and the Iran hostilities (White House copy, PDF)"
+url: https://assets.ctfassets.net/6hn51hpulw83/5O4BjM9u32bYJKjwwFbeFl/3df651ec7077bb017cf2e939ee954bc6/P20260501-Trump.pdf
+source_type: government_publication
+publisher: The White House
+published_on: 2026-05-01
+retrieved_on: 2026-11-19
+content_sha256: 912e6a38f077edfde03c62045feb30c46e46bc550cf72e23ace373c825a3d22f
+verification:
+  status: cited

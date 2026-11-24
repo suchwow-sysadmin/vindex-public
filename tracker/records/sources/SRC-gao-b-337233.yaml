@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337233
+title: 'GAO B-337233, Department of the Interior—Applicability of the Impoundment Control Act to Pause of Large-Scale Water Recycling and Reuse Program (decision of 2025-07-23)'
+url: https://www.gao.gov/assets/890/880282.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-07-23
+retrieved_on: 2026-11-19
+content_sha256: 0f087e4becf37011d161d9bb5e46843910024c8ea9830dfb0603eb985903aa5a
+verification:
+  status: cited

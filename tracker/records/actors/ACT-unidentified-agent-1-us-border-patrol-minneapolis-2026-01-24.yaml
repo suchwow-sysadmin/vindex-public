@@ -1,0 +1,14 @@
+kind: Actor
+id: ACT-unidentified-agent-1-us-border-patrol-minneapolis-2026-01-24
+name: Unidentified agent 1, U.S. Border Patrol, Minneapolis, 2026-01-24
+actor_type: unidentified
+agency: ACT-us-border-patrol
+incident_date: 2026-01-24
+sources:
+  - SRC-dhs-x-2026-01-24-border-patrol-minneapolis-statement
+  - SRC-ddc-26cv1007-amended-complaint-2026-06-18
+  - SRC-hassan-2026-02-19-letter-to-dhs-oig
+notes: >-
+  A Senate letter describes the shooters as "a Border Patrol Agent and a Customs and Border Protection Officer." The State of Minnesota's court filing (ECF No. 17, para. 72) says "two masked officers shot and killed him" and (para. 75) that "the federal government has not provided the identities of the masked federal agents who shot Mr. Pretti to the BCA or HCAO." DHS's Jan. 24, 2026 post says "an agent fired defensive shots." No official source reviewed names this person. Which of the two shooters held which title is not stated in the sources reviewed.
+verification:
+  status: draft

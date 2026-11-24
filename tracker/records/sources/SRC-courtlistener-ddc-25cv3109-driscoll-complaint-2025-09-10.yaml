@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-courtlistener-ddc-25cv3109-driscoll-complaint-2025-09-10
+title: >-
+  Complaint, Driscoll v. Patel, No. 1:25-cv-03109 (D.D.C. Sept. 10, 2025) (ECF 1)
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284697/gov.uscourts.dcd.284697.1.0_1.pdf
+source_type: court_filing
+publisher: U.S. District Court, D.D.C. (RECAP archive, storage.courtlistener.com); filed by the plaintiffs
+published_on: "2025-09-10"
+retrieved_on: "2026-11-19"
+content_sha256: 53714462d7e6787f837f814e5a5961893a8b70ae4acd6bfaf74994574d0c3ae8
+verification:
+  status: cited

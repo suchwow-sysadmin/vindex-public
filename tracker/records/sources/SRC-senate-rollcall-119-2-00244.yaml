@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-rollcall-119-2-00244
+title: "U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 244: On the Concurrent Resolution H.Con.Res. 89, Iran hostilities (Sept. 24, 2026)"
+url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00244.htm
+source_type: government_publication
+publisher: U.S. Senate
+published_on: 2026-09-24
+retrieved_on: 2026-11-19
+content_sha256: 5305093ea040f0ea06ff6592a38cc3ce6109f66e14940215960feba5dfed5bce
+verification:
+  status: cited

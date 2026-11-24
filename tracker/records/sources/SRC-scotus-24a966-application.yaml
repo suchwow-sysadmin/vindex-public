@@ -1,0 +1,15 @@
+kind: Source
+id: SRC-scotus-24a966-application
+title: >-
+  Application to stay the judgments, Trump v. Wilcox and Bessent v. Harris, No. 24A966 (U.S. filed
+  Apr. 9, 2025), with appendix
+url: >-
+  https://www.supremecourt.gov/DocketPDF/24/24A966/355164/20250409132337552_Wilcox-Harris%20Appl.pdf
+source_type: court_filing
+publisher: >-
+  Supreme Court of the United States (docket filing by the Solicitor General)
+published_on: "2025-04-09"
+retrieved_on: "2026-11-19"
+content_sha256: 74b0b6fd848a458101aba4c6e8658792d1c879706a63d96f7f6aecd25d450c8e
+verification:
+  status: cited

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-mnd-26cv107-order-2026-01-28
+title: Juan T.R. v. Noem, No. 26-cv-0107 (PJS/DLM) (D. Minn. Jan. 28, 2026), Order, ECF No. 10
+url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.230171/gov.uscourts.mnd.230171.10.0_2.pdf
+source_type: court_opinion
+publisher: CourtListener (Free Law Project) RECAP archive, mirroring the D. Minn. docket
+published_on: 2026-01-28
+retrieved_on: 2026-11-19
+content_sha256: b18a98d60b2c3ede323cb17f687f74f087682c6dc4de69d026348966e19de089
+verification:
+  status: draft

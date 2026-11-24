@@ -1,0 +1,23 @@
+kind: Provision
+id: PROV-usc-10-152
+title: "Chairman of the Joint Chiefs of Staff: appointment; grade and rank"
+provision_type: statute
+citation: 10 U.S.C. § 152
+bluebook:
+  title: 10
+  code: U.S.C.
+  sections: "152"
+text_excerpt: >-
+  The Chairman serves at the pleasure of the President for a term of four years, beginning on
+  October 1 of an odd-numbered year.
+primary_source: SRC-ousc-10-152
+notes: >-
+  Subsection (a)(1). Subsection (b)(1): the President may appoint an officer as Chairman only if
+  the officer has served as the Vice Chairman, as the Chief of Staff of the Army, the Chief of
+  Naval Operations, the Chief of Staff of the Air Force, the Commandant of the Marine Corps or the
+  Chief of Space Operations, or as the commander of a unified or specified combatant command.
+  Subsection (b)(2): "The President may waive paragraph (1) in the case of an officer if the
+  President determines such action is necessary in the national interest." Text is as of Public
+  Law 119-120 (Oct. 7, 2026).
+verification:
+  status: cited

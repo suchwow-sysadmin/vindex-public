@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-npr-2026-05-12-duffy-road-trip-sponsors
+title: Transportation Secretary Duffy filmed a reality show, funded by firms he regulates (NPR)
+url: https://www.npr.org/2026/05/12/nx-s1-5818190/sean-duffy-road-trip-reality-show-sponsors
+source_type: news
+publisher: NPR
+published_on: 2026-05-12
+retrieved_on: 2026-11-22
+content_sha256: 13fd36c942d91ed4d9b6cb5cac24aaff8c7a3efd20e74935043cd6626a6e1d1a
+verification:
+  status: cited
+  notes: Hash is of the HTML page and may drift if the site template changes. No article copy is stored in the repo.

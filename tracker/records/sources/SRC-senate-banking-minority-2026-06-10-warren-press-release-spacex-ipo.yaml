@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-banking-minority-2026-06-10-warren-press-release-spacex-ipo
+title: "Senate Banking minority press release: Warren Calls on SEC to Delay SpaceX IPO, June 10, 2026"
+url: https://www.banking.senate.gov/newsroom/minority/warren-calls-on-sec-to-delay-spacex-ipo
+source_type: government_publication
+publisher: "U.S. Senate Committee on Banking, Housing, and Urban Affairs (minority)"
+published_on: 2026-06-10
+retrieved_on: 2026-11-19
+content_sha256: e8b265497736a350e5287410141df6fd7c1d8031ba1f4d9c1b811cef94903a5f
+verification:
+  status: cited

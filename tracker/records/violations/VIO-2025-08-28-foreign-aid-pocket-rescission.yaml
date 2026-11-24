@@ -1,0 +1,71 @@
+kind: Violation
+id: VIO-2025-08-28-foreign-aid-pocket-rescission
+title: Special message proposing a $4 billion foreign-aid rescission, with the funds withheld until they expired
+date_occurred: 2025-08-28
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  On August 28, 2025, with the funds set to expire on September 30, the President sent Congress a
+  special message proposing to rescind about $4 billion of foreign-aid appropriations. The district
+  court records that the Government's counsel "asserted that the agencies would not obligate the funds
+  for which the President had proposed rescission regardless of whether Congress acted to rescind its
+  appropriations." Judge Ali enjoined that on Sept. 3, 2025, holding that "unless and until Congress
+  votes to rescind the budget authority, the funds appropriated 'shall be made available for
+  obligation.'" The Supreme Court stayed the injunction on Sept. 26, 2025 and said that order "should
+  not be read as a final determination on the merits." Whether the withholding was unlawful has not
+  been finally decided in the sources reviewed.
+description: >-
+  Sequence per the district court's opinion: the D.C. Circuit's Aug. 28 mandate issued, and "Later that
+  evening, the President transmitted a special message to Congress proposing that Congress rescind a
+  portion of the funds, totaling approximately $4 billion." The court adds that "To date, Congress has
+  not acted on the proposal to rescind those funds." Counsel said the agencies would obligate roughly
+  $6.5 billion of the expiring funds. The Supreme Court order describes the injunction as "directing
+  the Executive to obligate roughly $10.5 billion of appropriated aid funding set to expire on
+  September 30. Of that $10.5 billion, $4 billion was proposed to be rescinded in a 'special
+  message' transmitted pursuant to the Impoundment Control Act." Justice Kagan's dissent calls it "the
+  refusal of the President and his officers to obligate and spend billions of dollars" that Congress
+  appropriated, and says the stay "prevent[s] the funds from reaching their intended recipients" for
+  all time because of their impending expiration.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-russ-vought
+    role: primary
+  - actor: ACT-marco-rubio
+    role: enabling
+defense_claimed: >-
+  Per the district court, the Government said its agencies would "respect the special message by
+  withholding the funds from obligation and otherwise refraining from taking steps to obligate funds
+  proposed for rescission," and that the President is not an "agency" whose special message the APA
+  lets a court review. Per the Supreme Court order, the Government argued the Impoundment Control Act
+  precludes the grantees' suit and that harms to the Executive's conduct of foreign affairs
+  outweigh the grantees' harm; the Court found "a sufficient showing" on both, preliminarily.
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+decisions:
+  - DEC-2025-09-03-avac-v-state-ddc
+  - DEC-2025-09-26-state-v-avac
+legal_status: contested
+status: contested
+sources:
+  - SRC-ddc-2025-09-03-avac-global-health-opinion
+  - SRC-scotus-order-25a269-2025-09-26
+  - SRC-scotus-docket-25a269
+  - SRC-gao-b-337805
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. GAO reviewed this message in B-337805
+  (Sept. 12, 2025, SRC-gao-b-337805). It concluded none of the 15 proposed rescissions was
+  mislabelled as a rescission rather than a deferral, and stated: "GAO has previously concluded that the
+  ICA does not permit the withholding of funds past their date of expiration, even if the 45-day period
+  for congressional consideration has not passed." That is GAO's legal position, written before the
+  funds expired; it is not a finding that this withholding already violated the ICA, so legal_status
+  stays contested. GAO also noted the message reached the Senate on Sept. 8, 2025, eleven days after
+  the House, and that the Department of State and USAID did not respond to its questions. The later
+  Sept. 25, 2026 message is recorded in VIO-2026-09-25-special-message-withholding-past-expiration. The Aug. 28 date is the transmittal date stated in
+  the district court opinion; the special message itself (ECF 129-1) was not fetched. Members of
+  Congress who filed amicus briefs appear on the Supreme Court docket and are not recorded here.
+verification:
+  status: draft

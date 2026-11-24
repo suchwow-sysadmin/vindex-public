@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-mnd-26cv628-opinion-2026-02-02
+title: Minnesota Bureau of Criminal Apprehension v. Noem, No. 26-cv-628 (ECT/DTS), Opinion and Order, ECF No. 24 (D. Minn. Feb. 2, 2026)
+url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.230788/gov.uscourts.mnd.230788.24.0.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Minnesota (via CourtListener RECAP)
+published_on: 2026-02-02
+retrieved_on: 2026-11-19
+content_sha256: beec6289a86f3abdcbae317f05232aea0c08e56e948cee38646e0c94a2bbda21
+verification:
+  status: draft

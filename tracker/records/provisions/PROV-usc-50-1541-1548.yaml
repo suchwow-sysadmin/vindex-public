@@ -1,0 +1,15 @@
+kind: Provision
+id: PROV-usc-50-1541-1548
+title: War Powers Resolution
+provision_type: statute
+citation: 50 U.S.C. §§ 1541–1548
+bluebook:
+  title: 50
+  code: U.S.C.
+  sections: "1541"
+  sections_to: "1548"
+text_excerpt: within 48 hours
+primary_source: SRC-lii-usc-50-1543
+notes: Excerpt is from § 1543, one section inside the cited range.
+verification:
+  status: cited

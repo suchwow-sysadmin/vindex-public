@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-rollcall-119-1-00213
+title: "U.S. Senate Roll Call Vote 119th Congress, 1st Session, Vote 213: Confirmation of Lt. Gen. John D. Caine (Retired) to be General and Chairman of the Joint Chiefs of Staff (XML)"
+url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00213.xml
+source_type: government_publication
+publisher: "U.S. Senate"
+published_on: 2025-04-11
+retrieved_on: 2026-11-19
+content_sha256: 9d20fd04d22d82a08569e2fa70f0560c79190a1cc2b020ce7a76f0b229df43d9
+verification:
+  status: cited

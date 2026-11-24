@@ -1,0 +1,20 @@
+kind: Provision
+id: PROV-pl-118-50-div-h-sec-2a1-prohibition
+title: >-
+  Foreign adversary controlled applications prohibition, sec. 2(a)(1)
+provision_type: other
+citation: Pub. L. No. 118-50, div. H, 138 Stat. 955 (2024)
+text_excerpt: >-
+  It shall be unlawful for an entity to distribute, maintain, or update (or enable the distribution,
+  maintenance, or updating of) a foreign adversary controlled application by carrying out, within
+  the land or maritime borders of the United States, any of the following:
+primary_source: SRC-govinfo-plaw-118-50
+notes: >-
+  Uncodified in the Statutes at Large print (noted at 15 U.S.C. 9901 note); provision_type is other
+  for the same reason as PROV-pl-119-38-epstein-files-transparency-act: the validator's statute
+  renderer handles only U.S.C. citations. Sec. 2(a)(1)(A) and (B) then list the covered acts:
+  providing services to distribute, maintain or update the application through a marketplace such as
+  an online mobile app store, and providing internet hosting services to enable that. Division H was
+  approved Apr. 24, 2024 (Statutes at Large print, legislative history note).
+verification:
+  status: cited

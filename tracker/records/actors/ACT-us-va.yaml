@@ -1,0 +1,10 @@
+kind: Actor
+id: ACT-us-va
+name: United States Department of Veterans Affairs
+actor_type: institution
+sources:
+  - SRC-usaspending-oracle-by-agency-2025-01-20-to-2025-09-30
+notes: Executive-branch department. Recorded as the awarding agency in Payment records drawn from USAspending.gov.
+  Use this record for departmental acts not tied to a named officeholder.
+verification:
+  status: draft

@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-50-1543
+title: 50 U.S.C. § 1543, Reporting requirement
+url: https://www.law.cornell.edu/uscode/text/50/1543
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+verification:
+  status: cited
+retrieved_on: 2026-11-15
+content_sha256: b392318b08df4f42ef3f385718e4be7fb03b396048ca29614c0ca6be955e769f

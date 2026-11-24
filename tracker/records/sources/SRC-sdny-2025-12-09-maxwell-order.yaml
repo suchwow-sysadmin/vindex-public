@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-sdny-2025-12-09-maxwell-order
+title: >-
+  United States v. Maxwell, 20 Cr. 330 (PAE), Dkt. 820, Opinion and Order (Dec. 9, 2025), granting DOJ motion under the Epstein Files Transparency Act
+url: https://nysd.uscourts.gov/sites/default/files/2025-12/PAE%20Maxwell%20Opinion%202025.12.09%20(As%20Docketed).pdf
+source_type: court_opinion
+publisher: >-
+  U.S. District Court, Southern District of New York
+published_on: 2025-12-09
+retrieved_on: 2026-11-19
+content_sha256: 9069eb9b8e9b304956deb92182fd1e5ba84c862674eec14832c47242b3c3c630
+verification:
+  status: draft

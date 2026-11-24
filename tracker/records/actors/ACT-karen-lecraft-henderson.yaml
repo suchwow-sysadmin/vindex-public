@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-karen-lecraft-henderson
+name: Karen LeCraft Henderson
+actor_type: person
+offices:
+  - title: Circuit Judge
+    body: U.S. Court of Appeals for the D.C. Circuit
+    branch: judicial
+sources:
+  - SRC-dccir-2025-08-13-global-health-council-opinion
+notes: Office as stated in the cited opinion. Start date not stated there. Recorded as a judge on an impoundment ruling, not as an accused official.
+verification:
+  status: draft

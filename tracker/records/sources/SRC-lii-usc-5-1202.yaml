@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-lii-usc-5-1202
+title: >-
+  5 U.S.C. 1202 (Merit Systems Protection Board, term of office and removal)
+url: https://www.law.cornell.edu/uscode/text/5/1202
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-20"
+content_sha256: ba52a3463f93e46888213815eba13dcd91052aa93646c7ecf8aec2c87d103463
+verification:
+  status: cited

@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-abc-2026-08-06-qatar-jet-no-final-decision
+title: "'No final decision' on future of Qatar-donated Air Force One after Trump's term, White House
+  official says (ABC News)"
+url: https://abcnews.com/US/final-decision-future-qatar-donated-air-force-after/story?id=135413499
+source_type: news
+publisher: ABC News
+published_on: 2026-08-06
+retrieved_on: 2026-11-19
+content_sha256: 29c9d39c9c91f295c7e63ec5341ebfa4810f6e36b9d26ea5a61e9f16b9a0976c
+verification:
+  status: cited

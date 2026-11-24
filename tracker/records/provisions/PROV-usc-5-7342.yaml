@@ -1,0 +1,21 @@
+kind: Provision
+id: PROV-usc-5-7342
+title: Foreign Gifts and Decorations Act (receipt and disposition of foreign gifts)
+provision_type: statute
+citation: 5 U.S.C. § 7342
+bluebook:
+  title: 5
+  code: U.S.C.
+  sections: "7342"
+text_excerpt: a tangible gift of more than minimal value is deemed to have been accepted on behalf
+  of the United States and, upon acceptance, shall become the property of the United States
+primary_source: SRC-lii-usc-5-7342
+sources:
+  - SRC-fr-2026-01805-gifts-calendar-year-2024
+notes: Subsection (a)(1)(E) includes 'the President and the Vice President' in the definition of
+  'employee' (same page). The State Department listing the statute requires is the Federal Register
+  notice in sources; the only listing found, 91 FR 3949 (Jan. 29, 2026), covers calendar year 2024
+  (the prior administration). No listing for calendar year 2025 or 2026 had been published as of
+  2026-11-19 on a Federal Register search.
+verification:
+  status: cited

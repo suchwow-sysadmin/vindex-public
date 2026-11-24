@@ -1,0 +1,15 @@
+kind: Payment
+id: PAY-2026-fy2026-dod-to-spacex
+payer: ACT-us-department-of-war
+payee: ACT-spacex
+amount: 2231046361.85
+currency: USD
+period_start: 2025-10-01
+period_end: 2026-09-30
+purpose: "Federal contract and other award obligations to SpaceX, Department of Defense (Air Force and Space Force actions), fiscal 2026 (2025-10-01 to 2026-09-30)"
+basis: official_disclosure
+sources:
+  - SRC-usaspending-spacex-by-agency-2025-10-01-to-2026-09-30
+notes: "Figure is the net sum of federal action obligations (USAspending transaction level, including modifications and deobligations) with action dates in the period, as of retrieval 2026-11-19. It is obligated money, not cash paid or outlays, and USAspending data can be revised. A contract award is not evidence of wrongdoing, and no source reviewed alleges that this award was improper. Query: POST https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/ with the request body in the cited Source title; the agency row is taken from the response. Recipients matching 'SPACE EXPLORATION TECHNOLOGIES' (all award types). USAspending names the awarding agency 'Department of Defense'; the payer actor is the Department of War record, which covers the same department. This period falls after Musk's special Government employee service ended on 2025-05-28 (ACT-elon-musk); no source reviewed ties him to these awards."
+verification:
+  status: draft

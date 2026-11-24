@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-40-8106
+title: "40 U.S.C. § 8106 (Legal Information Institute)"
+url: "https://www.law.cornell.edu/uscode/text/40/8106"
+source_type: primary_law
+publisher: Cornell Legal Information Institute
+retrieved_on: 2026-11-19
+content_sha256: 4c2d60f899f7430dbf0ddda07a023cbb833d2b40c9649461541a1b939a47e865
+verification:
+  status: cited

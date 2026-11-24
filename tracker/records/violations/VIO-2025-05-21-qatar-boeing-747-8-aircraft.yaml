@@ -1,0 +1,80 @@
+kind: Violation
+id: VIO-2025-05-21-qatar-boeing-747-8-aircraft
+title: Pentagon accepted a Boeing 747-8 from Qatar for presidential use; senators allege an
+  unconsented foreign emolument
+date_occurred: 2025-05-21
+branch: executive
+category: CAT-emoluments
+severity: high
+summary: On May 21, 2025 the Pentagon said the Secretary of Defense had accepted a Boeing 747 from
+  Qatar. The Air Force converted it into the VC-25B Bridge, which entered presidential service on
+  July 1, 2026. Senators say the gift required the consent of Congress and that the plan to hand the
+  plane to the Trump presidential library would make it a personal benefit to the President. The
+  Pentagon says it accepted the aircraft 'in accordance with all federal rules and regulations' and
+  the White House says it is a gift to the Air Force. No court, inspector general or other official
+  body has ruled in the sources reviewed.
+description: Law. The Foreign Emoluments Clause bars a person holding an office of profit or trust
+  from accepting 'any present' from a foreign State without the consent of Congress. 5 U.S.C. 7342
+  gives consent only for narrow cases and treats a tangible gift of more than minimal value as
+  accepted 'on behalf of the United States'; it defines 'employee' to include the President and the
+  Vice President. What the sources show. S. Res. 244 (introduced May 21, 2025, text in the
+  Congressional Record) recites that the President 'reportedly plans' to accept the plane for use as
+  Air Force One and 'transfer that plane nominally to the Donald J. Trump Presidential Library
+  shortly before the expiration of the term', and would withhold the Senate's consent. Nine senators
+  asked the DoD Inspector General on May 13, 2025 for an inquiry. Rep. Courtney's September 2026
+  fact sheet dates Hegseth's formal acceptance 'on behalf of the US Air Force' to May 21, 2025. The
+  Senate Foreign Relations minority report says the Department accepted the aircraft, 'valued at
+  approximately $400 million', and that the President 'has repeatedly suggested that the plane will
+  eventually be transferred to his presidential library'. Not established. The recipient of record
+  is the Department, not the President. The July 2025 MOU is reported to leave the aircraft with the
+  DoD 'in its sole discretion'; no sourced document shows a transfer to the President or the
+  library, and the White House said on August 6, 2026 that no final decision has been made. Whether
+  the clause reaches a gift accepted by a department for official use, whether Congress consented,
+  and whether the planned library transfer would change the analysis are legal questions no
+  authority in the sources has answered. Outcome of the DoD IG request is not in the sources.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pete-hegseth
+    role: enabling
+  - actor: ACT-us-department-of-war
+    role: enabling
+defense_claimed: "Pentagon spokesman Sean Parnell, May 21, 2025: 'The secretary of defense has
+  accepted a Boeing 747 from Qatar in accordance with all federal rules and regulations.' White
+  House press secretary Karoline Leavitt, as reported by Defense News on May 20, 2025: 'Because it
+  is the United States Air Force that is accepting the plane ... the President, frankly, has nothing
+  to do with it. It's the Air Force's project to take on.' The outlet also reports she denied it was
+  a personal donation or gift to Trump. The reported MOU says: 'The donation is unconditional, and
+  the aircraft may be used or disposed of by the DOD in its sole discretion', and that nothing in it
+  is 'an offer, promise, or acceptance of any form of bribery, undue influence, or corrupt
+  practice', calling it a 'bona fide gift'."
+provisions:
+  - PROV-const-art1-s9-c8
+  - PROV-usc-5-7342
+loopholes:
+  - LOOP-emoluments-enforcement
+payments:
+  - PAY-2025-05-21-qatar-747-8-to-department-of-war
+legal_status: contested
+status: ongoing
+sources:
+  - SRC-sfrc-minority-2026-10-whose-interests
+  - SRC-courtney-2026-09-14-bridge-aircraft-fact-sheet
+  - SRC-crec-2025-05-21-s-res-244
+  - SRC-schiff-2025-05-13-dod-ig-letter
+  - SRC-warren-2025-08-06-meink-letter
+  - SRC-blumenthal-2025-05-13-thune-emoluments-letter
+  - SRC-cnn-2025-05-21-pentagon-accepts-qatar-jet
+  - SRC-abc-2025-07-28-qatar-jet-mou
+  - SRC-defensenews-2025-05-20-meink-qatar-jet
+  - SRC-abc-2026-08-06-qatar-jet-no-final-decision
+  - SRC-lii-usc-5-7342
+notes: "Draft written 2026-11-19 from fetched, hashed sources. Primary acceptance documents were not
+  obtained: the Pentagon statement (war.gov), Air Force releases (af.mil, 2026-05-01 and 2026-06-19)
+  and the MOU. The Parnell quote is from CNN, the Leavitt quotes from Defense News, the MOU quotes
+  from ABC News, all secondary. Hegseth is listed as enabling (accepting official) and Trump as
+  primary because the Senate resolution and letters allege the benefit runs to him; that allegation
+  is contested. Meink's June 5, 2025 testimony that retrofit would cost 'probably less than $400
+  million' appears only in Rep. Courtney's fact sheet."
+verification:
+  status: draft

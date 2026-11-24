@@ -1,0 +1,15 @@
+kind: Provision
+id: PROV-usc-18-401
+title: Power of court to punish contempt
+provision_type: statute
+citation: 18 U.S.C. § 401
+bluebook:
+  title: 18
+  code: U.S.C.
+  sections: "401"
+text_excerpt: Disobedience or resistance to its lawful writ, process, order, rule, decree, or command
+primary_source: SRC-lii-usc-18-401
+notes: Subsection (3). The court opinions in J.G.G. also rely on Fed. R. Crim. P. 42(a)(2) for
+  criminal-contempt prosecutions; that rule was not fetched and has no record here.
+verification:
+  status: cited

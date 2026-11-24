@@ -1,0 +1,38 @@
+kind: Decision
+id: DEC-2025-08-08-jgg-dccir-mandamus
+court: court_of_appeals
+court_name: U.S. Court of Appeals for the D.C. Circuit
+case_name: J.G.G. v. Trump
+docket_number: 25-5124
+decision_date: 2025-08-08
+docket_type: other
+order_type: vacatur
+reasoning_provided: true
+citation: 147 F.4th 1044 (D.C. Cir. 2025) (per curiam)
+summary: "The panel dismissed the Government's appeal for want of appellate jurisdiction and, over
+  Judge Pillard's dissent, granted mandamus and vacated the April 16 probable-cause order. Per
+  curiam: \"We grant the appellees' motion to dismiss the appeal for lack of appellate
+  jurisdiction.\" \"Judge Katsas and Judge Rao conclude that the government has satisfied the
+  stringent requirements for a writ of mandamus. The Court therefore grants the government's
+  petition for mandamus and vacates the district court's probable-cause order. Judge Pillard
+  dissents from the grant of mandamus and the vacatur.\" The Government's position as the opinion
+  states it: \"According to the government, the TRO barred only the removal of class members from
+  United States territory, which had already occurred before the TRO was entered.\" Katsas: \"Thus,
+  the TRO cannot support a criminal-contempt conviction here.\" Pillard opens: \"The rule of law
+  depends on obedience to judicial orders.\""
+judges:
+  - ACT-cornelia-t-l-pillard
+  - ACT-gregory-g-katsas
+  - ACT-neomi-rao
+dissents:
+  - author: ACT-cornelia-t-l-pillard
+    key_quotes:
+      - The rule of law depends on obedience to judicial orders.
+sources:
+  - SRC-dccir-25-5124-opinion-2025-08-08
+notes: "Katsas and Rao each filed a concurring opinion on different grounds: Katsas on the TRO's
+  ambiguity, Rao on the use of contempt to force compliance with an order the Supreme Court had
+  vacated (as the 2026 D.C. Circuit opinion describes them). The majority did not agree on a single
+  reason. The per curiam says \"The panel is unanimous\" only on dismissing the appeal."
+verification:
+  status: draft

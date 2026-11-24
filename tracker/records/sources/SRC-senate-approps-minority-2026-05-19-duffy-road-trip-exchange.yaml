@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-approps-minority-2026-05-19-duffy-road-trip-exchange
+title: Senator Murray Questions Secretary Duffy on Corporate-Paid Reality TV Road Trip as Americans Pay Sky-High Gas Prices (minority news release with hearing exchange; hearing date May 19, 2026 per SRC-murray-2026-06-08-letter-to-dot-oig-road-trip)
+url: https://www.appropriations.senate.gov/news/minority/senator-murray-questions-secretary-duffy-on-corporate-paid-reality-tv-road-trip-as-americans-pay-sky-high-gas-prices
+source_type: testimony
+publisher: U.S. Senate Committee on Appropriations, minority staff
+retrieved_on: 2026-11-22
+content_sha256: e6b3ebb6d5933bf82a645d997c1684b5601f2947a386e743d3bc23260dcfc7bf
+verification:
+  status: cited
+  notes: Minority-party release; the exchange is presented as a transcript but is not the official hearing record. The page carries no publication date. Hash is of the HTML page and may drift if the site template changes.

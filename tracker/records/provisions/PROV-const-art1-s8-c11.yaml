@@ -1,0 +1,13 @@
+kind: Provision
+id: PROV-const-art1-s8-c11
+title: Declare War Clause
+provision_type: constitution
+citation: U.S. Const. art. I, § 8, cl. 11
+bluebook:
+  article: 1
+  section: 8
+  clause: 11
+text_excerpt: To declare War, grant Letters of Marque and Reprisal
+primary_source: SRC-nara-constitution-transcript
+verification:
+  status: cited

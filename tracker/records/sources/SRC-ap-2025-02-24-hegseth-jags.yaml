@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ap-2025-02-24-hegseth-jags
+title: "AP News, Hegseth says he fired the top military lawyers because they were not well suited for the jobs (Feb. 24-25, 2025) [press, secondary]"
+url: https://apnews.com/article/pentagon-hegseth-firing-chairman-lawyers-6bead3346b1210e45e77648e6cbc3599
+source_type: news
+publisher: "Associated Press (retrieved through a browser). Secondary support only; source for the names of the Army and Air Force JAGs."
+published_on: 2025-02-25
+retrieved_on: 2026-11-19
+content_sha256: 0aa2e72393ceadf440e438663d0ab59391a62a361930bbbb21eaf36677582601
+verification:
+  status: cited

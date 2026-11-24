@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-scotus-24a1007-alito-dissent-2025-04-19
+title: A.A.R.P. v. Trump, No. 24A1007 (U.S. Apr. 19, 2025), Alito, J., dissenting from the April 19 order
+url: https://www.supremecourt.gov/opinions/24pdf/24a1007_22p3.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: 2025-04-19
+retrieved_on: 2026-11-19
+content_sha256: d382aaa2d7098c868261d340bfb21194566bc8103aa33605b6c72fdfa0f45661
+verification:
+  status: draft

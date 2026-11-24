@@ -1,0 +1,18 @@
+kind: Actor
+id: ACT-emil-bove
+name: Emil Bove
+actor_type: person
+offices:
+  - title: Acting Deputy Attorney General
+    body: United States Department of Justice
+    branch: executive
+sources:
+  - SRC-nysd-24cr556-adams-rule48-opinion-2025-04-02
+  - SRC-govinfo-dcd-25cv325-doe-opinion-2025-03-22
+  - SRC-courtlistener-nysd-24cr556-bove-letter-2025-02-13
+notes: >-
+  Titled "Acting Deputy Attorney General" in the Feb. 10 and Feb. 13, 2025 documents and in the Jan. 31, 2025
+  "Terminations" memo as described by the D.D.C. Start and end dates are not stated in the sources
+  reviewed. Whether he later held another office is not recorded here.
+verification:
+  status: draft

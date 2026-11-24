@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-govinfo-ca3-25-2635-opinion
+title: >-
+  United States v. Giraud, Nos. 25-2635 and 25-2636 (3d Cir. Dec. 1, 2025) (precedential opinion)
+url: >-
+  https://www.govinfo.gov/content/pkg/USCOURTS-ca3-25-02635/pdf/USCOURTS-ca3-25-02635-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo), U.S. Courts Opinions
+published_on: "2025-12-01"
+retrieved_on: "2026-11-19"
+content_sha256: e34bc3963e806df7d618e14e3be7ba0797310f208bf8f3395e462d6c9c9e847d
+verification:
+  status: cited

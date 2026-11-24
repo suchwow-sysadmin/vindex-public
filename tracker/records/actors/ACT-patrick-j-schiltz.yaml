@@ -1,0 +1,14 @@
+kind: Actor
+id: ACT-patrick-j-schiltz
+name: Patrick J. Schiltz
+actor_type: person
+offices:
+  - title: Chief Judge
+    body: U.S. District Court for the District of Minnesota
+    branch: judicial
+sources:
+  - SRC-mnd-26cv107-order-2026-01-28
+notes: Office as stated in the cited court document. Start date not stated there. Recorded as a
+  judge on court-defiance and due-process rulings, not as an accused official.
+verification:
+  status: draft

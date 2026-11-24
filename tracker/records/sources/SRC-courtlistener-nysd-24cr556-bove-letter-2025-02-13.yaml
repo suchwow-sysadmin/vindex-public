@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-courtlistener-nysd-24cr556-bove-letter-2025-02-13
+title: Letter from Acting Deputy Attorney General Emil Bove to Acting U.S. Attorney Danielle Sassoon, Feb. 13, 2025, filed as Ex. 4 to ECF 128 in United States v. Adams, No. 24-CR-556 (S.D.N.Y.)
+url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.628916/gov.uscourts.nysd.628916.128.4.pdf
+source_type: court_filing
+publisher: U.S. District Court, S.D.N.Y. (RECAP archive, storage.courtlistener.com)
+published_on: "2025-02-13"
+retrieved_on: "2026-11-19"
+content_sha256: 2c912b8e98eea2cdd622d56363cb71d137f207920269899a2be6be70c5d487a4
+verification:
+  status: cited

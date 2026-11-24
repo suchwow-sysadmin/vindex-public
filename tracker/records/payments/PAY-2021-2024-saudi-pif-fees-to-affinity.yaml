@@ -1,0 +1,22 @@
+kind: Payment
+id: PAY-2021-2024-saudi-pif-fees-to-affinity
+payer: ACT-saudi-public-investment-fund
+payee: ACT-affinity-partners
+amount: 87000000
+currency: USD
+amount_note: "'approximately' $87 million, the Saudi PIF share of about $157.5 million in management
+  fees from foreign investors, as of the letter's date."
+period_start: 2021-06-01
+period_end: 2024-09-24
+purpose: Management fees on capital committed to Affinity-managed funds
+basis: official_disclosure
+sources:
+  - SRC-wyden-2024-09-24-affinity-letter
+notes: "Precedes the second term; no violation follows from it. The letter says: 'As a result of
+  these investment agreements, Affinity has already collected approximately $157.5 million in
+  management fees from foreign investors. This includes an astounding $87 million from the Saudi
+  PIF.' The end date is the letter's date; the letter does not say as of when the fees were
+  totalled. The source is the company's disclosure to the committee as relayed by the chairman, not
+  an SEC filing."
+verification:
+  status: draft

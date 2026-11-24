@@ -1,0 +1,19 @@
+kind: Decision
+id: DEC-2026-02-24-mnd-26mj205-209-docherty-denial-of-warrant-applications
+court: district_court
+court_name: U.S. District Court for the District of Minnesota
+case_name: "In re: Search Warrants (Nos. 26-mj-205 to 26-mj-209), related to United States v. Armstrong, No. 26-cr-25"
+docket_number: 26-mj-205 (JFD) through 26-mj-209 (JFD)
+decision_date: 2026-02-24
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: "In re: Search Warrants, Nos. 26-mj-205 to 26-mj-209 (JFD), Order Denying Search Warrant Applications (D. Minn. Feb. 24, 2026)"
+summary: "Magistrate Judge Docherty declined to sign five search warrant applications by a Homeland Security special agent, three of them for records of the YouTube accounts of defendants Don Lemon, Georgia Fort and William Scott Kelly. The order: \"None of the five applications establish probable cause to believe that evidence of a crime will be found in the places to be searched, all of the warrant applications improperly refer the Court to material outside the search warrant application itself, and all of the warrant applications seek sealing without, however, a motion to seal or a proposed order being supplied to the Court. The applications are all DENIED.\" Of Ms. Fort's application the order says: \"There is no information at all in the indictment about defendant Georgia Fort having a YouTube channel.\""
+judges:
+  - ACT-john-f-docherty
+sources:
+  - SRC-mnd-26mj206-order-2026-02-24
+notes: Issued under seal; unsealed on May 26, 2026 (SRC-mnd-26cr25-order-to-unseal-2026-05-26). The copy fetched is the one filed on Feb. 25, 2026 in No. 26-mj-206, Doc. 2.
+verification:
+  status: draft

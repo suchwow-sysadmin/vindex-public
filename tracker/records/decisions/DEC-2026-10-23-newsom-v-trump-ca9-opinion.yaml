@@ -1,0 +1,33 @@
+kind: Decision
+id: DEC-2026-10-23-newsom-v-trump-ca9-opinion
+court: court_of_appeals
+court_name: United States Court of Appeals for the Ninth Circuit
+case_name: Newsom v. Trump
+docket_number: 25-3727
+decision_date: 2026-10-23
+docket_type: preliminary_injunction
+order_type: judgment
+reasoning_provided: true
+citation: Newsom v. Trump, No. 25-3727 (9th Cir. Oct. 23, 2026) (Sung, J.; Miller, J., concurring;
+  Bennett, J., dissenting)
+summary: "The panel affirmed the preliminary injunction: \"we AFFIRM the district court's order
+  preliminarily enjoining Defendants from deploying members of California's National Guard in Los
+  Angeles and directing Defendants to return control of the Guard to Governor Newsom.\" On §
+  12406(3): \"Defendants have not made either of the required threshold showings here. Thus, they
+  have not carried their burden to show that § 12406(3) authorized the Guard's federalization and
+  deployment.\""
+judges:
+  - ACT-jennifer-sung
+  - ACT-eric-d-miller
+  - ACT-mark-j-bennett
+dissents:
+  - author: ACT-mark-j-bennett
+    key_quotes:
+      - First, this appeal's unique procedural posture counsels against reaching the difficult and
+        important questions that the majority opinion resolves.
+sources:
+  - SRC-ca9-newsom-2026-10-23-opinion
+notes: Argued Oct. 22, 2025; filed Oct. 23, 2026 (per the opinion's caption). Judge Miller concurred
+  in full; Judge Bennett dissented. The opinion applies Trump v. Illinois, 146 S. Ct. 432 (2025).
+verification:
+  status: draft

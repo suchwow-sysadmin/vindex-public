@@ -1,0 +1,10 @@
+kind: Actor
+id: ACT-saudi-public-investment-fund
+name: Public Investment Fund of Saudi Arabia (PIF)
+actor_type: institution
+sources:
+  - SRC-wyden-2024-09-24-affinity-letter
+notes: Described in the Senate Finance Committee letter of 2024-09-24 as 'the Saudi government's
+  Public Investment Fund'.
+verification:
+  status: draft

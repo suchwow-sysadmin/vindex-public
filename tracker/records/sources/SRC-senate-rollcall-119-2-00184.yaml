@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-rollcall-119-2-00184
+title: "U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 184: On the Concurrent Resolution H.Con.Res. 86, Iran hostilities (June 23, 2026)"
+url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00184.htm
+source_type: government_publication
+publisher: U.S. Senate
+published_on: 2026-06-23
+retrieved_on: 2026-11-19
+content_sha256: 2a53cb8f0ad2351c448d60894f936f25ac32638061b5559a96ff1050e86acd7b
+verification:
+  status: cited

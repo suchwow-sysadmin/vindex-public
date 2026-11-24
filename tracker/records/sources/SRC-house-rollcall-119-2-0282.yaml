@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-rollcall-119-2-0282
+title: "U.S. House of Representatives Roll Call 282, 119th Congress, 2nd Session: H.Con.Res. 89, Iran hostilities (July 23, 2026)"
+url: https://clerk.house.gov/Votes/2026282
+source_type: government_publication
+publisher: Office of the Clerk, U.S. House of Representatives
+published_on: 2026-07-23
+retrieved_on: 2026-11-19
+content_sha256: 252de9fbd386ae3eeccc969d1bf97cbfbe17c3f8c9cf3a5ff1dfdb1bb5d6f1e8
+verification:
+  status: cited

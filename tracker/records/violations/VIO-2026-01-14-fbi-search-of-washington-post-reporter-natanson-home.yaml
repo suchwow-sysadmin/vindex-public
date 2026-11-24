@@ -1,0 +1,42 @@
+kind: Violation
+id: VIO-2026-01-14-fbi-search-of-washington-post-reporter-natanson-home
+title: FBI searched the home of Washington Post reporter Hannah Natanson under a warrant in a leak case against a government contractor, seizing her devices
+date_occurred: 2026-01-14
+branch: executive
+category: CAT-weaponized-justice
+severity: high
+summary: On January 14, 2026, FBI agents executed a search warrant at the home of Washington Post reporter Hannah Natanson and seized her devices, in an investigation of a government contractor charged with unlawfully retaining national defense information. A magistrate judge found the seizure of her electronic work product "constitutes a restraint on the exercise of First Amendment rights," found the government failed to raise the Privacy Protection Act in its warrant application, rescinded the part of the warrant allowing the government to examine the data, and ordered judicial review of it. A district judge affirmed on May 4, 2026. No court has found the search unlawful, and the warrant itself rested on a probable cause finding.
+description: >-
+  What the court record states (SRC-edva-26sw54-opinion-2026-02-24). "At 6:05 a.m. the next morning, January 14, 2026, the FBI executed the search warrant at Ms. Natanson’s home." "The government seized two laptops, one mobile phone, a portable drive, a recording device, and an exercise watch." The approved warrant was "limited to all records and information, including classified and/or national defense information, from the time period October 1, 2025, to the present, which constitute records received from or relating to Aurelio Luis Perez-Lugones, as evidence of violations of 18 U.S.C. § 793." "At or around the same time, the government issued a grand jury subpoena to the Washington Post requesting substantially the same information it sought with the search warrant served on Ms. Natanson." The court says the first two warrant versions presented on January 12 and 13 were rejected; the court wrote that it "became concerned about both the scope of the proposed search warrant and the government’s apparent attempt to collect information about Ms. Natanson’s confidential sources," and that a Principal Deputy Assistant Attorney General of the National Security Division was told of those concerns. The probable cause finding "rested principally on three allegations" that Mr. Perez-Lugones gave Ms. Natanson classified information that appeared in her articles, that they used Signal, and that they set messages to auto-delete.
+
+  What the courts decided. Judge Porter, Feb. 24, 2026 (DEC-2026-02-24-natanson-edva-magistrate-return-of-property): the Privacy Protection Act omission "seriously undermined the Court’s confidence in the government’s disclosures in this proceeding"; the portion of the warrant authorizing government review of the seized data was rescinded; the court would conduct the review itself. Judge Trenga, May 4, 2026 (DEC-2026-05-04-natanson-edva-objections-overruled): the government's objections were overruled and the magistrate judge's decision affirmed.
+
+  Context. The Attorney General's April 25, 2025 memorandum stated: "I have concluded that it is necessary to rescind Merrick Garland’s policies precluding the Department of Justice from seeking records and compelling testimony from members of the news media in order to identify and punish the source of improper leaks." The rule implementing it (90 Fed. Reg. 18785, May 2, 2025) now reads at 28 C.F.R. § 50.10(a)(3) that search warrants for news media records are "extraordinary measures, not standard investigatory practices," and § 50.10(d)(1) requires the Attorney General's authorization to apply for such a warrant. No source reviewed shows who authorized this application. The Feb. 24 opinion says "Counsel from the highest levels of the DOJ participated in at least one of those calls."
+actors:
+  - actor: ACT-us-doj
+    role: primary
+  - actor: ACT-fbi
+    role: primary
+defense_claimed: "As summarized by the court (not the government's own words): \"The government also argues that no “journalist exception” applies to search warrants and that Movants’ devices contain government secrets of the most sensitive type, the disclosure of which risks exceptional harm to the United States.\" The court also records the government's position that it needed the evidence \"to prosecute Mr. Perez-Lugones.\" The court's closing sentence refers to \"the government contends\" the search was to \"gather evidence of a crime in a single case.\" The government's own objections (Doc. No. 74) were not fetched."
+provisions:
+  - PROV-const-amend1-speech-press
+  - PROV-usc-42-2000aa
+  - PROV-cfr-28-50-10
+  - PROV-const-amend4-unreasonable-seizures
+loopholes:
+  - LOOP-doj-news-media-guidelines-no-enforceable-rights
+decisions:
+  - DEC-2026-02-24-natanson-edva-magistrate-return-of-property
+  - DEC-2026-05-04-natanson-edva-objections-overruled
+legal_status: contested
+status: ongoing
+sources:
+  - SRC-edva-26sw54-opinion-2026-02-24
+  - SRC-edva-26sw54-opinion-2026-05-04
+  - SRC-doj-2025-04-25-bondi-news-media-memo
+  - SRC-fr-2025-05-02-90fr18785-news-media-policy
+  - SRC-ecfr-28-cfr-50-10
+  - SRC-lii-usc-42-2000aa
+notes: "Draft written 2026-11-19. Ms. Natanson is named only as the court names her; the opinion's caption gives her street address, which is deliberately not recorded. No DOJ press statement or the warrant affidavit was fetched; the affidavit is described only through the court's summary. The government's position on the First Amendment is known only through the court's paraphrase. Whether the devices have been returned, and the outcome of the judicial review, was not checked after May 4, 2026. Press reports of a related FOIA suit and of public DOJ statements are not relied on. 'status: ongoing' reflects that the devices question was reserved and the review ordered; it is not a finding that conduct continues."
+verification:
+  status: draft

@@ -1,0 +1,19 @@
+kind: Actor
+id: ACT-sergio-gor
+name: Sergio Gor
+actor_type: person
+offices:
+  - title: >-
+      Assistant to the President and Director of the Presidential Personnel Office
+    body: The White House
+    branch: executive
+sources:
+  - SRC-govinfo-dcd-25-385-opinion
+  - SRC-govinfo-dcd-25-415-opinion
+notes: >-
+  Storch opinion: "Each IG’s termination message came in a two-sentence email from either Director
+  of Presidential Personnel Sergio Gor or Deputy Director of Presidential Personnel Trent Morse."
+  The Dellinger opinion names him as the sender of the Feb. 7, 2025 email terminating the Special
+  Counsel. Start and end dates of the office are not stated in the sources reviewed.
+verification:
+  status: draft

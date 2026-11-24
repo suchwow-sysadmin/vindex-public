@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ncpc-commission-action-8733-2026-04-02
+title: "NCPC Commission Action, East Wing Modernization Project, NCPC File 8733 (Apr. 2, 2026)"
+url: "https://www.ncpc.gov/docs/actions/2026April/8733_East_Wing_Modernization_Project_Commission_Action_Apr2026.pdf"
+source_type: government_publication
+publisher: "National Capital Planning Commission"
+published_on: 2026-04-03
+retrieved_on: 2026-11-19
+content_sha256: 2bcd2f91e477b8fe4f88bb3ac9aae6d142b2106fd4bc69f96750b4e255a221e9
+verification:
+  status: cited

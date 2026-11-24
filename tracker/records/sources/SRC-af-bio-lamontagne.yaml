@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-af-bio-lamontagne
+title: "Air Force biography: Gen. John D. Lamontagne (current as of March 2026)"
+url: https://www.af.mil/About-Us/Biographies/Display/Article/1543267/john-d-lamontagne/
+source_type: government_publication
+publisher: "U.S. Air Force (retrieved through a browser)"
+retrieved_on: 2026-11-19
+content_sha256: d09278576df7570d30671d95c291c4d3e1a3a01dfb98a86df4fc0085273781e8
+verification:
+  status: cited

@@ -1,0 +1,10 @@
+kind: Actor
+id: ACT-us-nasa
+name: National Aeronautics and Space Administration
+actor_type: institution
+sources:
+  - SRC-usaspending-spacex-by-agency-2025-01-20-to-2025-09-30
+notes: Executive-branch agency. Recorded as the awarding agency in Payment records drawn from USAspending.gov.
+  Use this record for agency acts not tied to a named officeholder.
+verification:
+  status: draft

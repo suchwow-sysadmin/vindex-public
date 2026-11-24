@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ddc-26mc144-minute-order-2026-11-17
+title: In re Application of Fourteen Press Organizations for Access to Sealed Search Warrant Records, No. 1:26-mc-00144-JEB, Minute Order (D.D.C. Nov. 17, 2026), notice of electronic filing as hosted by Judicial Watch
+url: https://www.judicialwatch.org/wp-content/uploads/2026/11/Omar-Search-Warrant-order-00144.pdf
+source_type: court_filing
+publisher: U.S. District Court for the District of Columbia (copy hosted by Judicial Watch, Inc.)
+published_on: 2026-11-17
+retrieved_on: 2026-11-19
+content_sha256: 6fdc23e3a2f2b72d49c34658c53682d5d85398d3135b4f0f7ca86edbf69f0b93
+verification:
+  status: cited

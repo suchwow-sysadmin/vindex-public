@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-courtlistener-vaed-25cr122-james-opinion-2025-11-24
+title: >-
+  United States v. James, No. 2:25-cr-00122 (E.D. Va. Nov. 24, 2025), Opinion and Order Granting Motion to Dismiss Indictment (ECF 140)
+url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.583342/gov.uscourts.vaed.583342.140.0_1.pdf
+source_type: court_opinion
+publisher: U.S. District Court, E.D. Va. (RECAP archive, storage.courtlistener.com)
+published_on: "2025-11-24"
+retrieved_on: "2026-11-19"
+content_sha256: 1af8d679d979020a7ac3a837e9a7080972a607ff56f2155d01de20e6cbe11456
+verification:
+  status: cited

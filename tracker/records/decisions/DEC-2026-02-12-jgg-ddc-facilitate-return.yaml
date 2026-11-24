@@ -1,0 +1,29 @@
+kind: Decision
+id: DEC-2026-02-12-jgg-ddc-facilitate-return
+court: district_court
+court_name: U.S. District Court for the District of Columbia
+case_name: J.G.G. v. Trump
+docket_number: 1:25-cv-00766-JEB
+decision_date: 2026-02-12
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: No. 1:25-cv-00766-JEB, ECF No. 247 (D.D.C. Feb. 12, 2026)
+summary: "Remedial order after the December 22 judgment. The court says the Government declined to
+  propose steps: \"Apparently not interested in participating in this process, the Government's
+  responses essentially told the Court to pound sand.\" Order: \"the Court will now order the
+  Government to facilitate the return from third countries of those Plaintiffs who so desire. It
+  will also permit other Plaintiffs to file their habeas supplements from abroad.\" Also: \"It is
+  worth emphasizing that this situation would never have arisen had the Government simply afforded
+  Plaintiffs their constitutional rights before initially deporting them.\""
+judges:
+  - ACT-james-e-boasberg
+sources:
+  - SRC-ddc-jgg-opinion-2026-02-12
+  - SRC-dccir-26-5074-joint-motion-2026-03-19
+notes: "STAYED: the March 19, 2026 joint motion in D.C. Cir. No. 26-5074 states that \"The
+  Government now appeals that order,\" that the Government moved for a stay, and that \"The district
+  court granted the stay pending further order of the court.\" The district court's stay order
+  itself was not fetched. The appeal's outcome is a gap."
+verification:
+  status: draft

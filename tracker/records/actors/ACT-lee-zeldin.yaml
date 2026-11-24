@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-lee-zeldin
+name: Lee Zeldin
+actor_type: person
+offices:
+  - title: Administrator of the Environmental Protection Agency
+    body: Environmental Protection Agency
+    branch: executive
+sources:
+  - SRC-whitehouse-cabinet
+notes: start date not stated on SRC-whitehouse-cabinet
+verification:
+  status: draft

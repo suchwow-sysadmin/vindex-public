@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ddc-jgg-opinion-2025-12-22
+title: J.G.G. v. Trump, No. 1:25-cv-00766 (D.D.C. Dec. 22, 2025), Memorandum Opinion (class
+  certification and summary judgment), ECF No. 215
+url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00766/pdf/USCOURTS-dcd-1_25-cv-00766-3.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Columbia, via GovInfo
+published_on: 2025-12-22
+retrieved_on: 2026-11-19
+content_sha256: 57bf1546a578a0b2359a3beff0a75866cc0e92a851c0838c916f218e4ad45d89
+verification:
+  status: draft

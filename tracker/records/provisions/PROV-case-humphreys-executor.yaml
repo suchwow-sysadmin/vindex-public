@@ -1,0 +1,16 @@
+kind: Provision
+id: PROV-case-humphreys-executor
+title: Independent agency removal protections
+provision_type: case
+citation: Humphrey's Executor v. United States, 295 U.S. 602 (1935)
+bluebook:
+  case_name: Humphrey's Executor v. United States
+  volume: 295
+  reporter: U.S.
+  page: 602
+  year: 1935
+text_excerpt: illimitable power of removal
+primary_source: SRC-lii-us-295-602
+notes: 'Seeded from the original shadow-docket planning document, Appendix A. Not yet reviewed. Treatment, 2026-06-29: overruled to the extent anything was left of it, in Trump v. Slaughter (DEC-2026-06-29-trump-v-slaughter; PV-2026-06-29-trump-v-slaughter-humphreys-executor), which says "If anything more is left of Humphrey''s, we overrule it." The excerpt above still matches the 1935 text.'
+verification:
+  status: cited

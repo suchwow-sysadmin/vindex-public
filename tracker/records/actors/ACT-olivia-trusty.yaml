@@ -1,0 +1,18 @@
+kind: Actor
+id: ACT-olivia-trusty
+name: Olivia Trusty
+actor_type: person
+offices:
+  - title: Commissioner
+    body: Federal Communications Commission
+    branch: executive
+sources:
+  - SRC-fcc-2025-07-24-trusty-statement
+  - SRC-markey-lujan-2025-07-10-letter-to-trusty
+notes: >-
+  Issued a statement on July 24, 2025 supporting the approval ("I support today's approval of the
+  Paramount Global and Skydance Media merger."). A July 10, 2025 letter from Senators Markey and
+  Lujan congratulates her "on your recent confirmation" to the FCC. Start date not stated in the
+  sources reviewed.
+verification:
+  status: draft

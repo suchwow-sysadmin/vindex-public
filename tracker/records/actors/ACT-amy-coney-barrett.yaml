@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-amy-coney-barrett
+name: Amy Coney Barrett
+actor_type: person
+offices:
+  - title: Associate Justice
+    body: Supreme Court of the United States
+    branch: judicial
+    start: 2020-10-27
+sources:
+  - SRC-scotus-current-members
+verification:
+  status: draft

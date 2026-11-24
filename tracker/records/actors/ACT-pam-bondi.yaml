@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-pam-bondi
+name: Pam Bondi
+actor_type: person
+offices:
+  - title: Attorney General
+    body: United States Department of Justice
+    branch: executive
+sources:
+  - SRC-doj-2025-12-19-blanche-letter
+  - SRC-doj-2026-01-30-bondi-blanche-letter
+notes: >-
+  Named as Attorney General in DOJ's Dec. 19, 2025 and Jan. 30, 2026 letters to Congress (she co-signed the Jan. 30 and Feb. 14, 2026 letters). Start and end dates not stated in the sources reviewed; press coverage reports she left the office in 2026, not fetched. The Act assigns the release duty to the Attorney General by title.
+verification:
+  status: draft

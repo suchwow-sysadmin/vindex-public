@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-us-524-417
+title: Clinton v. City of New York, 524 U.S. 417 (1998)
+url: https://www.law.cornell.edu/supremecourt/text/524/417
+source_type: court_opinion
+publisher: Legal Information Institute, Cornell Law School
+verification:
+  status: cited
+retrieved_on: 2026-11-15
+content_sha256: dec5d3a5bf480dece0f55112b7bb5746c5b9e543dd81ff6825926ba52b62e38a

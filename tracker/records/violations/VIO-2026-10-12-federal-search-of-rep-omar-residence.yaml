@@ -1,0 +1,39 @@
+kind: Violation
+id: VIO-2026-10-12-federal-search-of-rep-omar-residence
+title: Federal agents searched Rep. Ilhan Omar's Washington, D.C. residence under a sealed warrant; the government calls her "the Subject" of an ongoing investigation
+date_occurred: 2026-10-12
+branch: executive
+category: CAT-weaponized-justice
+severity: high
+summary: On October 12, 2026, federal agents searched the Washington, D.C. residence of Rep. Ilhan Omar, 22 days before the midterm election. The Justice Department's own court filing confirms a "federal search warrant for the personal residence in the District of Columbia of Congresswoman" Omar, whom it calls "the Subject." The warrant, its affidavit and the docket are sealed. Rep. Omar's office calls the search "an outrageous abuse of power"; Rep. Raskin says DOJ violated its own pre-election policy and that the Speech or Debate Clause and First Amendment bar such reprisals. Press reports tie the investigation to her immigration paperwork and possible denaturalization; no official source reviewed states the offense under investigation. No charge against her was found in the sources reviewed. On November 17, 2026 the chief judge ordered the redacted docket published no earlier than November 23.
+description: >-
+  What the official record shows. The government's Oct. 21, 2026 motion in the consolidated unsealing cases: "Before the Court are three Applications to unseal ex parte materials and proceedings related to a federal search warrant for the personal residence in the District of Columbia of Congresswoman Ilhan Nur Said Elmi, a/k/a Ilhan Abdullahi Omar (the “Subject”)." It asks to delay its response "until after the subject search warrant has been fully executed" (SRC-ddc-26mc147-gov-motion-2026-10-21). The chief judge's Nov. 17 minute order: "By November 20, 2026, the Government shall submit to the Court ex parte all documents on the SW docket (excluding the search-warrant affidavit, but including the docket sheet) in redboxed and redacted forms ... Absent a stay, the Court will publish the documents in redacted form on its website no earlier than 5:00 p.m. on November 23, 2026" (SRC-ddc-26mc144-minute-order-2026-11-17; DEC-2026-11-17-ddc-26mc144-omar-warrant-records-minute-order).
+
+  Allegations by officials. Rep. Omar's office, Oct. 12, 2026: "This raid by Trump’s DHS is an outrageous abuse of power and an unprecedented escalation in the weaponization of federal law enforcement to target political enemies." "The Congresswoman has done nothing wrong." (SRC-omar-house-2026-10-12-office-statement.) Rep. Jamie Raskin, Ranking Member of the House Judiciary Committee, Oct. 12, 2026: "DOJ violated its own policy, which requires the Department to abstain from overt actions in politically-sensitive matters in the 60 days before an election, to conduct this search." And: "This kind of presidential harassment and persecution of a political critic is exactly why the Framers wrote the Speech or Debate Clause and the First Amendment." (SRC-raskin-2026-10-12-statement-omar-search.) These are statements by members of Congress, not findings.
+
+  Judicial Watch's Oct. 30 reply (a party's filing, SRC-ddc-26mc144-jw-reply-2026-10-30) quotes the government's sealed-in-part opposition as acknowledging a "back and forth about the [Speech or Debate] Clause" before the warrant issued, and says the Department "has publicly responded that its attorneys and agents “complied with all court orders.”" Those are Judicial Watch's quotations of a document not fetched.
+
+  Press only (secondary, not fetched from an official source): a Justice Department spokesperson said "Homeland Security Investigations executed a judicially authorized search warrant secured by the Department of Justice. This enforcement action is part of an ongoing federal investigation" (Reuters, Oct. 12, 2026). Press reports describe an investigation of immigration paperwork and potential false statements and say subpoenas went to relatives. No official record of either was found. No family member is recorded here.
+actors:
+  - actor: ACT-us-doj
+    role: primary
+defense_claimed: "From the government's filing: it treats Rep. Omar as \"the Subject\" of a \"federal search warrant\" and says good cause exists to postpone its response \"until after the subject search warrant has been fully executed.\" Secondary, per Reuters quoting a DOJ spokesperson: \"This enforcement action is part of an ongoing federal investigation.\" DHS Secretary Mullin's and the President's Oct. 13 remarks appear only in press and are not recorded."
+provisions:
+  - PROV-const-art1-s6-c1-speech-or-debate
+  - PROV-usc-8-1451
+  - PROV-const-amend1-speech-press
+  - PROV-const-amend4-unreasonable-seizures
+decisions:
+  - DEC-2026-11-17-ddc-26mc144-omar-warrant-records-minute-order
+legal_status: alleged
+status: ongoing
+sources:
+  - SRC-ddc-26mc147-gov-motion-2026-10-21
+  - SRC-ddc-26mc144-minute-order-2026-11-17
+  - SRC-ddc-26mc144-jw-reply-2026-10-30
+  - SRC-omar-house-2026-10-12-office-statement
+  - SRC-raskin-2026-10-12-statement-omar-search
+  - SRC-lii-usc-8-1451
+notes: Draft written 2026-11-19. The warrant, affidavit and search-warrant docket are sealed, so the offense under investigation, who authorized the search, and what was seized are not known from any official source. The agency that executed the warrant (HSI, per the press-reported DOJ statement) is therefore not recorded as an actor; only DOJ, which the filing shows sought the warrant, is. No source shows the President directed the search; the January 2026 posts are in a separate record. Rep. Omar is the member whose Actor record exists (ACT-ilhan-omar); she is not listed in this record's actors because the schema roles are for those who acted. 'alleged' because the only characterizations of unlawfulness are by members of Congress and a party's filing. The 60-day policy Rep. Raskin cites was not fetched. The government's own motion also names the Subject under a second name; only the motion's quoted sentence repeats it. Redacted docket documents expected on or after Nov. 23, 2026 should be checked and this record revised; they were not available at retrieval. Two CourtListener docket pages (Nos. 26-mc-144 and 26-sw-54) returned HTTP 403 to a scripted fetch and were not worked around.
+verification:
+  status: draft

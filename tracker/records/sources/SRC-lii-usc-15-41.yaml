@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-15-41
+title: 15 U.S.C. 41 (Federal Trade Commission, appointment and removal)
+url: https://www.law.cornell.edu/uscode/text/15/41
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-20"
+content_sha256: cdfbd19a04769cca564621e6b04fb7354c4012e2b088bd2bcf5773d918ced943
+verification:
+  status: cited

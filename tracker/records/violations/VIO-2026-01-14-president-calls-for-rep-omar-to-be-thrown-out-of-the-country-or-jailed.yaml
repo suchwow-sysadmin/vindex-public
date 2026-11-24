@@ -1,0 +1,33 @@
+kind: Violation
+id: VIO-2026-01-14-president-calls-for-rep-omar-to-be-thrown-out-of-the-country-or-jailed
+title: President Trump posted that Rep. Ilhan Omar should be "thrown out of the USA" (Jan. 14, 2026) and that she and others should be "in jail right now or, far worse, send them back to Somalia" (Jan. 31, 2026)
+date_occurred: 2026-01-14
+branch: executive
+category: CAT-weaponized-justice
+severity: medium
+summary: On January 14, 2026 and January 31, 2026, President Donald J. Trump posted on his Truth Social account calls for Rep. Ilhan Omar, a naturalized U.S. citizen and sitting member of Congress, to be removed from the country or jailed. Nine months later, on October 12, 2026, federal agents searched her Washington home (see the linked record). This record covers the posts only. No official source reviewed states that the President ordered the investigation, and no court has ruled on the posts.
+description: >-
+  Post 1 (Truth Social, @realDonaldTrump, Jan. 14, 2026, 8:13 AM EST per the third-party archive; text from the Internet Archive copy of the post): "They should be thrown out of the USA. Get it done, NOW! That includes their loser Rep. Omar, who married her brother (gross!). President DJT" The post shares a linked Just the News article headlined "Somali Suitcase Stash: Feds say $130 million moved from Ohio airport to Minnesota on way overseas." (SRC-truthsocial-2026-01-14-omar-thrown-out-wayback; SRC-trumpstruth-2026-01-14-capture.)
+
+  Post 2 (Truth Social, @realDonaldTrump, Jan. 31, 2026, 8:21 AM EST per the third-party archive): "The Theft and Fraud in Minnesota is far greater than the 19 Billion Dollars originally projected. The Biden Administration knew this FRAUD was happening, and did absolutely nothing about it. “Scammer” Illhan Omar and her absolutely terrible friends from Somalia should all be in jail right now or, far worse, send them back to Somalia. “Governor” Waltz is either the most CORRUPT government official in history, or the most INCOMPETENT. Even a very low IQ person, of which there are many,  should have known what was going on in Minnesota!!! President DJT" (spelling as in the post; SRC-truthsocial-2026-01-31-scammer-omar-wayback; SRC-trumpstruth-2026-01-31-capture.)
+
+  The law. Denaturalization runs through a district court proceeding under 8 U.S.C. § 1451(a), which begins "upon affidavit showing good cause." No denaturalization proceeding against Rep. Omar was found in the official sources reviewed.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+defense_claimed: "No statement by the President or another official defending the two posts was found in an official source. The posts' own framing, from the Jan. 31 text: \"The Theft and Fraud in Minnesota is far greater than the 19 Billion Dollars originally projected. The Biden Administration knew this FRAUD was happening, and did absolutely nothing about it.\" The Jan. 14 post's text includes \"who married her brother (gross!)\"; press accounts call that claim unsupported, which is secondary and not relied on here."
+provisions:
+  - PROV-usc-8-1451
+  - PROV-const-amend5-due-process
+  - PROV-const-amend1-speech-press
+legal_status: alleged
+status: ongoing
+sources:
+  - SRC-truthsocial-2026-01-14-omar-thrown-out-wayback
+  - SRC-trumpstruth-2026-01-14-capture
+  - SRC-truthsocial-2026-01-31-scammer-omar-wayback
+  - SRC-trumpstruth-2026-01-31-capture
+  - SRC-lii-usc-8-1451
+notes: "Draft written 2026-11-19. The post text comes from the Internet Archive's copies of the Truth Social pages (the page's description metadata); the date and time come from trumpstruth.org, a third-party archive of the same posts, because the archived pages carry no date. Truth Social's own pages return only a JavaScript shell to a scripted fetch. Whether words of speech alone, with no official action, amount to a violation of the listed provisions is not established by any source; they are listed as the law governing any removal or denaturalization, and 'alleged' means only that the conduct is recorded here, not that anyone has found a violation. 'ongoing' because the October 12, 2026 search and the reported investigation continue. Other statements were seen but not recorded because only press copies were found: the President's Jan. 5, 2026 video remarks, his Oct. 13, 2026 statement that he does not \"take a position\" on deporting Rep. Omar, and DHS Secretary Markwayne Mullin's podcast remarks about an immigration-fraud investigation. Reposts of Fox News opinion headlines on Oct. 26 and 29, 2026 were not recorded."
+verification:
+  status: draft

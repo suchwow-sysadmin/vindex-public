@@ -1,0 +1,68 @@
+kind: Violation
+id: VIO-2025-02-21-cno-franchetti-removed
+title: >-
+  Chief of Naval Operations Adm. Franchetti was replaced after the Secretary of Defense requested
+  nominations on February 21, 2025
+date_occurred: "2025-02-21"
+date_discovered: "2025-02-21"
+branch: executive
+category: CAT-separation-of-powers
+severity: medium
+summary: >-
+  On Feb. 21, 2025 the Secretary of Defense said he was "requesting nominations for the positions
+  of Chief of Naval Operations and Air Force Vice Chief of Staff" and named Adm. Lisa Franchetti
+  as the incumbent CNO. The release gives no reason beyond thanking her for her service and does
+  not say she was removed; the AP, secondary only, reports she was fired. The Navy later said the
+  Vice Chief served as acting CNO "from February to August 2025". The legal question: no statute
+  or rule was identified in the records fetched that requires a stated reason or a fixed term for
+  the CNO; the CNO statute (10 U.S.C. § 8033) was not retrieved (the Law Revision Counsel page
+  refused a scripted fetch, HTTP 403), so whether it sets a term or protection against removal is
+  open. Recorded as alleged for that reason only. No official statement fetched raises civilian
+  control or nonpartisanship.
+description: >-
+  Announcement and date: the Department’s release of Feb. 21, 2025: "I am also requesting
+  nominations for the positions of Chief of Naval Operations and Air Force Vice Chief of Staff.
+  The incumbents in these important roles, Admiral Lisa Franchetti and General James Slife,
+  respectively, have had distinguished careers. We thank them for their service and dedication to
+  our country." Who decided: the President’s post says "I have also directed Secretary Hegseth to
+  solicit nominations for five additional high level positions, which will be announced soon"; the
+  release then names five positions (CNO, Vice Chief and the three JAGs). That the five are the
+  same positions is an inference from the count and timing. The Secretary issued the request.
+  Stated reason: none. Replacement: the Senate list shows PN361, "Adm. Daryl L. Caudle, to be
+  Admiral", received 2025-06-17 and confirmed 2025-07-31; the Congressional Record for July 31,
+  2025 shows the Senate confirmed it en bloc by unanimous consent request ("I ask unanimous
+  consent that the Senate proceed to executive session to consider the following nominations en
+  bloc ... that the nominations be confirmed en bloc"), listing "The following named officer for
+  appointment as Chief of Naval Operations ... To be admiral Adm. Daryl L. Caudle". The Navy
+  release of Aug. 25, 2025 says Caudle "assumed the duties as the 34th chief of naval operations"
+  that day and that Adm. Jim Kilby "relinquished the office of the CNO after serving as the acting
+  CNO from February to August 2025".
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pete-hegseth
+    role: primary
+  - actor: ACT-lisa-franchetti
+    role: target
+defense_claimed: >-
+  No reason in the release or the President’s post beyond: "Under President Trump, we are putting
+  in place new leadership that will focus our military on its core mission of deterring, fighting
+  and winning wars."
+legal_status: alleged
+status: resolved
+sources:
+  - SRC-war-gov-2025-02-21-hegseth-general-officer-nominations
+  - SRC-truthsocial-2025-02-21-trump-caine-nomination
+  - SRC-senate-noms-confirmed-noncivilian-xml
+  - SRC-crec-2025-07-31-s5170-executive-calendar
+  - SRC-war-gov-2025-08-25-navy-installs-34th-cno
+  - SRC-ap-2025-02-22-trump-fires-brown
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources. Removed officer: ACT-lisa-franchetti.
+  Replacement: ACT-daryl-l-caudle. No Provision is linked because 10 U.S.C. § 8033 was not
+  retrieved (HTTP 403 to a scripted fetch); a reviewer should fetch it and decide whether this
+  record belongs as a Violation at all. The Senate list column ReportingStageDate is read as the
+  confirmation date; it matches the Congressional Record for PN361. Gaps: effective date of
+  Franchetti’s departure, committee action on PN361 (congress.gov challenged), any written reason.
+verification:
+  status: draft

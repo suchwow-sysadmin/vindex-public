@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-senate-noms-confirmed-noncivilian-xml
+title: "U.S. Senate, Nominations Confirmed (Non-Civilian), 119th Congress, XML list"
+url: https://www.senate.gov/legislative/LIS/nominations/NomNonCivilianConfirmed.xml
+source_type: government_publication
+publisher: "U.S. Senate; the file is rewritten as nominations are confirmed, so the hash fits only the bytes retrieved on 2026-11-19. Fields: ReceivedDate, ReportingStageDate (matches the confirmation date for PN27 and PN361), ReportingDescription."
+retrieved_on: 2026-11-19
+content_sha256: 02703368e37ce873227e2987704ee9aa68f56c8178c0e2dfb9cb5c33e4fe02bb
+verification:
+  status: cited

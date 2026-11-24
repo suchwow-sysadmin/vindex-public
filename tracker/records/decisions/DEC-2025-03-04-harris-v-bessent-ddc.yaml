@@ -1,0 +1,26 @@
+kind: Decision
+id: DEC-2025-03-04-harris-v-bessent-ddc
+court: district_court
+court_name: United States District Court for the District of Columbia
+case_name: Harris v. Bessent
+docket_number: 1:25-cv-00412 (RC)
+decision_date: "2025-03-04"
+docket_type: final_judgment
+order_type: judgment
+reasoning_provided: true
+citation: Harris v. Bessent, No. 25-412 (RC) (D.D.C. Mar. 4, 2025)
+summary: >-
+  Judge Contreras granted summary judgment and a permanent injunction: "The Court grants that
+  motion, along with declaratory judgment and a permanent injunction." The court said: "and the
+  President’s attempt to terminate Harris was unlawful."
+judges:
+  - ACT-rudolph-contreras
+sources:
+  - SRC-govinfo-dcd-25-412-opinion
+  - SRC-scotus-24a966-application
+notes: >-
+  Judge Rudolph Contreras. The order defendants are Secretary Bessent, Deputy Director Morse,
+  Director Gor, Acting Chairman Kerner and Director Vought. An earlier TRO (Feb. 18, 2025) and the
+  Mar. 5 order denying a stay are in SRC-scotus-24a966-application.
+verification:
+  status: draft

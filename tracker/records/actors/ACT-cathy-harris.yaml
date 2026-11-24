@@ -1,0 +1,17 @@
+kind: Actor
+id: ACT-cathy-harris
+name: Cathy A. Harris
+actor_type: person
+offices:
+  - title: Member
+    body: Merit Systems Protection Board
+    branch: executive
+    start: "2022-06-01"
+sources:
+  - SRC-govinfo-dcd-25-412-opinion
+notes: >-
+  Sworn in June 1, 2022 for a term to March 1, 2028 (Harris opinion). Told Feb. 10, 2025 that her
+  position was terminated; see VIO-2025-02-10-mspb-member-harris-removal. Office-holding record
+  only.
+verification:
+  status: draft

@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-sdny-25cv10189-2026-09-30
+title: ACLU v. U.S. Department of Justice, No. 25 Civ. 10189 (PAE) (S.D.N.Y. Sept. 30, 2026),
+  Opinion & Order (FOIA; OLC boat-strike memorandum)
+url: https://nysd.uscourts.gov/sites/default/files/2026-09/25cv10189%20Opinion%20%26%20Order%209.30.26.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the Southern District of New York
+published_on: 2026-09-30
+retrieved_on: 2026-11-19
+content_sha256: ae4445b71c292e78b7cc91aa1d173caa62ebca66009cdbd1d473574aed3477fe
+verification:
+  status: cited

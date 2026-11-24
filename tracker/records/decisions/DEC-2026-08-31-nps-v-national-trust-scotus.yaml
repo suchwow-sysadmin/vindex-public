@@ -1,0 +1,46 @@
+kind: "Decision"
+id: "DEC-2026-08-31-nps-v-national-trust-scotus"
+court: "supreme_court"
+case_name: "National Park Service v. National Trust for Historic Preservation in the United States"
+docket_number: "26A203"
+decision_date: "2026-08-31"
+docket_type: "shadow"
+order_type: "stay"
+reasoning_provided: true
+citation: "609 U.S. ___ (2026) (No. 26A203) (per curiam; Roberts, C.J., dissenting)"
+summary: "The Court stayed the district court's injunction pending a certiorari petition. Reasoning: Beginning with the merits, the government is likely to prevail in showing that the Trust lacks standing to challenge the East Wing project. It did not reach legality: Today, we do not pass upon the legality of the government’s East Wing project. The opinion also states the first phase was demolition, something the government completed in December 2025."
+votes:
+  - justice: "ACT-john-g-roberts"
+    vote: "dissent"
+    wrote_opinion: true
+  - justice: "ACT-sonia-sotomayor"
+    vote: "dissent"
+  - justice: "ACT-elena-kagan"
+    vote: "dissent"
+  - justice: "ACT-ketanji-brown-jackson"
+    vote: "dissent"
+  - justice: "ACT-clarence-thomas"
+    vote: "not_recorded"
+  - justice: "ACT-samuel-a-alito"
+    vote: "not_recorded"
+  - justice: "ACT-neil-m-gorsuch"
+    vote: "not_recorded"
+  - justice: "ACT-brett-m-kavanaugh"
+    vote: "not_recorded"
+  - justice: "ACT-amy-coney-barrett"
+    vote: "not_recorded"
+dissents:
+  - author: "ACT-john-g-roberts"
+    joined_by:
+      - "ACT-sonia-sotomayor"
+      - "ACT-elena-kagan"
+      - "ACT-ketanji-brown-jackson"
+    key_quotes:
+      - "That construction is likely unlawful."
+      - "Yet Congress has not passed any law resembling “express authority” for the Executive’s construction of it."
+      - "not because that construction is legal, but on the ground that the Trust likely lacks Article III standing to challenge it."
+sources:
+  - "SRC-scotus-26a203-opinion-2026-08-31"
+notes: "The per curiam is unsigned and does not name the justices in the majority, so the five others are not_recorded. The four dissenters are those the dissent names as joining. This is a stay on the emergency docket, not a merits ruling; the stay lasts until the certiorari petition is resolved. The per curiam says demolition was completed in December 2025; the district court opinion says the East Wing was demolished in its entirety by Oct. 23, 2025 (SRC-ddc-25cv4316-opinion-2026-03-31); the sources differ on this point."
+verification:
+  status: "draft"

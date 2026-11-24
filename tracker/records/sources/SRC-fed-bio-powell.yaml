@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-fed-bio-powell
+title: >-
+  Jerome H. Powell, Board of Governors member biography
+url: https://www.federalreserve.gov/aboutthefed/bios/board/powell.htm
+source_type: government_publication
+publisher: Board of Governors of the Federal Reserve System
+retrieved_on: "2026-11-19"
+content_sha256: 2fc3eb72b2d917080e61892836ad6889eab67eb91f316ddabacd33ed163d81e8
+verification:
+  status: cited

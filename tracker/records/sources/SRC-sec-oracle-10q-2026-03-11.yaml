@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-sec-oracle-10q-2026-03-11
+title: >-
+  Oracle Corporation Form 10-Q for quarter ended Feb. 28, 2026 (filed Mar. 11, 2026)
+url: https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/orcl-20260228.htm
+source_type: government_publication
+publisher: >-
+  Oracle Corporation, filed with the U.S. Securities and Exchange Commission
+published_on: 2026-03-11
+retrieved_on: 2026-11-19
+content_sha256: ef261173436233374d8a0b87554754dc18cc07dc4068ae251f2f90b25fd60c68
+verification:
+  status: draft

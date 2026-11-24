@@ -1,0 +1,34 @@
+kind: Decision
+id: DEC-2025-04-16-jgg-ddc-probable-cause
+court: district_court
+court_name: U.S. District Court for the District of Columbia
+case_name: J.G.G. v. Trump
+docket_number: 1:25-cv-00766-JEB
+decision_date: 2025-04-16
+docket_type: contempt
+order_type: contempt
+reasoning_provided: true
+citation: 778 F. Supp. 3d 24 (D.D.C. 2025) (ECF No. 81)
+summary: "Chief Judge Boasberg found probable cause that the Government willfully disobeyed his
+  March 15, 2025 classwide TRO. Opening: \"the Court ultimately determines that the Government's
+  actions on that day demonstrate a willful disregard for its Order, sufficient for the Court to
+  conclude that probable cause exists to find the Government in criminal contempt.\" Finding: \"the
+  Court finds that there is probable cause that Defendants acted contemptuously.\" On the
+  Government's reading of the TRO: \"Defendants' core contention — that in prohibiting class
+  members' removal, the written Order barred only their physical exit from the United States, not
+  their subsequent transfer into Salvadoran custody — requires ignoring the clear context in which
+  the Order was issued.\" On the TRO's later vacatur: \"even a legally defective order must be
+  complied with until reversed through the appeals process.\" Next steps: \"In the event that
+  Defendants do not choose to purge their contempt, the Court will proceed to identify the
+  individual(s) responsible for the contumacious conduct.\" It was a probable-cause finding, not a
+  contempt conviction."
+judges:
+  - ACT-james-e-boasberg
+sources:
+  - SRC-ddc-jgg-opinion-2025-04-16
+notes: "The separate Probable Cause Order (ECF No. 80) was not fetched; the opinion is the document
+  incorporated into it. VACATED: the D.C. Circuit granted mandamus and vacated the probable-cause
+  order on Aug. 8, 2025 (DEC-2025-08-08-jgg-dccir-mandamus), and per Judge Walker's 2026 concurrence
+  a vacated order \"does not exist.\" The findings therefore have no current legal effect."
+verification:
+  status: draft

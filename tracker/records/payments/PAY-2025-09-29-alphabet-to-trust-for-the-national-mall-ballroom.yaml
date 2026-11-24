@@ -1,0 +1,14 @@
+kind: "Payment"
+id: "PAY-2025-09-29-alphabet-to-trust-for-the-national-mall-ballroom"
+payer: "ACT-alphabet-inc"
+payee: "ACT-trust-for-the-national-mall"
+amount: 22000000
+currency: "USD"
+amount_note: "A payment of $22,000,000 (Twenty-Two Million U.S. Dollars) to settle and resolve with Plaintiff Donald J. Trump any and all disputes and claims arising out of or relating to the Action, which he has directed to be contributed, on his behalf, to the Trust for the National Mall"
+purpose: "to support the construction of the White House State Ballroom"
+basis: "court_record"
+sources:
+  - "SRC-courtlistener-trump-v-youtube-178-settlement-notice"
+notes: "Settlement of Trump v. YouTube, LLC, No. 4:21-cv-08009-YGR (N.D. Cal.). The Sept. 29, 2025 notice says Alphabet \"shall transfer a total of $24,500,000\" to the attorney trust account of plaintiffs' counsel, allocated as $22,000,000 for Plaintiff Trump (directed to the Trust) and $2,500,000 for other plaintiffs. The notice states the terms but not the transfer date, so no payment date is recorded; 2025-09-29 is the filing date and the record id uses it. This is a litigation settlement payment that the plaintiff directed to the Trust, not a gift the filing calls a donation. The settlement agreements themselves were not fetched; the notice says they control. The notice also states it is \"not an admission of liability or fault\". No official source fetched links Alphabet's pending matters before the federal government to this payment, so none is linked here (the White House donor list that includes Google is known only from press; see report)."
+verification:
+  status: "draft"

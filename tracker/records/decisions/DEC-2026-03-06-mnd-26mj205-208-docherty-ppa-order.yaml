@@ -1,0 +1,20 @@
+kind: Decision
+id: DEC-2026-03-06-mnd-26mj205-208-docherty-ppa-order
+court: district_court
+court_name: U.S. District Court for the District of Minnesota
+case_name: "In re: Search Warrants (Nos. 26-mj-205 to 26-mj-208), related to United States v. Armstrong, No. 26-cr-25"
+docket_number: 26-mj-205 (JFD) through 26-mj-208 (JFD)
+decision_date: 2026-03-06
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: "In re: Search Warrants, Nos. 26-mj-205 to 26-mj-208 (JFD), Doc. 4 (D. Minn. Mar. 6, 2026)"
+summary: "Magistrate Judge Docherty kept the three re-submitted YouTube warrant applications under advisement pending notice to Mr. Lemon, Ms. Fort and Mr. Kelly and an opportunity to intervene, and denied the fourth (a phone number) for lack of probable cause. On the Privacy Protection Act: \"When the government presented these warrants, both originally and for re-presentment, it did not direct the Court’s attention to the Privacy Protection Act, 42 U.S.C. § 2000aa. It should have.\" And: \"Government counsel can argue against the statute’s applicability, but they cannot ignore it.\" On DOJ's regulations: \"Almost none of the procedures set out in the regulations seem to have been followed in this case, though to be sure, the Court would not be aware of some of those procedures (for example, obtaining permission from the Attorney General to apply for these warrants).\""
+judges:
+  - ACT-john-f-docherty
+sources:
+  - SRC-mnd-26mj205-order-2026-03-06
+  - SRC-mnd-26cr25-order-to-unseal-2026-05-26
+notes: "Unsealed May 26, 2026. The unsealing order records that the government withdrew all the applications by email on March 26, 2026, so the questions were never litigated, and that the court \"will not express any views on these legal questions.\" The order's hedges: the PPA \"potentially forbids\" the three warrants, and applies only \"if the materials are still the possessions of the defendants, even though parked on YouTube’s servers.\""
+verification:
+  status: draft

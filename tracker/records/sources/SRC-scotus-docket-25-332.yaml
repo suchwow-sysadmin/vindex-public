@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-docket-25-332
+title: >-
+  Supreme Court docket for No. 25-332 (Trump v. Slaughter; stay application No. 25A264)
+url: >-
+  https://www.supremecourt.gov/docket/docketfiles/html/public/25-332.html
+source_type: government_publication
+publisher: Supreme Court of the United States
+retrieved_on: "2026-11-19"
+content_sha256: f0d121d79179197f499c4bca1f3220b4b6ed1156f1ede38fcf87bfc061029dc8
+verification:
+  status: cited

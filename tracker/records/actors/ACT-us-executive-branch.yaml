@@ -1,0 +1,8 @@
+kind: Actor
+id: ACT-us-executive-branch
+name: Executive Branch of the United States (unattributed)
+actor_type: institution
+notes: Placeholder for actions not yet tied to a named officeholder. Replace with person records
+  once a reviewer has attributed the action.
+verification:
+  status: draft

@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-courtlistener-dcd-25-2903-ecf-1-3-truth-post
+title: >-
+  Cook v. Trump, No. 25-cv-2903, ECF 1-3 (Exhibit B to the complaint: screenshot of the President's Truth Social post of the removal letter, Aug. 25, 2025)
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284270/gov.uscourts.dcd.284270.1.3_3.pdf
+source_type: court_filing
+publisher: U.S. District Court for the District of Columbia, via CourtListener
+published_on: "2025-08-28"
+retrieved_on: "2026-11-19"
+content_sha256: 787aa0843a3e64ef5aa345bf8575265bdb221ce23d54be97aa784bb86098c9bf
+verification:
+  status: cited

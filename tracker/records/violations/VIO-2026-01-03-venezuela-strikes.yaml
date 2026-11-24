@@ -1,0 +1,55 @@
+kind: Violation
+id: VIO-2026-01-03-venezuela-strikes
+title: Trump ordered U.S. strikes in Venezuela; lawmakers disputed his authority
+date_occurred: 2026-01-03
+branch: executive
+category: CAT-separation-of-powers
+severity: critical
+summary: On January 3, 2026, U.S. forces struck targets in Venezuela in an operation President
+  Donald Trump said he directed to help arrest Nicolás Maduro and Cilia Flores on federal warrants.
+  No operation-specific congressional authorization is identified in the sources reviewed. Senator
+  Tim Kaine called it an unauthorized military attack. Whether the operation needed prior
+  authorization, and whether the War Powers consultation and reporting duties were met, are disputed
+  or unverified.
+description: 'Two questions, kept apart. (1) Authorization: Article I, § 8, cl. 11 gives Congress the
+  war power; the administration relied on Article II, and a December 23, 2025 OLC memo concluded the
+  planned operation''s nature, scope and duration fell below the constitutional threshold for war.
+  That is the executive''s position, not a court ruling. (2) War Powers Resolution duties: § 1542
+  requires prior consultation "in every possible instance"; Secretary Rubio said members were called
+  afterward because advance notice would have endangered the mission. § 1543(a) requires a written
+  report within 48 hours; the published report is dated January 5 and referred January 6, filed
+  under § 1543(a)(3). Whether that met the deadline depends on the triggering time, which is not yet
+  established.'
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-us-executive-branch
+    role: enabling
+defense_claimed: A brief, limited operation in support of executing federal arrest warrants, under the
+  President's Article II powers, with force used to protect arrest personnel against expected armed
+  resistance; advance notice would have endangered the mission.
+provisions:
+  - PROV-const-art1-s8-c11
+  - PROV-const-art2-s2-c1
+  - PROV-usc-50-1541-1548
+legal_status: contested
+status: contested
+sources:
+  - SRC-house-doc-119-124
+  - SRC-dcpd-202600003
+  - SRC-olc-2025-12-23-venezuela
+  - SRC-kaine-2026-01-03-venezuela
+  - SRC-cnn-2026-01-03-venezuela-legal-authority
+  - SRC-npr-2026-01-03-venezuela-republicans
+  - SRC-reason-2026-01-03-venezuela-authorization
+notes: "Revised 2026-11-18 after adversarial review (an AI-assisted opposing-counsel review). Verdict:
+  needs fixes first, then fine as a contested war-powers draft, not a finding. Changes: Trump named as
+  primary actor (he told Congress he directed the strikes); Article II cited alongside Article I;
+  official sources added (House report, presidential briefing, OLC memo, Kaine statement); CNN is
+  analysis and Reason is opinion. Dropped the proposed 'FTO designation' loophole: the reviewer
+  found the Cartel de los Soles designation (90 Fed. Reg. 53,045) under 8 U.S.C. § 1189 grants no
+  force authority, and OLC did not rely on it. Open: consultation logs, report transmission times,
+  approved vs actual scope, and whether any hostilities continued. I confirmed the briefing and
+  Kaine pages' key lines myself; the PDFs were hashed but read via the reviewer."
+verification:
+  status: draft

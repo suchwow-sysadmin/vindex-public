@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-crew-v-usds-opinion-2025-03-10
+title: "Memorandum Opinion, CREW v. U.S. DOGE Service, No. 25-cv-511 (D.D.C. Mar. 10, 2025)"
+url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00511/pdf/USCOURTS-dcd-1_25-cv-00511-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-03-10
+retrieved_on: 2026-11-19
+content_sha256: 632103cb515e59c9499aeda78d5da651bfa00ed471a59fc04c835d7c88291e68
+verification:
+  status: cited

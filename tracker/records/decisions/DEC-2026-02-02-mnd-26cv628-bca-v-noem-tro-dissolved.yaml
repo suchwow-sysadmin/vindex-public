@@ -1,0 +1,21 @@
+kind: Decision
+id: DEC-2026-02-02-mnd-26cv628-bca-v-noem-tro-dissolved
+court: district_court
+court_name: U.S. District Court for the District of Minnesota
+case_name: Minnesota Bureau of Criminal Apprehension v. Noem
+docket_number: 26-cv-628 (ECT/DTS)
+decision_date: 2026-02-02
+docket_type: tro
+order_type: other
+reasoning_provided: true
+citation: No. 26-cv-628 (ECT/DTS), ECF No. 24 (D. Minn. Feb. 2, 2026)
+summary: >-
+  Judge Tostrud dissolved the January 24, 2026 temporary restraining order that barred federal defendants from destroying or altering evidence of the Alex Pretti shooting, and denied further TRO relief without prejudice. The court: "Federal officers shot and killed Alex Pretti on January 24, a little more than one week ago. Federal agents collected evidence from the scene. The federal agencies sued as Defendants in this case possess that evidence. They won't share it with the Minnesota Bureau of Criminal Apprehension ("BCA") or the Hennepin County Attorney's Office." On the preservation question: "Though the record is not one-sided, the greater weight of the evidence shows Defendants are not likely to destroy or improperly alter evidence related to Mr. Pretti's shooting during the life of this case, and other relevant considerations do not on balance favor a continuing preservation order." On official statements: "Stephen Miller, White House Deputy Chief of Staff for Policy and Homeland Security Advisor, described Mr. Pretti in a January 24 X post as a "domestic terrorist [who] tried to assassinate federal law enforcement."" and "the Department of Homeland Security posted on its X account that the incident "looks like a situation where an individual wanted to do maximum damage and massacre law enforcement."" and "Kristi Noem, Secretary of Homeland Security, was reported to have said essentially the same thing." The court: "These statements are troubling. They reflect, not a genuine interest in learning the truth, but snap judgments informed by speculation and motivated by political partisanship." It then held the connection to evidence destruction "too remote for the statements to justify an ongoing preservation order." Order: "The Temporary Restraining Order dated January 24, 2026 [ECF No. 10] is DISSOLVED."
+judges:
+  - ACT-eric-c-tostrud
+sources:
+  - SRC-mnd-26cv628-opinion-2026-02-02
+notes: >-
+  The opinion does not decide whether the shooting was lawful and does not decide whether federal officials must share evidence with Minnesota; it decides only preservation relief. The January 24, 2026 TRO itself (ECF No. 10) was not fetched; its content is known here only from this opinion. Plaintiffs voluntarily dismissed the case on March 24, 2026 per a clearinghouse summary (not an official source, not relied on for the record's facts). The opinion's account of Ms. Noem's words is "reported to have said"; the exhibit was not reviewed.
+verification:
+  status: draft

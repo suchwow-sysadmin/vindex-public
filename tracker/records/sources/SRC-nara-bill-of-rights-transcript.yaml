@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-nara-bill-of-rights-transcript
+title: "The Bill of Rights: A Transcription"
+url: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+source_type: primary_law
+publisher: National Archives and Records Administration
+retrieved_on: 2026-11-20
+content_sha256: b282b98092c79aa919fec54c761a86e1f6bc652267b0aed40201121d928ecef6
+verification:
+  status: cited

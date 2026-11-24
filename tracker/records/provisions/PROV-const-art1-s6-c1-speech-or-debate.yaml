@@ -1,0 +1,18 @@
+kind: Provision
+id: PROV-const-art1-s6-c1-speech-or-debate
+title: Speech or Debate Clause (Article I, Section 6, Clause 1)
+provision_type: constitution
+citation: U.S. Const. art. I, § 6, cl. 1
+bluebook:
+  article: 1
+  section: 6
+  clause: 1
+text_excerpt: for any Speech or Debate in either House, they shall not be questioned in any other Place
+primary_source: SRC-nara-constitution-transcript
+notes: Excerpt checked on 2026-11-19 against a fresh copy of the NARA Constitution transcript page
+  (the existing source record's hash is from its 2026-11-15 retrieval). Applied to the Omar search
+  record because Rep. Raskin's statement invokes the Clause and the Judicial Watch reply quotes the
+  government as acknowledging 'back and forth about the [Speech or Debate] Clause' before the
+  warrant issued. No ruling on the Clause's application to the search was found.
+verification:
+  status: cited

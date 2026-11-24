@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ddc-26cv1007-amended-complaint-2026-06-18
+title: State of Minnesota v. U.S. Department of Justice, No. 1:26-cv-01007 (EGS), Amended Complaint, ECF No. 17 (D.D.C. June 18, 2026). A pleading by the State, Hennepin County Attorney and BCA Superintendent; its facts are allegations
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.290713/gov.uscourts.dcd.290713.17.0.pdf
+source_type: court_filing
+publisher: U.S. District Court for the District of Columbia (via CourtListener RECAP)
+published_on: 2026-06-18
+retrieved_on: 2026-11-19
+content_sha256: 313d02ada4b9a4284f554707f27c1b80c9b893ce610906c7a8bd9446c54bb9bc
+verification:
+  status: draft

@@ -1,0 +1,19 @@
+kind: "Decision"
+id: "DEC-2026-02-26-national-trust-v-nps-ddc-pi-denied"
+court: "district_court"
+court_name: "U.S. District Court for the District of Columbia"
+case_name: "National Trust for Historic Preservation in the United States v. National Park Service"
+docket_number: "1:25-cv-04316-RJL"
+decision_date: "2026-02-26"
+docket_type: "preliminary_injunction"
+order_type: "other"
+reasoning_provided: true
+citation: "No. 1:25-cv-04316 (D.D.C. Feb. 26, 2026), Dkt. 47, 2026 WL 533420 (memorandum opinion of Leon, J.)"
+summary: "The court denied the National Trust's motion for a preliminary injunction against the ballroom project. Unfortunately for Plaintiff, its challenge fails because the White House office in question is not an \"agency\" under the APA and because Plaintiff did not bring the ultra vires claim necessary to challenge the President's statutory authority to complete his construction project with private funds and without congressional approval! It closed: I have no choice but to deny Plaintiff's motion for a preliminary injunction for lack of likelihood of success on the merits. The opinion also records defendants' representation that consultations with the National Capital Planning Commission and the Commission of Fine Arts would \"soon be underway.\""
+judges:
+  - "ACT-richard-j-leon"
+sources:
+  - "SRC-ddc-25cv4316-opinion-2026-02-26"
+notes: "The opinion says the court had denied the TRO on Dec. 17, 2025 for lack of irreparable harm (cited as 2025 WL 3672837); that order was not fetched. The court said the Trust showed a substantial likelihood of Article III standing. The Trust amended its complaint to add ultra vires claims the next day and renewed its motion (see DEC-2026-03-31-national-trust-v-nps-ddc-pi-granted)."
+verification:
+  status: "draft"

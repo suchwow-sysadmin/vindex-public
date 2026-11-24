@@ -1,0 +1,27 @@
+kind: Loophole
+id: LOOP-fvra-acting-officials
+title: FVRA Acting Officials
+loophole_type: statutory
+basis: 5 U.S.C. §§3345-3349
+exploitation_pattern: >-
+  Time limits unenforced; rotating actings; delegating a vacant office's full powers to an official who
+  can't lawfully serve as acting (held unlawful for the acting U.S. Attorney for New Jersey,
+  DEC-2025-12-01-us-v-giraud-3d-cir); confirmed officials dual-hatted as acting heads of other agencies
+  (the Deputy Secretary of Labor as Acting Director of IMLS, per GAO B-337375); agencies run for long
+  stretches by a "Senior Official Performing the Duties" rather than a confirmed or acting head, which
+  GAO found lawful for FEMA (B-337082: "We conclude that their appointments did not" violate the Act).
+provisions:
+  - PROV-usc-5-3345-3349
+categories:
+  - CAT-recess-appointments
+fix_difficulty: legislation
+remediations:
+  - REM-acting-officials-accountability
+sources:
+  - SRC-govinfo-ca3-25-2635-opinion
+  - SRC-gao-b-337375
+  - SRC-gao-b-337082
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

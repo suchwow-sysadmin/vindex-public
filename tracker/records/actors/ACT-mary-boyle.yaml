@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-mary-boyle
+name: Mary Boyle
+actor_type: person
+offices:
+  - title: Commissioner
+    body: Consumer Product Safety Commission
+    branch: executive
+sources:
+  - SRC-govinfo-mdd-25-1628-opinion
+notes: >-
+  Notified May 8 or 9, 2025 of purported termination; see VIO-2025-05-08-cpsc-commissioners-removal.
+  Office-holding record only.
+verification:
+  status: draft

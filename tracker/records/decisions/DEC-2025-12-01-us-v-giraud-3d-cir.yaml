@@ -1,0 +1,28 @@
+kind: Decision
+id: DEC-2025-12-01-us-v-giraud-3d-cir
+court: court_of_appeals
+court_name: United States Court of Appeals for the Third Circuit
+case_name: United States v. Giraud; United States v. Pina
+docket_number: 25-2635; 25-2636
+decision_date: "2025-12-01"
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: >-
+  United States v. Giraud, Nos. 25-2635 and 25-2636 (3d Cir. Dec. 1, 2025) (precedential)
+summary: >-
+  "Therefore, we will affirm the District Court’s disqualification order." The court's three
+  grounds: "Habba is not the Acting U.S. Attorney for the District of New Jersey by virtue of her
+  appointment as First Assistant U.S. Attorney because only the first assistant in place at the time
+  the vacancy arises automatically assumes the functions and duties of the office under the FVRA."
+sources:
+  - SRC-govinfo-ca3-25-2635-opinion
+notes: >-
+  Panel: "Before: RESTREPO, SMITH and FISHER, Circuit Judges." Opinion by Judge Fisher. The court
+  also held: "Additionally, because Habba was nominated for the vacant U.S. Attorney position, the
+  FVRA’s nomination bar prevents her from assuming the role of Acting U.S. Attorney." and "Finally,
+  the Attorney General’s delegation of all the powers of a U.S. Attorney to Habba is prohibited by
+  the FVRA’s exclusivity provision." Subsequent history (rehearing, certiorari, Habba's status after
+  Dec. 1, 2025) was not fetched and is a gap.
+verification:
+  status: draft

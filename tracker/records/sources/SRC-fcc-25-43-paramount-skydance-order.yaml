@@ -1,0 +1,15 @@
+kind: Source
+id: SRC-fcc-25-43-paramount-skydance-order
+title: >-
+  FCC 25-43, Memorandum Opinion and Order, Applications for Consent to the Transfer of Control of
+  Paramount Global, MB Docket No. 24-275 (adopted and released July 24, 2025), with Statement of
+  Commissioner Gomez
+url: https://docs.fcc.gov/public/attachments/FCC-25-43A1.txt
+source_type: government_publication
+publisher: >-
+  Federal Communications Commission
+published_on: 2025-07-24
+retrieved_on: 2026-11-19
+content_sha256: 9cecfc71913f9cae2cfddbcddc382aeb8376e565d169adbee2a69e7523b440b5
+verification:
+  status: draft

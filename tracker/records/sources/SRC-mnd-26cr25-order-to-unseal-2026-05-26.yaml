@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-mnd-26cr25-order-to-unseal-2026-05-26
+title: "United States v. Armstrong, No. 26-cr-25 (LMP/DLM), In re: Search Warrants, Order to Unseal, Doc. 524 (D. Minn. May 26, 2026)"
+url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.231102/gov.uscourts.mnd.231102.524.0.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Minnesota (via CourtListener RECAP)
+published_on: 2026-05-26
+retrieved_on: 2026-11-19
+content_sha256: c5bc19edf1825a780243f0a762d8de180f698d5978086bf9af806b5d759951e5
+verification:
+  status: cited

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-scotus-25a312-docket
+title: >-
+  Docket for 25A312, Trump v. Cook (Supreme Court)
+url: https://www.supremecourt.gov/docket/docketfiles/html/public/25a312.html
+source_type: court_filing
+publisher: Supreme Court of the United States
+retrieved_on: "2026-11-19"
+content_sha256: 37e29c0b5acbd03b04f46ed277bd71ea65e60520d40838a0cf86452ecc56f28d
+verification:
+  status: cited

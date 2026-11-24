@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ucsb-truth-2025-04-17
+title: >-
+  Truth Social Posts of April 17, 2025 (The American Presidency Project archive)
+url: https://www.presidency.ucsb.edu/documents/truth-social-posts-april-17-2025
+source_type: government_publication
+publisher: The American Presidency Project, University of California, Santa Barbara
+published_on: "2025-04-17"
+retrieved_on: "2026-11-19"
+content_sha256: ba4e022f52fe4fe32c6bdc256c4f341683b495e4eb57d6f398bdd68a95129dce
+verification:
+  status: cited

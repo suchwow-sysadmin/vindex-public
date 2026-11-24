@@ -1,0 +1,8 @@
+kind: PrecedentViolation
+id: PV-test-order-vs-case
+decision: DEC-test-order
+precedent: PROV-test-case
+violation_type: contradicted
+holding_violated: The fictional holding of the fictional precedent.
+dissent_noted: true
+verification: { status: draft }

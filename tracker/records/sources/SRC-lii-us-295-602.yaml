@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-us-295-602
+title: Humphrey's Executor v. United States, 295 U.S. 602 (1935)
+url: https://www.law.cornell.edu/supremecourt/text/295/602
+source_type: court_opinion
+publisher: Legal Information Institute, Cornell Law School
+verification:
+  status: cited
+retrieved_on: 2026-11-15
+content_sha256: 97796ad996ec42ec912ae94b602ad2920f92a1e6b10bfd01211e3dc98ba425c3

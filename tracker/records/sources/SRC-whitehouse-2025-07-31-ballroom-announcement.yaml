@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-whitehouse-2025-07-31-ballroom-announcement
+title: "The White House Announces White House Ballroom Construction to Begin (July 31, 2025)"
+url: "https://www.whitehouse.gov/briefings-statements/2025/07/the-white-house-announces-white-house-ballroom-construction-to-begin/"
+source_type: government_publication
+publisher: "The White House"
+published_on: 2025-07-31
+retrieved_on: 2026-11-19
+content_sha256: 4be753c59ac28b619dbd28d1bc2b8008da78e65ce17a4050ca33592813ceaee0
+verification:
+  status: cited

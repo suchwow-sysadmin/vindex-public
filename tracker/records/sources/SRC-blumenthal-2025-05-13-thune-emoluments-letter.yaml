@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-blumenthal-2025-05-13-thune-emoluments-letter
+title: Letter from Sen. Blumenthal and colleagues to Majority Leader Thune on the Foreign Emoluments
+  Clause (May 13, 2025)
+url: https://www.blumenthal.senate.gov/imo/media/doc/2025-05-13_emoluments_letter.pdf
+source_type: government_publication
+publisher: Office of Sen. Richard Blumenthal
+published_on: 2025-05-13
+retrieved_on: 2026-11-19
+content_sha256: 8fa41bac4a9d70997dc955a0adbf921e761d3165b50c215f818b12321867665a
+verification:
+  status: cited

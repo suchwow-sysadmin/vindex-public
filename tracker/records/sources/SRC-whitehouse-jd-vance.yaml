@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-whitehouse-jd-vance
+title: Vice President JD Vance
+url: https://www.whitehouse.gov/administration/jd-vance/
+source_type: government_publication
+publisher: The White House
+retrieved_on: 2026-11-18
+content_sha256: 6d2132b8f1ea291b1da2ccd015134a380e61f955361aacb53f26554a57ca7f29
+verification:
+  status: cited

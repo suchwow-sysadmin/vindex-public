@@ -1,0 +1,13 @@
+kind: Loophole
+id: LOOP-shadow-docket-rules
+title: Shadow Docket Rules
+loophole_type: procedural
+basis: SCOTUS Internal
+exploitation_pattern: No procedural requirements for emergency orders
+categories:
+  - CAT-shadow-docket
+fix_difficulty: regulation
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

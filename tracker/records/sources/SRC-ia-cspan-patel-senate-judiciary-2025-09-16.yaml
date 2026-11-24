@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ia-cspan-patel-senate-judiciary-2025-09-16
+title: C-SPAN broadcast of the Senate Judiciary Committee FBI oversight hearing, Sept. 16, 2025, with uncorrected closed captions (Internet Archive capture)
+url: https://archive.org/details/CSPAN_20250917_010100_FBI_Director_Kash_Patel_Testifies_at_Senate_Oversight_Hearing/start/1084/end/1144?q=fbi
+source_type: other
+publisher: C-SPAN, via the Internet Archive TV News Archive (uncorrected closed captioning; not an official committee transcript)
+published_on: "2025-09-16"
+retrieved_on: "2026-11-19"
+content_sha256: 294c17db8c25d30d689898192f61895d48f1042f7544a70ce8e9a6821d943b31
+verification:
+  status: cited

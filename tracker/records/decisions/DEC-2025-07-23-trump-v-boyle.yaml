@@ -1,0 +1,62 @@
+kind: Decision
+id: DEC-2025-07-23-trump-v-boyle
+case_name: Trump v. Boyle
+docket_number: 25A11
+decision_date: "2025-07-23"
+docket_type: shadow
+order_type: stay
+reasoning_provided: true
+citation: >-
+  Trump v. Boyle, 606 U.S. ___ (July 23, 2025) (order; Kavanaugh, J., concurring; Kagan, J.,
+  dissenting)
+summary: >-
+  The Court stayed the D. Md. judgment reinstating three CPSC commissioners: "The application is
+  squarely controlled by Trump v. Wilcox, 605 U. S. ___ (2025)." and "Although our interim orders
+  are not conclusive as to the merits, they inform how a court should exercise its equitable
+  discretion in like cases."
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-elena-kagan
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: concur
+    wrote_opinion: true
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+    noted_dissent: true
+dissents:
+  - author: ACT-elena-kagan
+    joined_by:
+      - ACT-sonia-sotomayor
+      - ACT-ketanji-brown-jackson
+    key_quotes:
+      - >-
+        the majority has effectively expunged Humphrey’s from the U. S. Reports.
+    precedents_cited:
+      - PROV-case-humphreys-executor
+sources:
+  - SRC-scotus-25a11-order
+  - SRC-scotus-docket-25a11
+notes: >-
+  Votes as the docket states: "Justice Kavanaugh concurs." and "Justice Kagan, joined by Justice
+  Sotomayor and Justice Jackson, dissents." The order does not name the other five. Kavanaugh's
+  concurrence: "In addition to granting a stay, I would have granted certiorari before judgment in
+  this case or in Wilcox." The order does not itself depart from Humphrey's in its own words; the
+  dissent says "the majority has effectively expunged Humphrey’s from the U. S. Reports." (the
+  dissent's characterization).
+verification:
+  status: draft

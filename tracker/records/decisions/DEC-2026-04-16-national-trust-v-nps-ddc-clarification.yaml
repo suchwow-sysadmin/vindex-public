@@ -1,0 +1,19 @@
+kind: "Decision"
+id: "DEC-2026-04-16-national-trust-v-nps-ddc-clarification"
+court: "district_court"
+court_name: "U.S. District Court for the District of Columbia"
+case_name: "National Trust for Historic Preservation in the United States v. National Park Service"
+docket_number: "1:25-cv-04316-RJL"
+decision_date: "2026-04-16"
+docket_type: "preliminary_injunction"
+order_type: "other"
+reasoning_provided: true
+citation: "No. 1:25-cv-04316 (D.D.C. Apr. 16, 2026), Dkt. 72 (memorandum opinion of Leon, J.)"
+summary: "On remand the court granted the Trust's motion to clarify the injunction. It wrote: The purpose of this opinion is merely to clarify that the injunction does, in fact, stop construction of the above-ground ballroom. It extended the temporary stay by seven days."
+judges:
+  - "ACT-richard-j-leon"
+sources:
+  - "SRC-ddc-25cv4316-opinion-2026-04-16"
+notes: "Rejects defendants' reading of the safety-and-security exception as covering the entire project. The D.C. Circuit's administrative stay entered Apr. 17, 2026 is described in later opinions (SRC-dccir-26-5123-opinion-2026-08-07, SRC-scotus-26a203-opinion-2026-08-31); that order itself was not fetched."
+verification:
+  status: "draft"

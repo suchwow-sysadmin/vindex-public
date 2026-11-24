@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337813
+title: 'GAO B-337813, U.S. Department of Education—Application of the Impoundment Control Act to Child Care Access Means Parents in School Grant Program (decision of 2026-10-07)'
+url: https://www.gao.gov/assets/900/890776.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2026-10-07
+retrieved_on: 2026-11-19
+content_sha256: 81ccb0b804f573b15eb4bb322bac68c6db4270bd458c42f2121fd94d2d0db59f
+verification:
+  status: cited

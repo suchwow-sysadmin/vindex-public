@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-sec-skydance-10q-2026-11-09
+title: >-
+  Skydance Corporation (f/k/a Paramount Skydance Corporation) Form 10-Q for quarter ended Sept. 30,
+  2026 (filed Nov. 9, 2026)
+url: https://www.sec.gov/Archives/edgar/data/2041610/000204161026000067/skyd-20260930.htm
+source_type: government_publication
+publisher: >-
+  Skydance Corporation, filed with the U.S. Securities and Exchange Commission
+published_on: 2026-11-09
+retrieved_on: 2026-11-19
+content_sha256: b3d2a1980ceb6c1e2ee45ea84b5e7e771e21b971452890a341a2cba08f798a20
+verification:
+  status: draft

@@ -1,0 +1,26 @@
+kind: PrecedentViolation
+id: PV-2026-06-29-trump-v-slaughter-humphreys-executor
+decision: DEC-2026-06-29-trump-v-slaughter
+precedent: PROV-case-humphreys-executor
+violation_type: overruled
+holding_violated: >-
+  Humphrey's Executor, in the Slaughter opinion's words: "The Court held that William Humphrey was
+  one such official. That was because the FTC’s duties were very limited—they were “neither
+  political nor executive, but predominantly quasi-judicial and quasi-legislative.”" The Slaughter
+  Court's holding, in its own words: "We hold that such protection from removal is contrary to the
+  separation of powers enshrined in the Constitution." and "If anything more is left of Humphrey’s,
+  we overrule it."
+dissent_noted: true
+sources:
+  - SRC-scotus-25-332-opinion
+notes: >-
+  The Supreme Court may overrule its own precedent. This record documents the departure as the
+  tracker model defines it; it is not a finding that the Court acted unlawfully. The majority also
+  wrote: "Humphrey’s has for decades been a result in search of a rationale." Dissent noted:
+  Sotomayor, joined by Kagan and Jackson, wrote "That decision does not just overrule precedent; it
+  all but ignores that precedent exists." Earlier emergency orders (Trump v. Wilcox, Trump v. Boyle,
+  Trump v. Slaughter stay) are not recorded as departures because the orders themselves do not
+  overrule Humphrey's; the dissents say they effectively did, which is the dissenters'
+  characterization. Draft written 2026-11-19.
+verification:
+  status: draft

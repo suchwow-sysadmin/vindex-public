@@ -1,0 +1,12 @@
+kind: Provision
+id: PROV-const-art2-s3
+title: Take Care Clause
+provision_type: constitution
+citation: U.S. Const. art. II, § 3
+bluebook:
+  article: 2
+  section: 3
+text_excerpt: he shall take Care that the Laws be faithfully executed
+primary_source: SRC-nara-constitution-transcript
+verification:
+  status: cited

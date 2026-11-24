@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-ncpc-faq-east-wing-modernization
+title: "NCPC East Wing Modernization Project Frequently Asked Questions (file dated Jan. 2026)"
+url: "https://www.ncpc.gov/files/projects/2025/8733_East_Wing_Modernization_Project_Project_FAQs_Jan2026.pdf"
+source_type: government_publication
+publisher: "National Capital Planning Commission"
+retrieved_on: 2026-11-19
+content_sha256: 5370fa23b37dadf0ddaa77c5e117bcf253b6482e851292269004f8aff98ee189
+verification:
+  status: cited

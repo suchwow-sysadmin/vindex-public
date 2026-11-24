@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-sec-paramount-skydance-8k-2026-06-18
+title: >-
+  Paramount Skydance Corporation Form 8-K (filed June 18, 2026) reporting DOJ Antitrust Division
+  statement on the Warner Bros. Discovery merger
+url: https://www.sec.gov/Archives/edgar/data/2041610/000110465926075287/tm2618232d1_8k.htm
+source_type: government_publication
+publisher: >-
+  Paramount Skydance Corporation, filed with the U.S. Securities and Exchange Commission
+published_on: 2026-06-18
+retrieved_on: 2026-11-19
+content_sha256: fb2077abc7301a2251c0f8ead030347c4d3d42f181dd7a5018bf5f11125c4528
+verification:
+  status: draft

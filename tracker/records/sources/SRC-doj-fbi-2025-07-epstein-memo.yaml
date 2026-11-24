@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-doj-fbi-2025-07-epstein-memo
+title: >-
+  DOJ and FBI memorandum on the Epstein review (no client list; no further disclosure; DOJ's Dec. 19, 2025 letter calls it the July 6 Memorandum). Copy hosted by Fox News, not justice.gov
+url: https://static.foxnews.com/foxnews.com/content/uploads/2025/07/doj-memo.pdf
+source_type: government_publication
+publisher: >-
+  U.S. Department of Justice and FBI (copy hosted by Fox News)
+published_on: 2025-07-06
+retrieved_on: 2026-11-19
+content_sha256: 85b52592f2beaa251d1bd276573b34e78d7740335a40559d2c10762039e93753
+verification:
+  status: draft

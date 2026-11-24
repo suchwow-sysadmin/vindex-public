@@ -1,0 +1,21 @@
+kind: Actor
+id: ACT-oracle-corporation
+name: Oracle Corporation
+actor_type: company
+sources:
+  - SRC-wh-factsheet-2025-09-25-tiktok
+  - SRC-sec-oracle-10k-2025-06-18
+  - SRC-sec-oracle-10q-2026-03-11
+  - SRC-eo-14352-tiktok
+notes: >-
+  Company actor, not an official. Recorded because federal documents give it a role in the TikTok
+  divestiture. The White House fact sheet of Sept. 25, 2025 says Oracle "will act as TikTok's
+  security provider and independently monitor and assure the safety of all operations in the U.S."
+  and that all U.S. user data "will be stored in a trusted, secure, and purpose-built cloud
+  environment in the United States run by Oracle." Oracle's FY2025 10-K lists, as a risk, that the
+  U.S. law makes it unlawful to provide internet hosting services to TikTok and that the President's
+  orders prohibit enforcement until a future date. Oracle's 10-Q for the quarter ended Feb. 28, 2026
+  reports an equity-method ownership interest of 15 % in TikTok USDS Joint Venture LLC. No source
+  reviewed alleges that Oracle did anything unlawful. Executive Order 14352 does not name Oracle.
+verification:
+  status: draft

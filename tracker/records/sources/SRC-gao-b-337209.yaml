@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337209
+title: 'GAO B-337209, U.S. Department of Agriculture—Application of the Impoundment Control Act to Environmental Quality Incentives Program Inflation Reduction Act Appropriations (decision of 2025-08-05)'
+url: https://www.gao.gov/assets/890/880653.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-08-05
+retrieved_on: 2026-11-19
+content_sha256: caeb9d54572b60241e1d065c8c27563556e86af39a153e05c5fa01a1f9c82bad
+verification:
+  status: cited

@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-senate-rollcall-119-1-00015
+title: "U.S. Senate Roll Call Vote 119th Congress, 1st Session, Vote 15: Confirmation of Peter
+  Hegseth to be Secretary of Defense (Jan. 24, 2025)"
+url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00015.htm
+source_type: government_publication
+publisher: U.S. Senate
+published_on: 2025-01-24
+retrieved_on: 2026-11-19
+content_sha256: 2e51860a0d8bbccbfdd0d22795109420a1e4ae1ef13bfc63f0e1a582ef6b1d5b
+verification:
+  status: cited

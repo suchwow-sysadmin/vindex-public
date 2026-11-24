@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-rollcall-119-2-0085
+title: "U.S. House of Representatives Roll Call 85, 119th Congress, 2nd Session: H.Con.Res. 38, Iran hostilities (Mar. 5, 2026)"
+url: https://clerk.house.gov/Votes/202685
+source_type: government_publication
+publisher: Office of the Clerk, U.S. House of Representatives
+published_on: 2026-03-05
+retrieved_on: 2026-11-19
+content_sha256: 7ed993a3ea5784604d19c960464c9b0bf5910b6e73566db6784368189796d75d
+verification:
+  status: cited

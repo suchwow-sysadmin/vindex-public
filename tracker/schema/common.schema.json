@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vindex.local/schema/common",
+  "$defs": {
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["draft", "cited", "verified"] },
+        "reviewer": { "type": "string", "minLength": 1 },
+        "reviewed_on": { "type": "string", "format": "date" },
+        "notes": { "type": "string" }
+      },
+      "if": { "properties": { "status": { "const": "verified" } }, "required": ["status"] },
+      "then": { "required": ["reviewer", "reviewed_on"] }
+    },
+    "text": { "type": "string", "minLength": 1 },
+    "date": { "type": "string", "format": "date" },
+    "catId": { "type": "string", "pattern": "^CAT-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "vioId": { "type": "string", "pattern": "^VIO-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "loopId": { "type": "string", "pattern": "^LOOP-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "remId": { "type": "string", "pattern": "^REM-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "decId": { "type": "string", "pattern": "^DEC-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "pvId": { "type": "string", "pattern": "^PV-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "actId": { "type": "string", "pattern": "^ACT-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "provId": { "type": "string", "pattern": "^PROV-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "srcId": { "type": "string", "pattern": "^SRC-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "payId": { "type": "string", "pattern": "^PAY-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "catIds": { "type": "array", "items": { "$ref": "#/$defs/catId" }, "uniqueItems": true },
+    "loopIds": { "type": "array", "items": { "$ref": "#/$defs/loopId" }, "uniqueItems": true },
+    "remIds": { "type": "array", "items": { "$ref": "#/$defs/remId" }, "uniqueItems": true },
+    "decIds": { "type": "array", "items": { "$ref": "#/$defs/decId" }, "uniqueItems": true },
+    "actIds": { "type": "array", "items": { "$ref": "#/$defs/actId" }, "uniqueItems": true },
+    "provIds": { "type": "array", "items": { "$ref": "#/$defs/provId" }, "uniqueItems": true },
+    "payIds": { "type": "array", "items": { "$ref": "#/$defs/payId" }, "uniqueItems": true },
+    "srcIds": { "type": "array", "items": { "$ref": "#/$defs/srcId" }, "uniqueItems": true },
+    "branch": { "enum": ["executive", "legislative", "judicial"] }
+  }
+}

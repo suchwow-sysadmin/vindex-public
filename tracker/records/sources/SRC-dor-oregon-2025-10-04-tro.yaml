@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-dor-oregon-2025-10-04-tro
+title: Oregon v. Trump, No. 3:25-cv-01756-IM (D. Or. Oct. 4, 2025), Opinion and Order Granting
+  Motion for Temporary Restraining Order
+url: https://www.govinfo.gov/content/pkg/USCOURTS-ord-3_25-cv-01756/pdf/USCOURTS-ord-3_25-cv-01756-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-10-04
+retrieved_on: 2026-11-19
+content_sha256: 9cdf6297db33c2a12a49d28590876a570c9046bb2c629786ec809c6a816e6801
+verification:
+  status: cited

@@ -1,0 +1,61 @@
+kind: Violation
+id: VIO-2025-07-16-sdny-prosecutor-removed-article-ii-no-cause
+title: >-
+  DOJ's July 16, 2025 summary removal of Assistant U.S. Attorney Maurene Comey, citing only Article II, was held to
+  violate the Civil Service Reform Act
+date_occurred: "2025-07-16"
+branch: executive
+category: CAT-weaponized-justice
+subcategory: Removal of a career prosecutor; reason for the removal not decided by the court
+severity: high
+summary: >-
+  A one-page notice signed by the Director of EOUSA removed the S.D.N.Y. prosecutor "[p]ursuant to Article II of the
+  United States Constitution and the laws of the United States." On Oct. 26, 2026 the court held: "Comey's removal was
+  not authorized by any statute; to the contrary, it violated the CSRA," and ordered reinstatement with backpay
+  through Dec. 20, 2025.
+description: >-
+  The notice, quoted by the court in full, says: "This memorandum provides official notice that you are removed from your
+  position of Assistant United States Attorney, AD-0905-29, Criminal Division, Southern District of New York ... and
+  from the federal service, effective immediately." The court records as undisputed that she "received no notice or
+  reason for the termination decision, and she was provided with no opportunity to respond," and that defendants
+  admit her removal "was not 'for cause' and was not based on her performance." When she asked the then-Interim U.S.
+  Attorney the basis, he said, in substance: "All I can say is it came from Washington." The court held the CSRA
+  allows removal of such an employee only "for such cause as will promote the efficiency of the service" with notice and
+  a chance to respond, and that the Article II argument "flies in the face of nearly two centuries of Supreme Court
+  precedent". The plaintiff alleges she was removed because she is the daughter of former FBI Director James Comey or
+  because of perceived political affiliation. The court did not decide that: it reserved her First Amendment claim, and
+  VINDEX records no finding about motive.
+actors:
+  - actor: ACT-francey-hakes
+    role: enabling
+  - actor: ACT-pam-bondi
+    role: primary
+defense_claimed: >-
+  Defendants "argue that most, if not all, of Comey's claims should be dismissed because her termination — which, they allege,
+  was directed and authorized by then-Attorney General Pamela J. Bondi — was lawful under a statute providing that
+  '[e]ach assistant United States attorney is subject to removal by the Attorney General,' 28 U.S.C. § 542(b), or under the CSRA," and, if
+  not, that Congress may not limit the removal of federal prosecutors under Article II. The notice itself gave only the
+  Article II ground.
+provisions:
+  - PROV-usc-5-7513
+  - PROV-const-art2-s3
+decisions:
+  - DEC-2026-10-26-comey-v-doj-sdny
+legal_status: found_by_court
+finding_source: DEC-2026-10-26-comey-v-doj-sdny
+status: contested
+sources:
+  - SRC-nysd-25cv7625-comey-opinion-2026-10-26
+  - SRC-lii-usc-5-7513
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. Bondi is listed as primary only because the court assumed,
+  for purposes of the legal ruling, "the truth of Defendants' assertion that it was the Attorney General who
+  directed Comey's removal"; the court says who made the decision "is not clear from the record and is, at least to some extent,
+  disputed." Hakes is listed as enabling because the notice bears her signature. PROV-const-art2-s3 is linked because
+  the government invoked Article II and the court rejected it; the court's constitutional holding is on the Appointments
+  Clause and removal power, not the Take Care Clause itself, so the reviewer should confirm the better provision.
+  The plaintiff is named because she is the party in the case caption; she is not an actor in this tracker.
+  status is contested: the judgment is recent and any appeal was not checked. A related case, Gordon v. EOP, is recorded
+  separately as an allegation only.
+verification:
+  status: draft

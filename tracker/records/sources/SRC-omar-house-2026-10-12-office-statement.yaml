@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-omar-house-2026-10-12-office-statement
+title: Office of Rep. Ilhan Omar Statement on DHS Raid (Oct. 12, 2026)
+url: https://omar.house.gov/media/press-releases/office-rep-ilhan-omar-statement-dhs-raid
+source_type: government_publication
+publisher: Office of Rep. Ilhan Omar, U.S. House of Representatives
+published_on: 2026-10-12
+retrieved_on: 2026-11-19
+content_sha256: 4873dbf3af0308685e521279a4450aba3b9a176437ff229137fe09b96e0e5666
+verification:
+  status: cited

@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-alvaro-bedoya
+name: Alvaro Bedoya
+actor_type: person
+offices:
+  - title: Commissioner
+    body: Federal Trade Commission
+    branch: executive
+sources:
+  - SRC-govinfo-dcd-25-909-opinion
+notes: >-
+  Received the same March 2025 removal email as Commissioner Slaughter. The D.D.C. dismissed his
+  claims as moot (Slaughter opinion, Conclusion). Office-holding record only.
+verification:
+  status: draft

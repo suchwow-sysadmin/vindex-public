@@ -1,0 +1,24 @@
+kind: Payment
+id: PAY-2025-saudi-fees-to-affinity-estimate
+payer: ACT-saudi-public-investment-fund
+payee: ACT-affinity-partners
+amount: 39000000
+currency: USD
+amount_note: Estimate by the ranking members of House Oversight and Senate Finance, not a disclosed figure.
+period_start: 2025-01-01
+period_end: 2025-12-31
+purpose: Estimated management fees from the Saudi government for 2025
+basis: alleged
+sources:
+  - SRC-garcia-wyden-2026-03-19-affinity-letter
+  - SRC-sfrc-minority-2026-10-whose-interests
+notes: "The letter says: 'We estimate that under the terms of Mr. Kushner's arrangement with foreign
+  investors, Affinity collected more than $60 million in fees from foreign investors in 2025,
+  including $39 million from the Saudi government.' The letter attributes the payer to 'the Saudi
+  government'; this record names the PIF because the 2024 Finance letter identifies the PIF as the
+  fee payer under the arrangement. The Senate Foreign Relations minority report says Affinity
+  managed more than $6 billion by 2026 and that Kushner says he suspended new fundraising while
+  serving as a White House 'volunteer'. Kushner is a private citizen on this record and no violation
+  follows from the payment alone."
+verification:
+  status: draft

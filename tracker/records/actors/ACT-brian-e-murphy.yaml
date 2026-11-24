@@ -1,0 +1,14 @@
+kind: Actor
+id: ACT-brian-e-murphy
+name: Brian E. Murphy
+actor_type: person
+offices:
+  - title: District Judge
+    body: U.S. District Court for the District of Massachusetts
+    branch: judicial
+sources:
+  - SRC-ddma-dvd-opinion-2025-04-18
+notes: Office as stated in the cited court document. Start date not stated there. Recorded as a
+  judge on court-defiance and due-process rulings, not as an accused official.
+verification:
+  status: draft

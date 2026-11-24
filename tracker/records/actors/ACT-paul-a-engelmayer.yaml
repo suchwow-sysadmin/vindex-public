@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-paul-a-engelmayer
+name: Paul A. Engelmayer
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: United States District Court for the Southern District of New York
+    branch: judicial
+sources:
+  - SRC-sdny-25cv10189-2026-09-30
+notes: Named as a judge in the opinion cited. Listed as a judge on decision records only.
+verification:
+  status: draft

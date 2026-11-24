@@ -1,0 +1,17 @@
+kind: Provision
+id: PROV-case-ins-v-chadha
+title: Legislative veto unconstitutional
+provision_type: case
+citation: INS v. Chadha, 462 U.S. 919 (1983)
+bluebook:
+  case_name: INS v. Chadha
+  volume: 462
+  reporter: U.S.
+  page: 919
+  year: 1983
+text_excerpt: Presentment Clauses
+primary_source: SRC-lii-us-462-919
+notes: Seeded from the original shadow-docket planning document, Appendix A. Not yet
+  reviewed.
+verification:
+  status: cited

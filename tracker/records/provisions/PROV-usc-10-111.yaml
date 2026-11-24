@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-10-111
+title: Department of Defense as an executive department
+provision_type: statute
+citation: 10 U.S.C. § 111
+bluebook:
+  title: 10
+  code: U.S.C.
+  sections: "111"
+text_excerpt: The Department of Defense is an executive department of the United States.
+primary_source: SRC-ousc-10-111
+notes: The statute names the Department of Defense. Subsection (b) lists its components.
+verification:
+  status: cited

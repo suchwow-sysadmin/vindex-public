@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-28-546
+title: 28 U.S.C. § 546, Vacancies
+url: https://www.law.cornell.edu/uscode/text/28/546
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-20"
+content_sha256: c3a8f47080601958b7cb7829435eeca8e9e1b8393061afeb4b2e3ab0a636641f
+verification:
+  status: cited

@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-40-8722
+title: "National Capital Planning Commission approval of federal public buildings in D.C."
+provision_type: statute
+citation: "40 U.S.C. § 8722"
+bluebook:
+  title: 40
+  code: "U.S.C."
+  sections: "8722"
+text_excerpt: "the location, height, bulk, number of stories, and size of federal public buildings in the District of Columbia and the provision for open space in and around federal public buildings in the District of Columbia are subject to the approval of the Commission"
+primary_source: SRC-lii-usc-40-8722
+notes: "Excerpt is subsection (d). Subsection (b)(1) separately requires a federal agency, before preparing construction plans it originates, to advise and consult with the Commission. The statute says nothing about demolition; NCPC's own staff say it has no authority over demolitions (SRC-ncpc-faq-east-wing-modernization). NCPC cites this section as its review authority for the East Wing project (SRC-ncpc-staff-report-8733-2026-03-05)."
+verification:
+  status: cited

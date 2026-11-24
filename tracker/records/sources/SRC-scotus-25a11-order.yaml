@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-25a11-order
+title: >-
+  Trump v. Boyle, No. 25A11 (order, Kavanaugh, J., concurring, Kagan, J., dissenting, July 23, 2025)
+url: https://www.supremecourt.gov/opinions/24pdf/25a11_2cp3.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: "2025-07-23"
+retrieved_on: "2026-11-19"
+content_sha256: 41a6d4740a631520f9496077bbd167857041c7cde74c27bc9c4007cebf2ea685
+verification:
+  status: cited

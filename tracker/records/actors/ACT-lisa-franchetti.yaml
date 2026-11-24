@@ -1,0 +1,17 @@
+kind: Actor
+id: ACT-lisa-franchetti
+name: Lisa Franchetti
+actor_type: person
+offices:
+  - title: "Chief of Naval Operations"
+    body: "United States Navy"
+    branch: executive
+sources:
+  - SRC-war-gov-2025-02-21-hegseth-general-officer-nominations
+  - SRC-war-gov-2025-08-25-navy-installs-34th-cno
+notes: >-
+  Named in the Feb. 21, 2025 release as an incumbent whose position was subject to a request for
+  nominations. The Aug. 25, 2025 Navy release says Adm. Jim Kilby served as acting CNO "from
+  February to August 2025". Exact end date of her tenure is not stated in the sources fetched.
+verification:
+  status: draft

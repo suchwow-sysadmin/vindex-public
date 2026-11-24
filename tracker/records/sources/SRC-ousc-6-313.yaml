@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-ousc-6-313
+title: 6 U.S.C. § 313, Federal Emergency Management Agency (Office of the Law Revision Counsel)
+url: https://uscode.house.gov/us/usc/119-120/t6/s313/
+source_type: primary_law
+publisher: Office of the Law Revision Counsel, U.S. House of Representatives
+retrieved_on: 2026-11-19
+content_sha256: 5a5d368b6bf462e2ec678b9db432659a5a656636eda296203df530253750d6ed
+verification:
+  status: cited

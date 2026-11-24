@@ -1,0 +1,16 @@
+kind: Provision
+id: PROV-usc-44-2911
+title: Disclosure requirement for official business on non-official electronic messaging accounts
+provision_type: statute
+citation: 44 U.S.C. § 2911
+bluebook:
+  title: 44
+  code: U.S.C.
+  sections: "2911"
+text_excerpt: forwards a complete copy of the record to an official electronic messaging account of
+  the officer or employee not later than 20 days after the original creation or transmission of the
+  record
+primary_source: SRC-ousc-44-2911
+notes: Excerpt is subsection (a)(2).
+verification:
+  status: cited

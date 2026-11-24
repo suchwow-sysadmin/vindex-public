@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-judiciary-durbin-letter-2025-02-04
+title: Durbin and Senate Judiciary Democrats, letter to Chairman Grassley on the Patel nomination (Feb. 4, 2025), Senate Judiciary Committee minority press release
+url: https://www.judiciary.senate.gov/press/dem/releases/durbin-leads-senate-judiciary-committee-democrats-in-letter-to-chairman-grassley-on-kash-patels-dangerous-nomination-to-lead-the-fbi
+source_type: government_publication
+publisher: U.S. Senate Committee on the Judiciary (minority)
+published_on: "2025-02-04"
+retrieved_on: "2026-11-19"
+content_sha256: aae185fbe0899da7d5e827174dd99c947cec39d01852a25bbcc0a2567cd0cc81
+verification:
+  status: cited

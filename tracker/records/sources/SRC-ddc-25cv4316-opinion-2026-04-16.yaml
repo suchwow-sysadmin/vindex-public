@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ddc-25cv4316-opinion-2026-04-16
+title: "National Trust for Historic Preservation v. National Park Service, No. 1:25-cv-04316 (D.D.C. Apr. 16, 2026), memorandum opinion on motion to clarify (Leon, J.), Dkt. 72"
+url: "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04316/pdf/USCOURTS-dcd-1_25-cv-04316-2.pdf"
+source_type: court_opinion
+publisher: "U.S. District Court for the District of Columbia"
+published_on: 2026-04-16
+retrieved_on: 2026-11-19
+content_sha256: 789c88c9b9ee15c325c2180e0fd3b6fa04362c37daa82cc84c777beb10edcfd5
+verification:
+  status: cited

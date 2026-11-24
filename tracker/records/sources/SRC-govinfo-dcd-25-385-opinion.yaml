@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-govinfo-dcd-25-385-opinion
+title: >-
+  Dellinger v. Bessent, No. 25-0385 (ABJ) (D.D.C. Mar. 1, 2025) (memorandum opinion)
+url: >-
+  https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00385/pdf/USCOURTS-dcd-1_25-cv-00385-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo), U.S. Courts Opinions
+published_on: "2025-03-01"
+retrieved_on: "2026-11-19"
+content_sha256: 1c471c492d763aaf1b3fca416bc9ba110e08980ee045b88b7cbdbc63374bf342
+verification:
+  status: cited

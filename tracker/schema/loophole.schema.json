@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://vindex.local/schema/Loophole", "type": "object", "additionalProperties": false,
+  "required": ["kind", "id", "title", "loophole_type", "exploitation_pattern", "verification"],
+  "properties": {
+    "kind": { "const": "Loophole" },
+    "id": { "$ref": "common#/$defs/loopId" },
+    "title": { "$ref": "common#/$defs/text" },
+    "loophole_type": { "enum": ["constitutional", "statutory", "procedural", "norm"] },
+    "origin": { "enum": ["original_text", "interpretation", "omission"] },
+    "description": { "type": "string" },
+    "exploitation_pattern": { "$ref": "common#/$defs/text" },
+    "basis": { "type": "string" },
+    "provisions": { "$ref": "common#/$defs/provIds" },
+    "categories": { "$ref": "common#/$defs/catIds" },
+    "first_exploited": { "$ref": "common#/$defs/date" },
+    "fix_difficulty": { "enum": ["amendment", "legislation", "regulation", "norm"] },
+    "remediations": { "$ref": "common#/$defs/remIds" },
+    "sources": { "$ref": "common#/$defs/srcIds" },
+    "notes": { "type": "string" },
+    "verification": { "$ref": "common#/$defs/verification" }
+  }
+}

@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-govinfo-njd-24-cr-768-opinion
+title: >-
+  United States v. Giraud, No. 1:24-CR-00768 and United States v. Pina, No. 2:25-CR-00436 (D.N.J.
+  Aug. 21, 2025) (memorandum opinion, Brann, C.J., sitting by designation)
+url: >-
+  https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cr-00768/pdf/USCOURTS-njd-1_24-cr-00768-1.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo), U.S. Courts Opinions
+published_on: "2025-08-21"
+retrieved_on: "2026-11-19"
+content_sha256: e37df4e204ff6b27745e9f80b0c37cb0dc5dcab5a7be6a3e5ef793b5c288055c
+verification:
+  status: cited

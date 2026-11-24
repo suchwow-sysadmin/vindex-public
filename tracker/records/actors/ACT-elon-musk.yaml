@@ -1,0 +1,20 @@
+kind: Actor
+id: ACT-elon-musk
+name: Elon Musk
+actor_type: person
+offices:
+  - title: Senior Advisor to the President (non-career Special Government Employee)
+    body: White House Office
+    branch: executive
+    start: 2025-01-20
+    end: 2025-05-28
+sources:
+  - SRC-gleason-decl-2026-01-07
+  - SRC-fisher-decl-2025-02-17
+  - SRC-nm-v-musk-opinion-2025-02-18
+  - SRC-nm-v-musk-opinion-2025-05-27
+  - SRC-nm-v-musk-opinion-2026-03-23
+  - SRC-sec-spacex-424b4-2026-06-12
+notes: 'Role and dates rest on the USDS Administrator''s sworn declaration of 2026-01-07 (SRC-gleason-decl-2026-01-07 para. 4): "Mr. Musk became an employee of the White House Office as a Senior Advisor to the President on January 20, 2025. He held that position as a non-career Special Government Employee (SGE). Mr. Musk was not an employee of USDS or the U.S. DOGE Service Temporary Organization. Mr. Musk left his role as Senior Advisor to the President on May 28, 2025." The Office of Administration Director said the same while Musk was in office (SRC-fisher-decl-2025-02-17 paras. 3-6: "Mr. Musk is not the U.S. DOGE Service Administrator."). Courts: Judge Chutkan, "Defendants formally classify Musk as a special Government employee" (SRC-nm-v-musk-opinion-2025-05-27); the plaintiffs there allege he led and directed DOGE, and her 2025-05-27 opinion denied dismissal of the Appointments Clause and ultra vires counts. That is an allegation sustained at the pleading stage, not a finding. The government says he was never USDS Administrator or a USDS employee. Whether he in fact directed DOGE is contested; no court has decided it. Press reports of the departure are not relied on. SpaceX IPO (2026): the final prospectus (SRC-sec-spacex-424b4-2026-06-12) says "Mr. Musk has also previously served as Senior Advisor to the President of the United States" and that he "will beneficially own a majority of the voting power of our common stock". It does not mention his special government employee status or any ethics arrangement in the text searched.'
+verification:
+  status: draft

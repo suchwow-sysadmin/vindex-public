@@ -1,0 +1,9 @@
+kind: Actor
+id: ACT-test-ghost
+name: Unidentified agent 1, Office of the Fictional Executive, Example City, 2026-01-02
+actor_type: unidentified
+agency: ACT-test-office
+incident_date: 2026-01-02
+sources: [SRC-test-order]
+notes: Described in the source as the officer who acted first. No official source names this person.
+verification: { status: draft }

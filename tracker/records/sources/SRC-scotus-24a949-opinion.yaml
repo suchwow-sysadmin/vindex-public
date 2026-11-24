@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-scotus-24a949-opinion
+title: Noem v. Abrego Garcia, No. 24A949 (U.S. Apr. 10, 2025), order with statement of Sotomayor, J.
+url: https://www.supremecourt.gov/opinions/24pdf/24a949_lkhn.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: 2025-04-10
+retrieved_on: 2026-11-19
+content_sha256: afdcf93740f699e46db4a83e67077f856798b64a4baed753e37b9d689b8503df
+verification:
+  status: draft

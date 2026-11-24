@@ -1,0 +1,891 @@
+# VINDEX index
+
+Generated from the records by `bun run build`. Don't edit this file by hand; edit the records and rebuild.
+Definitions of every term are in [GUIDE.md](GUIDE.md).
+
+| Type | Count |
+|---|---|
+| Violations | 73 |
+| Categories | 13 |
+| People and institutions | 144 |
+| Laws | 67 |
+| Loopholes | 24 |
+| Fixes | 1 |
+| Court decisions | 80 |
+| Breaks with precedent | 1 |
+| Payments | 26 |
+| Sources | 395 |
+
+## Violations
+
+An act by an official, traced to the law it is said to break.
+
+- `VIO-2017-01-20-first-term-foreign-spending-at-trump-properties` Foreign-government spending at Trump-owned properties during the first term, never put to Congress for consent (Oversight Democratic staff finding) — 2017-01-20, alleged _(draft)_
+- `VIO-2025-01-17-trump-meme-coin` Trump announced $TRUMP before taking office; lawmakers raised foreign-emoluments concerns — 2025-01-17, alleged _(draft)_
+- `VIO-2025-01-20-doe-renew-americas-schools-fy2025-delay` DOE delayed obligating FY2025 Renew America’s Schools funds for policy review; GAO found a violation for FY2025 funds only — 2025-01-20, found_by_official_body _(draft)_
+- `VIO-2025-01-20-foreign-aid-freeze-eo-14169` Executive Order 14169 paused foreign-aid obligations and disbursements that Congress had appropriated — 2025-01-20, contested _(draft)_
+- `VIO-2025-01-20-head-start-funds-withheld` HHS slowed disbursement of Head Start funds between January 20 and April 15, 2025, which GAO found violated the Impoundment Control Act — 2025-01-20, found_by_official_body _(draft)_
+- `VIO-2025-01-20-tiktok-act-non-enforcement` Executive orders directed DOJ not to enforce the TikTok divestiture law (Pub. L. 118-50, div. H) from Jan. 2025, after the Supreme Court upheld it — 2025-01-20, alleged _(draft)_
+- `VIO-2025-01-21-nih-grant-funds-withheld` NIH withheld research grant funds from obligation and expenditure in 2025, which GAO found violated the Impoundment Control Act — 2025-01-21, found_by_official_body _(draft)_
+- `VIO-2025-01-24-hegseth-secretary-of-defense-unqualified` Pete Hegseth confirmed as Secretary of Defense on a 50-50 Senate vote with the Vice President voting yea; VINDEX assessment: unqualified for the office on the record of his own testimony — 2025-01-24, alleged _(draft)_
+- `VIO-2025-01-24-inspectors-general-removed-without-notice` Inspectors general were removed on January 24, 2025 without the advance notice and reasons the IG Act requires — 2025-01-24, contested _(draft)_
+- `VIO-2025-01-27-nlrb-member-wilcox-removal` An NLRB member was removed on January 27, 2025 without the notice, hearing or cause the statute requires — 2025-01-27, contested _(draft)_
+- `VIO-2025-01-31-fbi-cyber-leadership-removals-and-patel-testimony` Alleged removal of FBI cyber leadership and reassignment of cyber agents since January 2025, and the Director's refusal at the Sept. 16, 2025 Senate hearing to name who replaced them — 2025-01-31, alleged _(draft)_
+- `VIO-2025-01-31-fbi-terminations-memo-and-jan6-personnel-list` The Acting Deputy Attorney General's Jan. 31, 2025 "Terminations" memo ordering eight FBI employees fired and demanding a list of all FBI personnel who worked on January 6 investigations (alleged in pending suits) — 2025-01-31, alleged _(draft)_
+- `VIO-2025-02-06-nevi-formula-program-suspension` FHWA memorandum suspended state EV charging (NEVI) plans and blocked new obligations, which GAO found an unauthorized deferral under the Impoundment Control Act — 2025-02-06, found_by_official_body _(draft)_
+- `VIO-2025-02-07-special-counsel-dellinger-removal` The Special Counsel of the Office of Special Counsel was removed on February 7, 2025 with no stated cause — 2025-02-07, contested _(draft)_
+- `VIO-2025-02-10-adams-prosecution-dismissal-directed` DOJ's Feb. 10, 2025 directive to dismiss the Eric Adams prosecution, over the U.S. Attorney's refusal, which led to resignations at SDNY and DOJ's Public Integrity Section — 2025-02-10, contested _(draft)_
+- `VIO-2025-02-10-mspb-member-harris-removal` An MSPB member was removed on February 10, 2025 with no stated cause — 2025-02-10, contested _(draft)_
+- `VIO-2025-02-14-fema-fy2025-efsp-ssp-withheld` FEMA withheld or delayed FY2025 funds for the Emergency Food and Shelter and Shelter and Services Programs; GAO found a violation for those two programs only — 2025-02-14, found_by_official_body _(draft)_
+- `VIO-2025-02-14-fema-prior-year-efsp-ssp-ngws-withheld` FEMA withheld or delayed prior-year funds for the EFSP, SSP and Next Generation Warning System grants, which GAO found violated the Impoundment Control Act — 2025-02-14, found_by_official_body _(draft)_
+- `VIO-2025-02-21-army-air-force-jags-removed` The Army and Air Force Judge Advocates General were replaced after the Secretary of Defense requested nominations on February 21, 2025, with "roadblocks to orders" as the stated reason — 2025-02-21, alleged _(draft)_
+- `VIO-2025-02-21-chairman-joint-chiefs-brown-removed` Chairman of the Joint Chiefs of Staff Gen. Brown was replaced on February 21, 2025 with no reason stated in official records — 2025-02-21, alleged _(draft)_
+- `VIO-2025-02-21-cno-franchetti-removed` Chief of Naval Operations Adm. Franchetti was replaced after the Secretary of Defense requested nominations on February 21, 2025 — 2025-02-21, alleged _(draft)_
+- `VIO-2025-02-21-vcsaf-slife-removed` Air Force Vice Chief of Staff Gen. Slife left the office after the Secretary of Defense requested nominations on February 21, 2025 — 2025-02-21, alleged _(draft)_
+- `VIO-2025-03-07-epa-community-change-grants-withheld` EPA paused payments and terminated Community Change Grants without a special message, which GAO found violated the Impoundment Control Act — 2025-03-07, found_by_official_body _(draft)_
+- `VIO-2025-03-14-imls-functions-and-funds-withheld` IMLS stopped obligating and spending appropriated funds after Executive Order 14238, which GAO found violated the Impoundment Control Act — 2025-03-14, found_by_official_body _(draft)_
+- `VIO-2025-03-15-abrego-garcia-removal-despite-withholding` The Government removed a man to El Salvador despite an immigration judge's order forbidding removal there — 2025-03-15, found_by_court _(draft)_
+- `VIO-2025-03-15-hegseth-signal-chat-policy-and-records` Secretary of Defense sent nonpublic operational information over Signal from a personal phone; DoD Inspector General found DoD policy and 44 U.S.C. § 2911 not complied with — 2025-03-15, found_by_official_body _(draft)_
+- `VIO-2025-03-15-jgg-cecot-removals-without-process` Venezuelan detainees were removed to a Salvadoran prison under the Alien Enemies Act with no notice or chance to contest — 2025-03-15, found_by_court _(draft)_
+- `VIO-2025-03-15-jgg-transfers-after-tro` Alien Enemies Act detainees were transferred into Salvadoran custody after a classwide TRO barred their removal — 2025-03-15, contested _(draft)_
+- `VIO-2025-03-18-ftc-commissioners-removal` FTC commissioners were removed in March 2025 without stated cause; the Supreme Court later held the FTC removal protection unconstitutional — 2025-03-18, contested _(draft)_
+- `VIO-2025-03-30-third-country-removal-policy-without-notice` DHS policy allowing third-country removals without notice and a meaningful chance to raise a fear claim — 2025-03-30, contested _(draft)_
+- `VIO-2025-04-01-ahrq-grant-funds-withheld-after-rif` HHS withheld AHRQ grant funds after a reduction in force, which GAO found violated the Impoundment Control Act — 2025-04-01, found_by_official_body _(draft)_
+- `VIO-2025-04-10-abrego-garcia-facilitation-order` Dispute over whether the Government complied with the order to facilitate a man's return from El Salvador — 2025-04-10, contested _(draft)_
+- `VIO-2025-04-17-trump-pressure-on-powell-rates-and-removal` President Trump repeatedly demanded rate cuts from Fed Chair Powell and called for his termination, resignation or prosecution, from April 2025 through at least September 30, 2026 — 2025-04-17, alleged _(draft)_
+- `VIO-2025-04-18-aarp-24-hour-removal-notice` Alien Enemies Act detainees in the Northern District of Texas got about 24 hours' notice with no information on how to contest removal — 2025-04-18, found_by_court _(draft)_
+- `VIO-2025-05-08-cpsc-commissioners-removal` Three CPSC commissioners were removed on May 8 and 9, 2025 without cause — 2025-05-08, contested _(draft)_
+- `VIO-2025-05-20-dvd-south-sudan-removals` Class members were sent toward South Sudan without a meaningful chance to raise a torture claim, violating the D. Mass. injunction — 2025-05-20, found_by_court _(draft)_
+- `VIO-2025-05-21-qatar-boeing-747-8-aircraft` Pentagon accepted a Boeing 747-8 from Qatar for presidential use; senators allege an unconsented foreign emolument — 2025-05-21, contested _(draft)_
+- `VIO-2025-06-07-los-angeles-national-guard-federalization-posse-comitatus` National Guard federalized and deployed to Los Angeles in June 2025; a federal court found the Posse Comitatus Act violated and the Ninth Circuit later found the § 12406(3) showing not made — 2025-06-07, found_by_court _(draft)_
+- `VIO-2025-06-21-iran-nuclear-facilities-strike` Trump ordered U.S. strikes on three Iranian nuclear facilities; the Senate rejected a war powers resolution — 2025-06-21, contested _(draft)_
+- `VIO-2025-06-27-jan6-prosecutor-and-two-employees-removed-article-ii` DOJ's June-July 2025 removal of a former January 6 prosecutor and two other employees by one-page "Article II" memoranda signed by the Attorney General (alleged in Gordon v. Executive Office of the President) — 2025-06-27, alleged _(draft)_
+- `VIO-2025-07-16-sdny-prosecutor-removed-article-ii-no-cause` DOJ's July 16, 2025 summary removal of Assistant U.S. Attorney Maurene Comey, citing only Article II, was held to violate the Civil Service Reform Act — 2025-07-16, found_by_court _(draft)_
+- `VIO-2025-07-24-fcc-paramount-skydance-approval-after-trump-suit-settlement` FCC approved the Skydance-Paramount transfer two days after the President's suit against Paramount was dismissed on settlement; Commissioner Gomez alleges coercion and a First Amendment violation — 2025-07-24, alleged _(draft)_
+- `VIO-2025-07-24-habba-acting-us-attorney-fvra` The Attorney General's July 24, 2025 steps to keep Alina Habba in charge of the New Jersey U.S. Attorney's Office were held not to comply with the Vacancies Act — 2025-07-24, found_by_court _(draft)_
+- `VIO-2025-08-25-cook-removal-attempt` President Trump purported to remove Federal Reserve Governor Lisa Cook on August 25, 2025, citing pre-office mortgage allegations and giving no notice or hearing; courts left her in office, and a new White House process began October 7, 2026 — 2025-08-25, contested _(draft)_
+- `VIO-2025-08-28-foreign-aid-pocket-rescission` Special message proposing a $4 billion foreign-aid rescission, with the funds withheld until they expired — 2025-08-28, contested _(draft)_
+- `VIO-2025-09-01-duffy-great-american-road-trip-sponsored-by-regulated-companies` Transportation Secretary's road-trip video series financed through a nonprofit by sponsors the Department regulates — 2025-09-01, alleged _(draft)_
+- `VIO-2025-09-02-caribbean-pacific-vessel-strikes` U.S. military began lethal strikes on vessels in the Caribbean and Eastern Pacific on September 2, 2025; the legal basis is disputed in Congress and the OLC memorandum is withheld — 2025-09-02, contested _(draft)_
+- `VIO-2025-09-05-department-of-war-secondary-title` Executive Order 14347 directs use of "Department of War" as a secondary title while 10 U.S.C. § 111 names the Department of Defense; Congress has not enacted a rename in the sources reviewed — 2025-09-05, alleged _(draft)_
+- `VIO-2025-09-22-halligan-interim-us-attorney-edva` The Attorney General's Sept. 22, 2025 appointment of Lindsey Halligan as Interim U.S. Attorney for the Eastern District of Virginia was held invalid, and the Comey and James indictments she obtained were dismissed — 2025-09-22, found_by_court _(draft)_
+- `VIO-2025-09-28-portland-oregon-national-guard-federalization` National Guard federalized and deployed to Portland, Oregon, on September 28, 2025; district court found 10 U.S.C. § 12406 and the Tenth Amendment violated — 2025-09-28, found_by_court _(draft)_
+- `VIO-2025-10-04-illinois-national-guard-federalization` National Guard federalized for deployment in Illinois on October 4, 2025; Seventh Circuit and Supreme Court declined to let the deployment proceed at the preliminary stage — 2025-10-04, contested _(draft)_
+- `VIO-2025-10-20-ballroom-paid-with-donated-funds-outside-appropriations` Private donations used to pay for the ballroom without an appropriation for it — 2025-10-20, contested _(draft)_
+- `VIO-2025-10-20-east-wing-demolished-ballroom-built-without-congressional-authority` East Wing demolished and ballroom construction begun without express authority of Congress — 2025-10-20, contested _(draft)_
+- `VIO-2025-10-20-east-wing-demolished-before-ncpc-cfa-review-of-replacement` East Wing demolished and site work begun before NCPC and CFA review of the replacement building — 2025-10-20, alleged _(draft)_
+- `VIO-2025-12-12-southcom-commander-holsey-early-retirement` The Southern Command commander, Adm. Holsey, left the post on December 12, 2025 about 13 months into the tour; official releases describe a retirement and give no reason — 2025-12-12, alleged _(draft)_
+- `VIO-2025-12-19-epstein-files-privilege-withholding` DOJ withheld or redacted about 200,000 pages under privileges the Act does not list — 2025-12-19, contested _(draft)_
+- `VIO-2025-12-19-epstein-files-release-deadline` DOJ did not complete the Epstein Files Transparency Act release within the Act's 30-day deadline — 2025-12-19, contested _(draft)_
+- `VIO-2026-01-01-minnesota-ice-habeas-order-noncompliance` ICE did not comply with dozens of federal habeas orders in Minnesota in early 2026, the District's Chief Judge found — 2026-01-01, found_by_court _(draft)_
+- `VIO-2026-01-03-venezuela-strikes` Trump ordered U.S. strikes in Venezuela; lawmakers disputed his authority — 2026-01-03, contested _(draft)_
+- `VIO-2026-01-07-federal-withholding-of-shooting-evidence-from-minnesota` DOJ and DHS withheld evidence of the Good, Pretti and a third Minneapolis shooting from Minnesota investigators — 2026-01-07, contested _(draft)_
+- `VIO-2026-01-07-ice-shooting-of-renee-good-minneapolis` ICE officer fatally shot Renee Good, a U.S. citizen, in Minneapolis; DHS officials called the act "domestic terrorism" — 2026-01-07, contested _(draft)_
+- `VIO-2026-01-09-powell-grand-jury-subpoenas` The D.C. U.S. Attorney's Office served grand-jury subpoenas on the Federal Reserve about Chair Powell's testimony and the building renovations; a federal court found the subpoenas' dominant purpose was to pressure him, and quashed them — 2026-01-09, found_by_court _(draft)_
+- `VIO-2026-01-14-fbi-search-of-washington-post-reporter-natanson-home` FBI searched the home of Washington Post reporter Hannah Natanson under a warrant in a leak case against a government contractor, seizing her devices — 2026-01-14, contested _(draft)_
+- `VIO-2026-01-14-president-calls-for-rep-omar-to-be-thrown-out-of-the-country-or-jailed` President Trump posted that Rep. Ilhan Omar should be "thrown out of the USA" (Jan. 14, 2026) and that she and others should be "in jail right now or, far worse, send them back to Somalia" (Jan. 31, 2026) — 2026-01-14, alleged _(draft)_
+- `VIO-2026-01-24-border-patrol-shooting-of-alex-pretti-minneapolis` Federal officers fatally shot Alex Pretti, a U.S. citizen, in Minneapolis; DHS and White House officials called him a "domestic terrorist" — 2026-01-24, contested _(draft)_
+- `VIO-2026-02-24-doj-warrant-applications-for-journalists-lemon-fort-youtube-records` DOJ applied twice for warrants for YouTube account records of journalists Don Lemon and Georgia Fort; a magistrate judge declined to sign and DOJ withdrew — 2026-02-24, contested _(draft)_
+- `VIO-2026-02-28-iran-operation-epic-fury` Trump launched Operation Epic Fury against Iran without congressional authorization; the administration says hostilities ended April 7 — 2026-02-28, contested _(draft)_
+- `VIO-2026-06-09-iran-post-ceasefire-strikes` Trump ordered precision strikes on Iran on June 9, 2026, during the ceasefire, after an Apache was forced down — 2026-06-09, contested _(draft)_
+- `VIO-2026-06-26-iran-hormuz-response-strikes` Trump ordered strikes on Iran on June 26 and June 28, 2026, after the June 17 memorandum of understanding — 2026-06-26, contested _(draft)_
+- `VIO-2026-07-07-iran-hormuz-strikes` Trump ordered strikes on Iran beginning July 7, 2026, after more attacks on vessels in the Strait of Hormuz — 2026-07-07, contested _(draft)_
+- `VIO-2026-09-01-iran-defensive-strikes` Trump ordered strikes on Iran and Iranian waters on September 1, 2026, after late August attacks on U.S. forces — 2026-09-01, contested _(draft)_
+- `VIO-2026-09-25-special-message-withholding-past-expiration` September 25, 2026 special message proposing rescissions from 11 accounts while OMB withheld the funds; GAO concluded the ICA does not permit withholding past expiration — 2026-09-25, contested _(draft)_
+- `VIO-2026-10-12-federal-search-of-rep-omar-residence` Federal agents searched Rep. Ilhan Omar's Washington, D.C. residence under a sealed warrant; the government calls her "the Subject" of an ongoing investigation — 2026-10-12, alleged _(draft)_
+
+## Categories
+
+The kind of violation: emoluments, impoundment, and so on.
+
+- `CAT-conflicts-of-interest` Conflicts of interest — Domestic conflicts of interest, gifts and use of office for private benefit _(draft)_
+- `CAT-court-defiance` Court Defiance — Explicit ignoring of injunctions _(draft)_
+- `CAT-due-process` Due Process — Deportations without hearings, asset seizures _(draft)_
+- `CAT-emoluments` Emoluments Clause — Foreign payments, business dealings _(draft)_
+- `CAT-impoundment` Impoundment — Refusing to spend appropriated funds _(draft)_
+- `CAT-recess-appointments` Recess Appointments — Circumventing Senate confirmation _(draft)_
+- `CAT-records-and-classified-information` Records and Classified Information — Handling of official records and nonpublic or classified information outside approved channels _(draft)_
+- `CAT-separation-of-powers` Separation of Powers — Executive usurping legislative or judicial authority _(draft)_
+- `CAT-shadow-docket` Shadow Docket Abuse — Emergency rulings without briefing _(draft)_
+- `CAT-unelected-authority` DOGE / Unelected Authority — Unelected private citizens exercising executive authority over federal agencies _(draft)_
+- `CAT-unidentified-agents` Ghost Agents / Unidentified Federal Agents — Federal agents using force or making arrests without identifying themselves or being identified afterward _(draft)_
+- `CAT-unqualified-appointments` Unqualified Appointments — Officials appointed to offices they are not qualified to hold, by statute or by the demands of the office _(draft)_
+- `CAT-weaponized-justice` Weaponized Justice — Using DOJ and FBI against the President's opponents, and purging those who investigated him _(draft)_
+
+## People and institutions
+
+Officeholders and the bodies they act through.
+
+- `ACT-affinity-partners` Affinity Partners (A Fin Management LLC) _(draft)_
+- `ACT-alexander-hoehn-saric` Alexander Hoehn-Saric — Commissioner _(draft)_
+- `ACT-alina-habba` Alina Habba — Interim U.S. Attorney, District of New Jersey (28 U.S.C. 546), sworn in Mar. 28, 2025 _(draft)_
+- `ACT-alphabet-inc` Alphabet Inc. _(draft)_
+- `ACT-alvaro-bedoya` Alvaro Bedoya — Commissioner _(draft)_
+- `ACT-alvin-holsey` Alvin Holsey — Commander, U.S. Southern Command _(draft)_
+- `ACT-amir-h-ali` Amir H. Ali — United States District Judge _(draft)_
+- `ACT-amy-berman-jackson` Amy Berman Jackson — United States District Judge _(draft)_
+- `ACT-amy-coney-barrett` Amy Coney Barrett — Associate Justice _(draft)_
+- `ACT-amy-j-st-eve` Amy J. St. Eve — United States Circuit Judge _(draft)_
+- `ACT-ana-c-reyes` Ana C. Reyes — United States District Judge _(draft)_
+- `ACT-anthony-j-trenga` Anthony J. Trenga — United States District Judge _(draft)_
+- `ACT-aryam-investment-1` Aryam Investment 1 (Delaware and Abu Dhabi entities) _(draft)_
+- `ACT-beryl-a-howell` Beryl A. Howell — United States District Judge _(draft)_
+- `ACT-bradley-n-garcia` Bradley N. Garcia — Circuit Judge _(draft)_
+- `ACT-brendan-carr` Brendan Carr — Chairman _(draft)_
+- `ACT-brett-m-kavanaugh` Brett M. Kavanaugh — Associate Justice _(draft)_
+- `ACT-brian-driscoll` Brian Driscoll — Acting Director, Federal Bureau of Investigation (as described by the Senate Judiciary Democrats' Feb. 3-4, 2025 letters and the Driscoll complaint) _(draft)_
+- `ACT-brian-e-murphy` Brian E. Murphy — District Judge _(draft)_
+- `ACT-cameron-mcgowan-currie` Cameron McGowan Currie — Senior United States District Judge (District of South Carolina), sitting by designation in the Eastern District of Virginia _(draft)_
+- `ACT-cardell-k-richardson-sr` Cardell K. Richardson, Sr. — Inspector General _(draft)_
+- `ACT-cathy-harris` Cathy A. Harris — Member _(draft)_
+- `ACT-charles-l-plummer` Charles L. Plummer — The Judge Advocate General of the Air Force _(draft)_
+- `ACT-charles-q-brown-jr` Charles Q. Brown, Jr. — Chairman of the Joint Chiefs of Staff _(draft)_
+- `ACT-charles-r-breyer` Charles R. Breyer — United States District Judge _(draft)_
+- `ACT-chris-wright` Chris Wright — Secretary of Energy _(draft)_
+- `ACT-christi-a-grimm` Christi A. Grimm — Inspector General _(draft)_
+- `ACT-clarence-thomas` Clarence Thomas — Associate Justice _(draft)_
+- `ACT-cornelia-t-l-pillard` Cornelia T. L. Pillard — Circuit Judge _(draft)_
+- `ACT-dale-e-ho` Dale E. Ho — United States District Judge _(draft)_
+- `ACT-danielle-sassoon` Danielle Sassoon — U.S. Attorney, Southern District of New York (styled "Acting U.S. Attorney" in the Feb. 13, 2025 DOJ letter) _(draft)_
+- `ACT-dar-global` Dar Global Holdings for Real Estate LLC _(draft)_
+- `ACT-david-f-hamilton` David F. Hamilton — United States Circuit Judge _(draft)_
+- `ACT-donald-j-trump` Donald J. Trump — President _(draft)_
+- `ACT-dt-marks-doha-llc` DT Marks Doha LLC _(draft)_
+- `ACT-elena-kagan` Elena Kagan — Associate Justice _(draft)_
+- `ACT-elon-musk` Elon Musk — Senior Advisor to the President (non-career Special Government Employee) _(draft)_
+- `ACT-emil-bove` Emil Bove — Acting Deputy Attorney General _(draft)_
+- `ACT-eric-c-tostrud` Eric C. Tostrud — United States District Judge _(draft)_
+- `ACT-eric-d-miller` Eric D. Miller — United States Circuit Judge _(draft)_
+- `ACT-fbi` Federal Bureau of Investigation _(draft)_
+- `ACT-florence-y-pan` Florence Y. Pan — Circuit Judge _(draft)_
+- `ACT-francey-hakes` Francey Hakes — Director, Executive Office for United States Attorneys _(draft)_
+- `ACT-gregory-g-katsas` Gregory G. Katsas — Circuit Judge _(draft)_
+- `ACT-gwynne-wilcox` Gwynne Wilcox — Member _(draft)_
+- `ACT-hampton-dellinger` Hampton Dellinger — Special Counsel _(draft)_
+- `ACT-hannibal-mike-ware` Hannibal "Mike" Ware — Inspector General _(draft)_
+- `ACT-ilana-diamond-rovner` Ilana Diamond Rovner — United States Circuit Judge _(draft)_
+- `ACT-j-harvie-wilkinson-iii` J. Harvie Wilkinson III — Circuit Judge _(draft)_
+- `ACT-j-michelle-childs` J. Michelle Childs — Circuit Judge _(draft)_
+- `ACT-james-b-comey` James B. Comey Jr. — Former Director, Federal Bureau of Investigation _(draft)_
+- `ACT-james-c-slife` James C. Slife — Vice Chief of Staff of the Air Force _(draft)_
+- `ACT-james-e-boasberg` James E. Boasberg — Chief Judge _(draft)_
+- `ACT-jd-vance` JD Vance — Vice President of the United States _(draft)_
+- `ACT-jeanine-pirro` Jeanine Pirro — United States Attorney _(draft)_
+- `ACT-jeffrey-r-howard` Jeffrey R. Howard — Circuit Judge _(draft)_
+- `ACT-jennifer-sung` Jennifer Sung — United States Circuit Judge _(draft)_
+- `ACT-jerome-h-powell` Jerome H. Powell — Member, Board of Governors of the Federal Reserve System _(draft)_
+- `ACT-jesse-m-furman` Jesse M. Furman — United States District Judge _(draft)_
+- `ACT-jia-m-cobb` Jia M. Cobb — United States District Judge _(draft)_
+- `ACT-john-f-docherty` John F. Docherty — United States Magistrate Judge _(draft)_
+- `ACT-john-g-roberts` John G. Roberts, Jr. — Chief Justice of the United States _(draft)_
+- `ACT-jonathan-ross` Jonathan Ross — ICE agent (as described in the cited filings) _(draft)_
+- `ACT-justin-r-walker` Justin R. Walker — Circuit Judge _(draft)_
+- `ACT-karen-lecraft-henderson` Karen LeCraft Henderson — Circuit Judge _(draft)_
+- `ACT-karin-j-immergut` Karin J. Immergut — United States District Judge _(draft)_
+- `ACT-kash-patel` Kash Patel — Director, Federal Bureau of Investigation _(draft)_
+- `ACT-keith-sonderling` Keith Sonderling — Deputy Secretary of Labor _(draft)_
+- `ACT-ketanji-brown-jackson` Ketanji Brown Jackson — Associate Justice _(draft)_
+- `ACT-kingdom-of-saudi-arabia` Kingdom of Saudi Arabia (government and royal family) _(draft)_
+- `ACT-kristi-noem` Kristi Noem — Secretary of Homeland Security _(draft)_
+- `ACT-lara-e-montecalvo` Lara E. Montecalvo — Circuit Judge _(draft)_
+- `ACT-larry-d-turner` Larry D. Turner — Inspector General _(draft)_
+- `ACT-lee-zeldin` Lee Zeldin — Administrator of the Environmental Protection Agency _(draft)_
+- `ACT-letitia-james` Letitia James — New York Attorney General _(draft)_
+- `ACT-lindsey-halligan` Lindsey Halligan — Interim U.S. Attorney, Eastern District of Virginia, as appointed by the Attorney General under 28 U.S.C. § 546 on Sept. 22, 2025 (appointment held invalid by the district court on Nov. 24, 2025) _(draft)_
+- `ACT-lisa-d-cook` Lisa D. Cook — Member, Board of Governors of the Federal Reserve System _(draft)_
+- `ACT-lisa-franchetti` Lisa Franchetti — Chief of Naval Operations _(draft)_
+- `ACT-loren-l-alikhan` Loren L. AliKhan — United States District Judge _(draft)_
+- `ACT-marco-rubio` Marco Rubio — Secretary of State _(draft)_
+- `ACT-mark-j-bennett` Mark J. Bennett — United States Circuit Judge _(draft)_
+- `ACT-mary-boyle` Mary Boyle — Commissioner _(draft)_
+- `ACT-matthew-j-maddox` Matthew J. Maddox — United States District Judge _(draft)_
+- `ACT-matthew-w-brann` Matthew W. Brann — Chief United States District Judge, Middle District of Pennsylvania (sitting by designation in the District of New Jersey) _(draft)_
+- `ACT-michael-j-missal` Michael J. Missal — Inspector General _(draft)_
+- `ACT-neil-m-gorsuch` Neil M. Gorsuch — Associate Justice _(draft)_
+- `ACT-neomi-rao` Neomi Rao — Circuit Judge _(draft)_
+- `ACT-office-of-the-executive-residence` Office of the Executive Residence at the White House _(draft)_
+- `ACT-olivia-trusty` Olivia Trusty — Commissioner _(draft)_
+- `ACT-oracle-corporation` Oracle Corporation _(draft)_
+- `ACT-pam-bondi` Pam Bondi — Attorney General _(draft)_
+- `ACT-paramount-global` Paramount Global _(draft)_
+- `ACT-patricia-a-millett` Patricia A. Millett — Circuit Judge _(draft)_
+- `ACT-patrick-j-schiltz` Patrick J. Schiltz — Chief Judge _(draft)_
+- `ACT-paul-a-engelmayer` Paul A. Engelmayer — United States District Judge _(draft)_
+- `ACT-paula-xinis` Paula Xinis — District Judge _(draft)_
+- `ACT-people-s-republic-of-china` People's Republic of China (government, embassy and state-owned entities) _(draft)_
+- `ACT-pete-hegseth` Pete Hegseth — Secretary of War _(draft)_
+- `ACT-phyllis-k-fong` Phyllis K. Fong — Inspector General _(draft)_
+- `ACT-rebecca-slaughter` Rebecca Kelly Slaughter — Commissioner _(draft)_
+- `ACT-richard-j-leon` Richard J. Leon — United States District Judge _(draft)_
+- `ACT-richard-trumka-jr` Richard Trumka Jr. — Commissioner _(draft)_
+- `ACT-robert-b-king` Robert B. King — Circuit Judge _(draft)_
+- `ACT-robert-f-kennedy-jr` Robert F. Kennedy, Jr. — Secretary of Health and Human Services _(draft)_
+- `ACT-robert-l-wilkins` Robert L. Wilkins — Circuit Judge _(draft)_
+- `ACT-robert-p-storch` Robert P. Storch — Inspector General _(draft)_
+- `ACT-rudolph-contreras` Rudolph Contreras — United States District Judge _(draft)_
+- `ACT-russ-vought` Russ Vought — Director of the Office of Management and Budget _(draft)_
+- `ACT-samuel-a-alito` Samuel A. Alito, Jr. — Associate Justice _(draft)_
+- `ACT-sandra-d-bruce` Sandra D. Bruce — Inspector General _(draft)_
+- `ACT-saudi-public-investment-fund` Public Investment Fund of Saudi Arabia (PIF) _(draft)_
+- `ACT-sean-duffy` Sean Duffy — Secretary of Transportation _(draft)_
+- `ACT-sergio-gor` Sergio Gor — Assistant to the President and Director of the Presidential Personnel Office _(draft)_
+- `ACT-seth-r-aframe` Seth R. Aframe — Circuit Judge _(draft)_
+- `ACT-sonia-sotomayor` Sonia Sotomayor — Associate Justice _(draft)_
+- `ACT-spacex` Space Exploration Technologies Corp. (SpaceX) _(draft)_
+- `ACT-sri-srinivasan` Sri Srinivasan — Chief Judge _(draft)_
+- `ACT-state-of-kuwait` State of Kuwait (government) _(draft)_
+- `ACT-state-of-qatar` State of Qatar (government and royal family) _(draft)_
+- `ACT-stephanie-d-thacker` Stephanie D. Thacker — Circuit Judge _(draft)_
+- `ACT-todd-blanche` Todd Blanche — Deputy Attorney General _(draft)_
+- `ACT-todd-m-lyons` Todd M. Lyons — Acting Director _(draft)_
+- `ACT-trent-morse` Trent Morse — Deputy Director of Presidential Personnel _(draft)_
+- `ACT-trump-organization` The Trump Organization (Trump-owned businesses) _(draft)_
+- `ACT-trust-for-the-national-mall` Trust for the National Mall _(draft)_
+- `ACT-unidentified-agent-1-ice-minneapolis-2026-01-07` Unidentified agent 1, U.S. Immigration and Customs Enforcement, Minneapolis, 2026-01-07 _(draft)_
+- `ACT-unidentified-agent-1-us-border-patrol-minneapolis-2026-01-24` Unidentified agent 1, U.S. Border Patrol, Minneapolis, 2026-01-24 _(draft)_
+- `ACT-unidentified-agent-2-us-cbp-minneapolis-2026-01-24` Unidentified agent 2, U.S. Customs and Border Protection, Minneapolis, 2026-01-24 _(draft)_
+- `ACT-us-border-patrol` U.S. Border Patrol _(draft)_
+- `ACT-us-cbp` U.S. Customs and Border Protection _(draft)_
+- `ACT-us-department-of-war` United States Department of War (Department of Defense) _(draft)_
+- `ACT-us-dhs` United States Department of Homeland Security _(draft)_
+- `ACT-us-doge-service` United States DOGE Service (USDS) — United States DOGE Service _(draft)_
+- `ACT-us-doge-service-temporary-organization` U.S. DOGE Service Temporary Organization — U.S. DOGE Service Temporary Organization _(draft)_
+- `ACT-us-doj` United States Department of Justice _(draft)_
+- `ACT-us-executive-branch` Executive Branch of the United States (unattributed) _(draft)_
+- `ACT-us-fcc` Federal Communications Commission _(draft)_
+- `ACT-us-ice` U.S. Immigration and Customs Enforcement _(draft)_
+- `ACT-us-nasa` National Aeronautics and Space Administration _(draft)_
+- `ACT-us-national-park-service` National Park Service _(draft)_
+- `ACT-us-va` United States Department of Veterans Affairs _(draft)_
+- `ACT-william-b-porter` William B. Porter — United States Magistrate Judge _(draft)_
+- `ACT-william-j-pulte` William J. Pulte — Director _(draft)_
+- `ACT-world-liberty-financial` World Liberty Financial _(draft)_
+
+## Laws
+
+Constitutional clauses, statutes and cases, quoted from the primary text.
+
+- `PROV-case-clinton-v-city-of-new-york` Line-item veto unconstitutional — Clinton v. City of New York, 524 U.S. 417 (1998) _(cited)_
+- `PROV-case-humphreys-executor` Independent agency removal protections — Humphrey's Executor v. United States, 295 U.S. 602 (1935) _(cited)_
+- `PROV-case-ins-v-chadha` Legislative veto unconstitutional — INS v. Chadha, 462 U.S. 919 (1983) _(cited)_
+- `PROV-case-youngstown` Presidential seizure limits — Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952) _(cited)_
+- `PROV-cfr-28-50-10` DOJ policy on obtaining information from, or records of, members of the news media (28 C.F.R. § 50.10) — 28 C.F.R. § 50.10 _(cited)_
+- `PROV-cfr-5-2635-202` General prohibition on solicitation or acceptance of gifts (5 C.F.R. § 2635.202) — 5 C.F.R. § 2635.202 _(cited)_
+- `PROV-cfr-5-2635-702` Use of public office for private gain, including endorsement (5 C.F.R. § 2635.702) — 5 C.F.R. § 2635.702 _(cited)_
+- `PROV-const-amend1-speech-press` Free Speech and Free Press Clauses (First Amendment) — U.S. Const. amend. I _(cited)_
+- `PROV-const-amend4-unreasonable-seizures` Unreasonable Searches and Seizures Clause (Fourth Amendment) — U.S. Const. amend. IV _(cited)_
+- `PROV-const-amend5-due-process` Due Process Clause (Fifth Amendment) — U.S. Const. amend. V _(cited)_
+- `PROV-const-art1-s6-c1-speech-or-debate` Speech or Debate Clause (Article I, Section 6, Clause 1) — U.S. Const. art. I, § 6, cl. 1 _(cited)_
+- `PROV-const-art1-s8-c11` Declare War Clause — U.S. Const. art. I, § 8, cl. 11 _(cited)_
+- `PROV-const-art1-s9-c8` Foreign Emoluments Clause — U.S. Const. art. I, § 9, cl. 8 _(cited)_
+- `PROV-const-art2-s1-c7` Domestic Emoluments Clause — U.S. Const. art. II, § 1, cl. 7 _(cited)_
+- `PROV-const-art2-s2-c1` Commander in Chief and Pardon Power (Art. II, § 2, cl. 1) — U.S. Const. art. II, § 2, cl. 1 _(cited)_
+- `PROV-const-art2-s2-c2` Appointments Clause — U.S. Const. art. II, § 2, cl. 2 _(cited)_
+- `PROV-const-art2-s2-c3` Recess Appointments Clause — U.S. Const. art. II, § 2, cl. 3 _(cited)_
+- `PROV-const-art2-s3` Take Care Clause — U.S. Const. art. II, § 3 _(cited)_
+- `PROV-const-art2-s4` Impeachment Clause — U.S. Const. art. II, § 4 _(cited)_
+- `PROV-frcrmp-17-c-2` Court may quash a subpoena that is unreasonable or oppressive — Fed. R. Crim. P. 17(c)(2) _(cited)_
+- `PROV-ig-act-1978` Inspector General Act of 1978 — 5 U.S.C. §§ 401–424 _(cited)_
+- `PROV-pl-118-50-div-h-sec-2a1-prohibition` Foreign adversary controlled applications prohibition, sec. 2(a)(1) — Pub. L. No. 118-50, div. H, 138 Stat. 955 (2024) _(cited)_
+- `PROV-pl-118-50-div-h-sec-2a2-effective-date` Effective date of the prohibition, sec. 2(a)(2)(A) — Pub. L. No. 118-50, div. H, 138 Stat. 955 (2024) _(cited)_
+- `PROV-pl-118-50-div-h-sec-2a3-extension` One-time 90-day extension on presidential certification, sec. 2(a)(3) — Pub. L. No. 118-50, div. H, 138 Stat. 955 (2024) _(cited)_
+- `PROV-pl-118-50-div-h-sec-2d2a-ag-enforcement` Attorney General investigation and enforcement duty, sec. 2(d)(2)(A) — Pub. L. No. 118-50, div. H, 138 Stat. 955 (2024) _(cited)_
+- `PROV-pl-119-38-epstein-files-transparency-act` Epstein Files Transparency Act — Pub. L. No. 119-38, 139 Stat. 656 (2025) _(cited)_
+- `PROV-usc-10-111` Department of Defense as an executive department — 10 U.S.C. § 111 _(cited)_
+- `PROV-usc-10-113` Secretary of Defense: appointment and duties — 10 U.S.C. § 113 _(cited)_
+- `PROV-usc-10-12406` National Guard in Federal service: call — 10 U.S.C. § 12406 _(cited)_
+- `PROV-usc-10-152` Chairman of the Joint Chiefs of Staff: appointment; grade and rank — 10 U.S.C. § 152 _(cited)_
+- `PROV-usc-10-7037` Army Judge Advocate General: appointment, term, independence — 10 U.S.C. § 7037 _(cited)_
+- `PROV-usc-10-8088` Navy Judge Advocate General: appointment, term, independence — 10 U.S.C. § 8088 _(cited)_
+- `PROV-usc-10-9037` Air Force Judge Advocate General: appointment, term, independence — 10 U.S.C. § 9037 _(cited)_
+- `PROV-usc-12-242` Federal Reserve Board members removable only for cause — 12 U.S.C. § 242 _(cited)_
+- `PROV-usc-15-2053` CPSC commissioner removal protection — 15 U.S.C. § 2053(a) _(cited)_
+- `PROV-usc-15-41` FTC commissioner removal protection — 15 U.S.C. § 41 _(cited)_
+- `PROV-usc-18-1385` Posse Comitatus Act — 18 U.S.C. § 1385 _(cited)_
+- `PROV-usc-18-202` Special Government Employee definition — 18 U.S.C. § 202 _(cited)_
+- `PROV-usc-18-208` Acts affecting a personal financial interest — 18 U.S.C. § 208 _(cited)_
+- `PROV-usc-18-401` Power of court to punish contempt — 18 U.S.C. § 401 _(cited)_
+- `PROV-usc-2-681-688` Impoundment Control Act of 1974 — 2 U.S.C. §§ 681–688 _(cited)_
+- `PROV-usc-28-546` Vacancies in the office of United States attorney — 28 U.S.C. § 546 _(cited)_
+- `PROV-usc-29-153` NLRB member removal protection — 29 U.S.C. § 153(a) _(cited)_
+- `PROV-usc-3-105-d-1` Authorization of appropriations for care and improvement of the Executive Residence — 3 U.S.C. § 105(d)(1) _(cited)_
+- `PROV-usc-31-1301` Purpose statute: appropriations applied only to their objects — 31 U.S.C. § 1301(a) _(cited)_
+- `PROV-usc-40-8106` Federal buildings or structures in D.C. parks and grounds require express authority of Congress — 40 U.S.C. § 8106 _(cited)_
+- `PROV-usc-40-8722` National Capital Planning Commission approval of federal public buildings in D.C. — 40 U.S.C. § 8722 _(cited)_
+- `PROV-usc-42-2000aa` Privacy Protection Act of 1980 (searches and seizures of work product and documentary materials held by the press) — 42 U.S.C. § 2000aa _(cited)_
+- `PROV-usc-42-4332` National Environmental Policy Act: environmental review of major federal actions — 42 U.S.C. § 4332 _(cited)_
+- `PROV-usc-44-2911` Disclosure requirement for official business on non-official electronic messaging accounts — 44 U.S.C. § 2911 _(cited)_
+- `PROV-usc-44-ch31` Federal Records Act — 44 U.S.C. ch. 31 _(cited)_
+- `PROV-usc-5-1202` MSPB member removal protection — 5 U.S.C. § 1202(d) _(cited)_
+- `PROV-usc-5-1211` Special Counsel removal protection — 5 U.S.C. § 1211(b) _(cited)_
+- `PROV-usc-5-3345-3349` Federal Vacancies Reform Act of 1998 — 5 U.S.C. §§ 3345–3349d _(cited)_
+- `PROV-usc-5-7321-7326` Hatch Act — 5 U.S.C. §§ 7321–7326 _(cited)_
+- `PROV-usc-5-7342` Foreign Gifts and Decorations Act (receipt and disposition of foreign gifts) — 5 U.S.C. § 7342 _(cited)_
+- `PROV-usc-5-7513` Cause and procedure for adverse actions against employees (CSRA) — 5 U.S.C. § 7513 _(cited)_
+- `PROV-usc-50-1541-1548` War Powers Resolution — 50 U.S.C. §§ 1541–1548 _(cited)_
+- `PROV-usc-50-21-24` Alien Enemies Act — 50 U.S.C. §§ 21–24 _(cited)_
+- `PROV-usc-50-3023` Director of National Intelligence (appointment standard) — 50 U.S.C. § 3023 _(cited)_
+- `PROV-usc-54-100101` National Park Service Organic Act: conservation purpose — 54 U.S.C. § 100101 _(cited)_
+- `PROV-usc-54-101101` National Park Service authority to accept donated money — 54 U.S.C. § 101101 _(cited)_
+- `PROV-usc-54-306108` National Historic Preservation Act section 106: effect of federal undertakings on historic property — 54 U.S.C. § 306108 _(cited)_
+- `PROV-usc-54-307104` National Historic Preservation Act exemption for the White House and its grounds — 54 U.S.C. § 307104 _(cited)_
+- `PROV-usc-6-313` Federal Emergency Management Agency (Administrator qualifications) — 6 U.S.C. § 313 _(cited)_
+- `PROV-usc-8-1231-b-3` Withholding of removal where life or freedom would be threatened — 8 U.S.C. § 1231(b)(3) _(cited)_
+- `PROV-usc-8-1451` Revocation of naturalization (denaturalization) — 8 U.S.C. § 1451 _(cited)_
+
+## Loopholes
+
+The gap in the law that let the act happen.
+
+- `LOOP-appointments-clause-advisory-exception` Appointments Clause Advisory Exception _(draft)_
+- `LOOP-court-order-defiance-cycle` Court Order Defiance Cycle _(draft)_
+- `LOOP-doj-news-media-guidelines-no-enforceable-rights` DOJ news-media guidelines are internal policy that can be rescinded and enforced by no one outside DOJ _(draft)_
+- `LOOP-emoluments-enforcement` Emoluments Enforcement _(draft)_
+- `LOOP-executive-privilege-scope` Executive Privilege Scope _(draft)_
+- `LOOP-federal-records-act` Federal Records Act _(draft)_
+- `LOOP-for-cause-removal-undefined` "For Cause" Removal Left Undefined _(draft)_
+- `LOOP-fvra-acting-officials` FVRA Acting Officials _(draft)_
+- `LOOP-hatch-act-enforcement` Hatch Act Enforcement _(draft)_
+- `LOOP-impeachment-as-sole-remedy` Impeachment as Sole Remedy _(draft)_
+- `LOOP-impoundment-control-act` Impoundment Control Act _(draft)_
+- `LOOP-injunction-enforcement` Injunction Enforcement _(draft)_
+- `LOOP-inspector-general-independence` Inspector General Independence _(draft)_
+- `LOOP-interim-us-attorney-appointments` Interim U.S. Attorney Appointments _(draft)_
+- `LOOP-mass-deportation-without-hearing` Mass Deportation Without Hearing _(draft)_
+- `LOOP-pardon-power-scope` Pardon Power Scope _(draft)_
+- `LOOP-private-citizen-authority-delegation` Private Citizen Authority Delegation _(draft)_
+- `LOOP-real-time-agency-destruction` Real-Time Agency Destruction _(draft)_
+- `LOOP-recess-definition` Recess Definition _(draft)_
+- `LOOP-scotus-ethics-code` SCOTUS Ethics Code _(draft)_
+- `LOOP-shadow-docket-rules` Shadow Docket Rules _(draft)_
+- `LOOP-special-government-employee` Special Government Employee _(draft)_
+- `LOOP-take-care-clause-enforcement` Take Care Clause Enforcement _(draft)_
+- `LOOP-war-powers-60-day-clock` War Powers 60-Day Clock Reset by Declaration _(draft)_
+
+## Fixes
+
+A proposed change that would close a loophole.
+
+- `REM-acting-officials-accountability` Close the acting-official workarounds in the Vacancies Act _(draft)_
+
+## Court decisions
+
+Court rulings, including Supreme Court emergency orders.
+
+- `DEC-2025-01-17-tiktok-v-garland` TikTok Inc. v. Garland _(draft)_
+- `DEC-2025-02-15-dellinger-v-bessent-dc-cir` Dellinger v. Bessent _(draft)_
+- `DEC-2025-02-21-bessent-v-dellinger` Bessent v. Dellinger _(draft)_
+- `DEC-2025-03-01-dellinger-v-bessent-ddc` Dellinger v. Bessent _(draft)_
+- `DEC-2025-03-04-harris-v-bessent-ddc` Harris v. Bessent _(draft)_
+- `DEC-2025-03-05-state-v-avac` Department of State v. AIDS Vaccine Advocacy Coalition _(draft)_
+- `DEC-2025-03-06-wilcox-v-trump-ddc` Wilcox v. Trump _(draft)_
+- `DEC-2025-03-22-does-v-doj-ddc-discovery-order` John and Jane Does 1-9 v. Department of Justice; Federal Bureau of Investigation Agents Association v. Department of Justice _(draft)_
+- `DEC-2025-04-02-us-v-adams-sdny-rule48` United States v. Adams _(draft)_
+- `DEC-2025-04-06-abrego-garcia-ddmd-preliminary-injunction` Abrego Garcia v. Noem _(draft)_
+- `DEC-2025-04-07-trump-v-jgg` Trump v. J.G.G. _(draft)_
+- `DEC-2025-04-07-wilcox-harris-dc-cir-en-banc` Wilcox v. Trump; Harris v. Bessent (en banc order reconsidering stay) _(draft)_
+- `DEC-2025-04-10-noem-v-abrego-garcia` Noem v. Abrego Garcia _(draft)_
+- `DEC-2025-04-16-jgg-ddc-probable-cause` J.G.G. v. Trump _(draft)_
+- `DEC-2025-04-17-abrego-garcia-ca4-stay-denial` Abrego Garcia v. Noem _(draft)_
+- `DEC-2025-04-18-dvd-ddma-preliminary-injunction` D.V.D. v. U.S. Department of Homeland Security _(draft)_
+- `DEC-2025-04-19-aarp-v-trump-interim-order` A.A.R.P. v. Trump _(draft)_
+- `DEC-2025-05-16-aarp-v-trump` A.A.R.P. v. Trump _(draft)_
+- `DEC-2025-05-21-dvd-ddma-violation-finding` D.V.D. v. U.S. Department of Homeland Security _(draft)_
+- `DEC-2025-05-22-trump-v-wilcox` Trump v. Wilcox _(draft)_
+- `DEC-2025-05-26-dvd-ddma-reconsideration-denied` D.V.D. v. U.S. Department of Homeland Security _(draft)_
+- `DEC-2025-05-27-new-mexico-v-musk-ddc` State of New Mexico v. Musk (consolidated with Japanese American Citizens League v. Musk) _(draft)_
+- `DEC-2025-06-06-ssa-v-afscme` Social Security Administration v. American Federation of State, County, and Municipal Employees _(draft)_
+- `DEC-2025-06-06-usds-v-crew` U.S. DOGE Service v. Citizens for Responsibility and Ethics in Washington _(draft)_
+- `DEC-2025-06-13-boyle-v-trump-dmd` Boyle v. Trump _(draft)_
+- `DEC-2025-06-19-newsom-v-trump-ca9-stay` Newsom v. Trump _(draft)_
+- `DEC-2025-06-23-dhs-v-dvd` Department of Homeland Security v. D.V.D. _(draft)_
+- `DEC-2025-07-03-dhs-v-dvd-clarification` Department of Homeland Security v. D.V.D. _(draft)_
+- `DEC-2025-07-17-slaughter-v-trump-ddc` Slaughter v. Trump _(draft)_
+- `DEC-2025-07-23-trump-v-boyle` Trump v. Boyle _(draft)_
+- `DEC-2025-08-08-jgg-dccir-mandamus` J.G.G. v. Trump _(draft)_
+- `DEC-2025-08-13-global-health-council-v-trump-dccir` Global Health Council v. Trump _(draft)_
+- `DEC-2025-08-21-us-v-giraud-dnj` United States v. Giraud; United States v. Pina _(draft)_
+- `DEC-2025-09-02-newsom-v-trump-ndca-posse-comitatus` Newsom v. Trump _(draft)_
+- `DEC-2025-09-02-slaughter-v-trump-dc-cir` Slaughter v. Trump _(draft)_
+- `DEC-2025-09-03-avac-v-state-ddc` AIDS Vaccine Advocacy Coalition v. United States Department of State; Global Health Council v. Trump _(draft)_
+- `DEC-2025-09-09-cook-v-trump-ddc` Cook v. Trump _(draft)_
+- `DEC-2025-09-15-cook-v-trump-dc-cir` Cook v. Trump _(draft)_
+- `DEC-2025-09-22-trump-v-slaughter-stay` Trump v. Slaughter _(draft)_
+- `DEC-2025-09-24-storch-v-hegseth-ddc` Storch v. Hegseth _(draft)_
+- `DEC-2025-09-26-state-v-avac` Department of State v. AIDS Vaccine Advocacy Coalition _(draft)_
+- `DEC-2025-10-04-oregon-v-trump-tro` State of Oregon v. Trump _(draft)_
+- `DEC-2025-10-16-illinois-v-trump-ca7` State of Illinois v. Trump _(draft)_
+- `DEC-2025-11-07-oregon-v-trump-final` State of Oregon v. Trump _(draft)_
+- `DEC-2025-11-14-jgg-dccir-en-banc-denial` J.G.G. v. Trump _(draft)_
+- `DEC-2025-11-24-us-v-comey-edva-dismissal` United States v. Comey _(draft)_
+- `DEC-2025-11-24-us-v-james-edva-dismissal` United States v. James _(draft)_
+- `DEC-2025-12-01-us-v-giraud-3d-cir` United States v. Giraud; United States v. Pina _(draft)_
+- `DEC-2025-12-05-harris-v-bessent-dc-cir` Harris v. Bessent; Wilcox v. Trump _(draft)_
+- `DEC-2025-12-11-abrego-garcia-ddmd-habeas` Abrego Garcia v. Noem _(draft)_
+- `DEC-2025-12-22-jgg-ddc-due-process-class` J.G.G. v. Trump _(draft)_
+- `DEC-2025-12-23-trump-v-illinois-stay` Trump v. Illinois _(draft)_
+- `DEC-2026-01-28-mnd-26cv107-ice-noncompliance-order` Juan T.R. v. Noem _(draft)_
+- `DEC-2026-02-02-mnd-26cv628-bca-v-noem-tro-dissolved` Minnesota Bureau of Criminal Apprehension v. Noem _(draft)_
+- `DEC-2026-02-12-jgg-ddc-facilitate-return` J.G.G. v. Trump _(draft)_
+- `DEC-2026-02-24-mnd-26mj205-209-docherty-denial-of-warrant-applications` In re: Search Warrants (Nos. 26-mj-205 to 26-mj-209), related to United States v. Armstrong, No. 26-cr-25 _(draft)_
+- `DEC-2026-02-24-natanson-edva-magistrate-return-of-property` In the Matter of the Search of the Real Property and Premises of Hannah Natanson _(draft)_
+- `DEC-2026-02-25-dvd-ddma-summary-judgment` D.V.D. v. U.S. Department of Homeland Security _(draft)_
+- `DEC-2026-02-26-mnd-26cv107-supplemental-order` Juan T.R. v. Noem _(draft)_
+- `DEC-2026-02-26-national-trust-v-nps-ddc-pi-denied` National Trust for Historic Preservation in the United States v. National Park Service _(draft)_
+- `DEC-2026-03-06-mnd-26mj205-208-docherty-ppa-order` In re: Search Warrants (Nos. 26-mj-205 to 26-mj-208), related to United States v. Armstrong, No. 26-cr-25 _(draft)_
+- `DEC-2026-03-11-in-re-grand-jury-subpoenas-fed-reserve` In re Grand Jury Subpoenas & Board of Governors of the Federal Reserve System v. United States _(draft)_
+- `DEC-2026-03-31-national-trust-v-nps-ddc-pi-granted` National Trust for Historic Preservation in the United States v. National Park Service _(draft)_
+- `DEC-2026-04-03-in-re-grand-jury-subpoenas-reconsideration` In re Grand Jury Subpoenas & Board of Governors of the Federal Reserve System v. United States _(draft)_
+- `DEC-2026-04-11-national-trust-v-nps-dccir-remand` National Trust for Historic Preservation in the United States v. National Park Service _(draft)_
+- `DEC-2026-04-14-in-re-trump-dccir-mandamus` In re Trump _(draft)_
+- `DEC-2026-04-16-national-trust-v-nps-ddc-clarification` National Trust for Historic Preservation in the United States v. National Park Service _(draft)_
+- `DEC-2026-05-04-natanson-edva-objections-overruled` In the Matter of the Search of the Real Property and Premises of Hannah Natanson _(draft)_
+- `DEC-2026-06-11-in-re-grand-jury-subpoenas-vacatur` In re Grand Jury Subpoenas & Board of Governors of the Federal Reserve System v. United States _(draft)_
+- `DEC-2026-06-29-trump-v-cook` Trump v. Cook _(draft)_
+- `DEC-2026-06-29-trump-v-slaughter` Trump v. Slaughter _(draft)_
+- `DEC-2026-08-07-national-trust-v-nps-dccir-affirmed` National Trust for Historic Preservation in the United States v. National Park Service _(draft)_
+- `DEC-2026-08-31-nps-v-national-trust-scotus` National Park Service v. National Trust for Historic Preservation in the United States _(draft)_
+- `DEC-2026-09-18-dvd-ca1-opinion` D.V.D. v. U.S. Department of Homeland Security _(draft)_
+- `DEC-2026-09-29-dhs-v-dvd-stay-and-cert` Department of Homeland Security v. D.V.D. _(draft)_
+- `DEC-2026-09-30-aclu-v-doj-sdny-olc-boat-strike-memo` American Civil Liberties Union v. U.S. Department of Justice _(draft)_
+- `DEC-2026-10-15-brennan-v-blanche-ddc` Brennan v. Blanche _(draft)_
+- `DEC-2026-10-23-newsom-v-trump-ca9-opinion` Newsom v. Trump _(draft)_
+- `DEC-2026-10-26-comey-v-doj-sdny` Comey v. United States Department of Justice _(draft)_
+- `DEC-2026-11-17-ddc-26mc144-omar-warrant-records-minute-order` In re Application of Fourteen Press Organizations for Access to Sealed Search Warrant Records (consolidated with Nos. 26-mc-145 and 26-mc-147) _(draft)_
+
+## Breaks with precedent
+
+A ruling recorded next to the precedent it departs from.
+
+- `PV-2026-06-29-trump-v-slaughter-humphreys-executor` PV-2026-06-29-trump-v-slaughter-humphreys-executor _(draft)_
+
+## Payments
+
+Money moving from a payer to a payee, through any intermediaries.
+
+- `PAY-2017-2021-china-spending-at-trump-properties` PAY-2017-2021-china-spending-at-trump-properties _(draft)_
+- `PAY-2017-2021-kuwait-spending-at-trump-properties` PAY-2017-2021-kuwait-spending-at-trump-properties _(draft)_
+- `PAY-2017-2021-qatar-spending-at-trump-properties` PAY-2017-2021-qatar-spending-at-trump-properties _(draft)_
+- `PAY-2017-2021-saudi-arabia-spending-at-trump-properties` PAY-2017-2021-saudi-arabia-spending-at-trump-properties _(draft)_
+- `PAY-2021-06-saudi-pif-commitment-to-affinity` PAY-2021-06-saudi-pif-commitment-to-affinity _(draft)_
+- `PAY-2021-2024-saudi-pif-fees-to-affinity` PAY-2021-2024-saudi-pif-fees-to-affinity _(draft)_
+- `PAY-2025-01-16-aryam-world-liberty-49-percent-stake` PAY-2025-01-16-aryam-world-liberty-49-percent-stake _(draft)_
+- `PAY-2025-03-03-nasa-cctcap-mod-62-to-spacex` PAY-2025-03-03-nasa-cctcap-mod-62-to-spacex _(draft)_
+- `PAY-2025-03-12-nasa-cctcap-mod-64-to-spacex` PAY-2025-03-12-nasa-cctcap-mod-64-to-spacex _(draft)_
+- `PAY-2025-05-21-qatar-747-8-to-department-of-war` PAY-2025-05-21-qatar-747-8-to-department-of-war _(draft)_
+- `PAY-2025-07-22-paramount-trump-lawsuit-settlement` PAY-2025-07-22-paramount-trump-lawsuit-settlement _(draft)_
+- `PAY-2025-08-29-nasa-cctcap-mod-67-to-spacex` PAY-2025-08-29-nasa-cctcap-mod-67-to-spacex _(draft)_
+- `PAY-2025-09-03-nasa-usdv-mod-p00013-to-spacex` PAY-2025-09-03-nasa-usdv-mod-p00013-to-spacex _(draft)_
+- `PAY-2025-09-29-alphabet-to-trust-for-the-national-mall-ballroom` PAY-2025-09-29-alphabet-to-trust-for-the-national-mall-ballroom _(draft)_
+- `PAY-2025-fy2025-dod-to-oracle` PAY-2025-fy2025-dod-to-oracle _(draft)_
+- `PAY-2025-fy2025-dod-to-spacex` PAY-2025-fy2025-dod-to-spacex _(draft)_
+- `PAY-2025-fy2025-nasa-to-spacex` PAY-2025-fy2025-nasa-to-spacex _(draft)_
+- `PAY-2025-fy2025-va-to-oracle` PAY-2025-fy2025-va-to-oracle _(draft)_
+- `PAY-2025-oge278e-doha-license-fee-dar-global` PAY-2025-oge278e-doha-license-fee-dar-global _(draft)_
+- `PAY-2025-saudi-fees-to-affinity-estimate` PAY-2025-saudi-fees-to-affinity-estimate _(draft)_
+- `PAY-2026-09-18-nasa-cctcap-mod-72-to-spacex` PAY-2026-09-18-nasa-cctcap-mod-72-to-spacex _(draft)_
+- `PAY-2026-fy2026-dod-to-oracle` PAY-2026-fy2026-dod-to-oracle _(draft)_
+- `PAY-2026-fy2026-dod-to-spacex` PAY-2026-fy2026-dod-to-spacex _(draft)_
+- `PAY-2026-fy2026-nasa-to-spacex` PAY-2026-fy2026-nasa-to-spacex _(draft)_
+- `PAY-2026-fy2026-va-to-oracle` PAY-2026-fy2026-va-to-oracle _(draft)_
+- `PAY-2026-fy2027-partial-nasa-to-spacex` PAY-2026-fy2027-partial-nasa-to-spacex _(draft)_
+
+## Sources
+
+The documents everything rests on, hashed when retrieved.
+
+- `SRC-abc-2025-07-28-qatar-jet-mou` US accepts 'unconditional donation' of Qatari jet, cost of retrofitting is classified: Sources (ABC News) _(cited)_
+- `SRC-abc-2026-08-06-qatar-jet-no-final-decision` 'No final decision' on future of Qatar-donated Air Force One after Trump's term, White House official says (ABC News) _(cited)_
+- `SRC-af-bio-lamontagne` Air Force biography: Gen. John D. Lamontagne (current as of March 2026) _(cited)_
+- `SRC-af-bio-plummer` Air Force biography: Lt. Gen. Charles L. Plummer (current as of March 2025) _(cited)_
+- `SRC-af-bio-slife` Air Force biography: Gen. James C. Slife (current as of July 2025) _(cited)_
+- `SRC-ap-2025-02-22-trump-fires-brown` AP News, Trump fires chairman of the Joint Chiefs of Staff and two other military officers (Feb. 22, 2025) [press, secondary] _(cited)_
+- `SRC-ap-2025-02-24-hegseth-jags` AP News, Hegseth says he fired the top military lawyers because they were not well suited for the jobs (Feb. 24-25, 2025) [press, secondary] _(cited)_
+- `SRC-bbc-2025-01-18-trump-meme-coin` Trump launches cryptocurrency with price rocketing _(draft)_
+- `SRC-bca-2026-01-08-ice-shooting-statement` BCA statement regarding investigation of ICE fatal shooting in Minneapolis (Jan. 8 and Jan. 9, 2026 statements of BCA Superintendent Drew Evans) _(draft)_
+- `SRC-bca-2026-02-06-pretti-investigation-update` Minnesota Bureau of Criminal Apprehension update on Alex Pretti shooting death investigation (Feb. 6, 2026) _(draft)_
+- `SRC-bca-2026-02-16-pretti-evans-statement` Statement from BCA Superintendent Drew Evans on Alex Pretti shooting investigation (Feb. 16, 2026) _(draft)_
+- `SRC-blumenthal-2025-05-13-thune-emoluments-letter` Letter from Sen. Blumenthal and colleagues to Majority Leader Thune on the Foreign Emoluments Clause (May 13, 2025) _(cited)_
+- `SRC-blumenthal-letter-2025-09-15-patel-bondi-staffing` Senators Blumenthal, Whitehouse, Hirono, Booker and Coons, letter to AG Bondi and Director Patel on staff cuts and reassignments (Sept. 15, 2025), as posted by Sen. Blumenthal _(cited)_
+- `SRC-boardofpeace-announcements` Board of Peace, official announcements page (Jan. 16 and Jan. 22, 2026 entries) _(cited)_
+- `SRC-ca1-dvd-opinion-2026-09-18` D.V.D. v. DHS, No. 26-1212 (1st Cir. Sept. 18, 2026), opinion of Aframe, J. _(draft)_
+- `SRC-ca4-abrego-order-2025-04-17` Abrego Garcia v. Noem, No. 25-1404 (4th Cir. Apr. 17, 2025), order denying stay and mandamus (Wilkinson, J.) _(draft)_
+- `SRC-ca7-illinois-2025-10-16-opinion` Illinois v. Trump, No. 25-2798 (7th Cir. Oct. 16, 2025), Opinion (per curiam) on motion for stay pending appeal _(cited)_
+- `SRC-ca9-newsom-2025-06-19-order` Newsom v. Trump, No. 25-3727 (9th Cir. June 19, 2025), Order granting stay pending appeal _(cited)_
+- `SRC-ca9-newsom-2026-10-23-opinion` Newsom v. Trump, No. 25-3727 (9th Cir. Oct. 23, 2026), Opinion _(cited)_
+- `SRC-cadc-25-5037-opinion` Harris v. Bessent, No. 25-5037, consolidated with No. 25-5055 (D.C. Cir. Dec. 5, 2025) (opinion; Wilcox v. Trump, No. 25-5057, decided the same day) _(cited)_
+- `SRC-cand-newsom-2025-09-02-opinion` Newsom v. Trump, No. 3:25-cv-04870-CRB (N.D. Cal. Sept. 2, 2025), Opinion Granting Injunctive Relief (Posse Comitatus Act) _(cited)_
+- `SRC-cfa-letter-2026-02-27-east-wing-ballroom` Commission of Fine Arts letter to Joshua Fisher, CFA 19/FEB/26-1 (Feb. 27, 2026) _(cited)_
+- `SRC-cnn-2025-05-21-pentagon-accepts-qatar-jet` Pentagon announces it has accepted jet from Qatar that will be used by Trump once it is modified (CNN) _(cited)_
+- `SRC-cnn-2026-01-03-venezuela-legal-authority` CNN report on legal authority for the Venezuela strikes _(draft)_
+- `SRC-congress-hhrg-sassoon-resignation-letter-2025-02-12` Letter from Danielle Sassoon, U.S. Attorney, S.D.N.Y., to Attorney General Bondi, Feb. 12, 2025, as submitted for the record of a House Oversight hearing _(cited)_
+- `SRC-courtlistener-dcd-25-2903-ecf-1-2-pulte-referral` Cook v. Trump, No. 25-cv-2903, ECF 1-2 (Exhibit A to the complaint: FHFA Director Pulte criminal referral letter, Aug. 15, 2025) _(cited)_
+- `SRC-courtlistener-dcd-25-2903-ecf-1-3-truth-post` Cook v. Trump, No. 25-cv-2903, ECF 1-3 (Exhibit B to the complaint: screenshot of the President's Truth Social post of the removal letter, Aug. 25, 2025) _(cited)_
+- `SRC-courtlistener-dcd-25-2903-ecf-1-4-removal-letter` Cook v. Trump, No. 25-cv-2903, ECF 1-4 (Exhibit C to the complaint: letter removing Governor Cook, Aug. 25, 2025) _(cited)_
+- `SRC-courtlistener-dcd-26-mc-12-opinion-2026-03-11` In re Grand Jury Subpoenas & Board of Governors of the Federal Reserve System v. United States, No. 26-mc-12 (D.D.C. Mar. 11, 2026) (memorandum opinion, ECF 23, unsealed Mar. 13, 2026) _(cited)_
+- `SRC-courtlistener-dcd-26-mc-12-opinion-2026-06-11` In re Grand Jury Subpoenas, No. 26-mc-12 (D.D.C. June 11, 2026) (memorandum opinion denying vacatur, ECF 43) _(cited)_
+- `SRC-courtlistener-dcd-26-mc-12-order-2026-04-03` In re Grand Jury Subpoenas, No. 26-mc-12 (D.D.C. Apr. 3, 2026) (memorandum opinion and order denying reconsideration, ECF 33) _(cited)_
+- `SRC-courtlistener-ddc-25cv2409-gordon-complaint-2025-07-24` Complaint, Gordon v. Executive Office of the President, No. 1:25-cv-02409 (D.D.C. July 24, 2025) (ECF 1) _(cited)_
+- `SRC-courtlistener-ddc-25cv3109-driscoll-complaint-2025-09-10` Complaint, Driscoll v. Patel, No. 1:25-cv-03109 (D.D.C. Sept. 10, 2025) (ECF 1) _(cited)_
+- `SRC-courtlistener-epstein-19cr490-docket` United States v. Epstein, 1:19-cr-00490 (S.D.N.Y.), docket including Dkt. 92, Decision and Order of Dec. 10, 2025 _(draft)_
+- `SRC-courtlistener-nced-26cr16-comey-vindictive-motion-2026-07-28` James B. Comey Jr.'s Memorandum in Support of Motion to Dismiss Indictment for Vindictive and Selective Prosecution, United States v. Comey, No. 4:26-cr-00016 (E.D.N.C. July 28, 2026) (ECF 36) _(cited)_
+- `SRC-courtlistener-nysd-24cr556-bove-letter-2025-02-13` Letter from Acting Deputy Attorney General Emil Bove to Acting U.S. Attorney Danielle Sassoon, Feb. 13, 2025, filed as Ex. 4 to ECF 128 in United States v. Adams, No. 24-CR-556 (S.D.N.Y.) _(cited)_
+- `SRC-courtlistener-trump-v-youtube-178-settlement-notice` Notice of Settlement and Stipulation of Dismissal, Trump v. YouTube, LLC, No. 4:21-cv-08009-YGR (N.D. Cal. Sept. 29, 2025), Dkt. 178 (CourtListener copy) _(cited)_
+- `SRC-courtlistener-vaed-25cr122-james-opinion-2025-11-24` United States v. James, No. 2:25-cr-00122 (E.D. Va. Nov. 24, 2025), Opinion and Order Granting Motion to Dismiss Indictment (ECF 140) _(cited)_
+- `SRC-courtlistener-vaed-25cr272-comey-opinion-2025-11-24` United States v. Comey, No. 1:25-cr-00272 (E.D. Va. Nov. 24, 2025), Opinion and Order Granting Motion to Dismiss Indictment (ECF 213) _(cited)_
+- `SRC-courtney-2026-09-14-bridge-aircraft-fact-sheet` Rep. Courtney fact sheet: The Safeguarding Taxpayer Investment for Executive Airlift Act (timeline of the Qatari-gifted VC-25B Bridge aircraft) _(cited)_
+- `SRC-crec-2025-05-21-s-res-244` Congressional Record, May 21, 2025, pp. S3065-S3066: S. Res. 244 (Blumenthal), Qatar aircraft and the Foreign Emoluments Clause _(cited)_
+- `SRC-crec-2025-07-31-s5170-executive-calendar` Congressional Record, Senate, July 31, 2025, pp. S5170-S5171, Executive Calendar (en bloc confirmations) _(cited)_
+- `SRC-crec-2025-11-06-s7945` Congressional Record, Senate, Nov. 6, 2025, pp. S7945-S7958 (motion to discharge S.J. Res. 90) _(cited)_
+- `SRC-crec-2026-09-15-h5637-massie-hegseth-impeachment-notice` Congressional Record, Sept. 15, 2026, pp. H5637-H5645: Rep. Massie, notice of intention to offer a privileged resolution impeaching Secretary Hegseth _(cited)_
+- `SRC-crew-2026-05-11-complaint-to-dot-oig-duffy-road-trip` Complaint letter from Citizens for Responsibility and Ethics in Washington to the DOT Office of Inspector General re Secretary Duffy's participation in "The Great American Road Trip" (May 11, 2026) (an allegation, not a finding) _(cited)_
+- `SRC-crew-v-kushner-complaint-2026-10-14` Complaint, Citizens for Responsibility and Ethics in Washington v. Kushner, No. 1:26-cv-03580 (D.D.C. filed Oct. 14, 2026) _(cited)_
+- `SRC-crew-v-usds-opinion-2025-03-10` Memorandum Opinion, CREW v. U.S. DOGE Service, No. 25-cv-511 (D.D.C. Mar. 10, 2025) _(cited)_
+- `SRC-crs-in12618` Congressional Research Service, Venezuela and U.S. Military Strikes: Considerations for Congress, IN12618 (Dec. 1, 2025) _(cited)_
+- `SRC-dccir-2025-08-13-global-health-council-opinion` Global Health Council v. Trump, No. 25-5097 (D.C. Cir. Aug. 13, 2025), panel opinion with Pan dissent (original version, later amended Aug. 28, 2025) _(cited)_
+- `SRC-dccir-25-5124-en-banc-order-2025-11-14` J.G.G. v. Trump, No. 25-5124 (D.C. Cir. Nov. 14, 2025), order denying rehearing en banc, with statements _(draft)_
+- `SRC-dccir-25-5124-opinion-2025-08-08` J.G.G. v. Trump, No. 25-5124 (D.C. Cir. Aug. 8, 2025), per curiam with Katsas and Rao concurrences and Pillard dissent _(draft)_
+- `SRC-dccir-25-5326-order` Cook v. Trump, No. 25-5326 (D.C. Cir. Sept. 15, 2025) (order denying stay; Garcia, J., concurring; Katsas, J., dissenting) _(cited)_
+- `SRC-dccir-25-5452-opinion-2026-04-14` In re Trump, No. 25-5452 (D.C. Cir. Apr. 14, 2026), opinion granting writ of mandamus, with Walker concurrence and Childs dissent _(draft)_
+- `SRC-dccir-26-5074-joint-motion-2026-03-19` J.G.G. v. Trump, No. 26-5074 (D.C. Cir. Mar. 19, 2026), joint motion to expedite briefing and oral argument _(draft)_
+- `SRC-dccir-26-5101-order-2026-04-11` National Trust for Historic Preservation v. National Park Service, No. 26-5101 (D.C. Cir. Apr. 11, 2026), per curiam order with Rao statement _(cited)_
+- `SRC-dccir-26-5123-opinion-2026-08-07` National Trust for Historic Preservation v. National Park Service, No. 26-5123 (consolidated with 26-5134) (D.C. Cir. Aug. 7, 2026), opinion of Millett and Garcia, JJ., with Rao, J., dissenting _(cited)_
+- `SRC-dcpd-202600003` Daily Compilation of Presidential Documents, DCPD-202600003 (January 3, 2026 briefing) _(cited)_
+- `SRC-ddc-2025-09-03-avac-global-health-opinion` AIDS Vaccine Advocacy Coalition v. Department of State, Nos. 25-cv-400 and 25-cv-402 (D.D.C. Sept. 3, 2025), Memorandum Opinion and Order (Doc. 139) _(cited)_
+- `SRC-ddc-25cv4316-opinion-2026-02-26` National Trust for Historic Preservation v. National Park Service, No. 1:25-cv-04316 (D.D.C. Feb. 26, 2026), memorandum opinion (Leon, J.), Dkt. 47 _(cited)_
+- `SRC-ddc-25cv4316-opinion-2026-03-31` National Trust for Historic Preservation v. National Park Service, No. 1:25-cv-04316 (D.D.C. Mar. 31, 2026), memorandum opinion (Leon, J.), Dkt. 60 _(cited)_
+- `SRC-ddc-25cv4316-opinion-2026-04-16` National Trust for Historic Preservation v. National Park Service, No. 1:25-cv-04316 (D.D.C. Apr. 16, 2026), memorandum opinion on motion to clarify (Leon, J.), Dkt. 72 _(cited)_
+- `SRC-ddc-26cv1007-amended-complaint-2026-06-18` State of Minnesota v. U.S. Department of Justice, No. 1:26-cv-01007 (EGS), Amended Complaint, ECF No. 17 (D.D.C. June 18, 2026). A pleading by the State, Hennepin County Attorney and BCA Superintendent; its facts are allegations _(draft)_
+- `SRC-ddc-26cv1007-defs-reply-2026-10-20` State of Minnesota v. U.S. Department of Justice, No. 1:26-cv-01007 (EGS), Defendants' Reply in Support of Motion to Dismiss or Transfer and Opposition to Cross-Motion for Summary Judgment, ECF No. 30 (D.D.C. Oct. 20, 2026) _(draft)_
+- `SRC-ddc-26cv1007-pls-msj-memo-2026-10-13` State of Minnesota v. U.S. Department of Justice, No. 1:26-cv-01007 (EGS), Plaintiffs' Memorandum in Support of Motion for Summary Judgment and Opposition to Motion to Dismiss, ECF No. 25 (D.D.C. Oct. 13, 2026) _(draft)_
+- `SRC-ddc-26mc144-jw-reply-2026-10-30` In re Application of Fourteen Press Organizations, No. 1:26-mc-00144-JEB, Doc. 19: Judicial Watch, Inc.'s Reply in Support of Motion to Intervene and Unseal Search Warrant Materials (D.D.C. Oct. 30, 2026), as hosted by Judicial Watch _(cited)_
+- `SRC-ddc-26mc144-minute-order-2026-11-17` In re Application of Fourteen Press Organizations for Access to Sealed Search Warrant Records, No. 1:26-mc-00144-JEB, Minute Order (D.D.C. Nov. 17, 2026), notice of electronic filing as hosted by Judicial Watch _(cited)_
+- `SRC-ddc-26mc147-gov-motion-2026-10-21` In re Application of Fourteen Press Organizations, No. 1:26-mc-00144 (JEB), et al.: United States' Motion for an Extension of Time to Respond to Pending Requests to Access Sealed Search Warrant Records, No. 1:26-mc-00147, Doc. 6 (D.D.C. Oct. 21, 2026) _(cited)_
+- `SRC-ddc-jgg-opinion-2025-04-16` J.G.G. v. Trump, No. 1:25-cv-00766 (D.D.C. Apr. 16, 2025), Memorandum Opinion (probable cause for criminal contempt), ECF No. 81 _(draft)_
+- `SRC-ddc-jgg-opinion-2025-12-22` J.G.G. v. Trump, No. 1:25-cv-00766 (D.D.C. Dec. 22, 2025), Memorandum Opinion (class certification and summary judgment), ECF No. 215 _(draft)_
+- `SRC-ddc-jgg-opinion-2026-02-12` J.G.G. v. Trump, No. 1:25-cv-00766 (D.D.C. Feb. 12, 2026), Memorandum Opinion and order on facilitating return, ECF No. 247 _(draft)_
+- `SRC-ddma-dvd-judgment-2026-02-25` D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. Feb. 25, 2026), Order and judgment, ECF No. 242 _(draft)_
+- `SRC-ddma-dvd-memo-2025-05-21` D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. May 21, 2025), Memorandum on Preliminary Injunction, ECF No. 118 _(draft)_
+- `SRC-ddma-dvd-opinion-2025-04-18` D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. Apr. 18, 2025), Memorandum and Order on class certification and preliminary injunction, ECF No. 64 _(draft)_
+- `SRC-ddma-dvd-opinion-2026-02-25` D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. Feb. 25, 2026), Memorandum and Order on motion to dismiss and partial summary judgment, ECF No. 241 _(draft)_
+- `SRC-ddma-dvd-order-2025-05-26` D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. May 26, 2025), Memorandum and Order on motions for reconsideration and stay, ECF No. 135 _(draft)_
+- `SRC-ddmd-abrego-opinion-2025-04-06` Abrego Garcia v. Noem, No. 8:25-cv-00951-PX (D. Md. Apr. 6, 2025), Memorandum Opinion supporting the April 4, 2025 order, ECF No. 31 _(draft)_
+- `SRC-ddmd-abrego-opinion-2025-12-11` Abrego Garcia v. Noem, No. 8:25-cv-02780-PX (D. Md. Dec. 11, 2025), Memorandum Opinion granting habeas petition, ECF No. 110 _(draft)_
+- `SRC-defensenews-2025-05-20-meink-qatar-jet` Meink vows security as Qatar-gifted jet turned into Air Force One (Defense News) _(cited)_
+- `SRC-dhs-x-2026-01-07-ice-minneapolis-statement` Post by the official U.S. Department of Homeland Security account (@DHSgov) on X, Jan. 7, 2026, on the ICE shooting in Minneapolis. Hash is of the Internet Archive copy, not the live post _(draft)_
+- `SRC-dhs-x-2026-01-24-border-patrol-minneapolis-statement` Post by the official U.S. Department of Homeland Security account (@DHSgov) on X, Jan. 24, 2026, on the Border Patrol shooting in Minneapolis. Hash is of the Internet Archive copy, not the live post _(draft)_
+- `SRC-dodig-2026-021` DoD Inspector General, Evaluation of the Secretary of Defense's Reported Use of a Commercially Available Messaging Application for Official Business, Report No. DODIG-2026-021 (Dec. 2, 2025) _(cited)_
+- `SRC-doj-2025-04-25-bondi-news-media-memo` Attorney General Memorandum, Updated Policy Regarding Obtaining Information From, or Records of, Members of the News Media (Apr. 25, 2025) _(cited)_
+- `SRC-doj-2025-12-19-blanche-letter` Letter from Deputy Attorney General Todd Blanche to Members of Congress (Dec. 19, 2025) on production under the Epstein Files Transparency Act. Copy hosted by Just Security _(draft)_
+- `SRC-doj-2026-01-30-bondi-blanche-letter` Letter from Attorney General Bondi and Deputy Attorney General Blanche to Congress (Jan. 30, 2026), Production of Department Materials _(draft)_
+- `SRC-doj-2026-02-14-section-3-report-letter` Letter to the House and Senate Judiciary Committees, Epstein Files Transparency Act Section 3 Report to Congress (Feb. 14, 2026). Copy hosted by Fox News _(draft)_
+- `SRC-doj-ag-memo-2025-02-05-restoring-integrity` Memorandum for All Department Employees from the Attorney General, Restoring the Integrity and Credibility of the Department of Justice, Feb. 5, 2025 _(cited)_
+- `SRC-doj-ednc-26cr16-comey-indictment-2026-04-28` Indictment, United States v. Comey, No. 4:26-cr-00016 (E.D.N.C. Apr. 28, 2026) (ECF 1), as posted by DOJ _(cited)_
+- `SRC-doj-fbi-2025-07-epstein-memo` DOJ and FBI memorandum on the Epstein review (no client list; no further disclosure; DOJ's Dec. 19, 2025 letter calls it the July 6 Memorandum). Copy hosted by Fox News, not justice.gov _(draft)_
+- `SRC-doj-pr-2025-09-25-comey-indictment-statements` DOJ press release, Attorney General Bondi, Director Patel Statements Regarding Indictment of Former FBI Director James Comey (Sept. 25, 2025) _(cited)_
+- `SRC-doj-pr-2026-06-26-bolton-plea` DOJ press release, Former U.S. National Security Advisor John R. Bolton, II Pleads Guilty to Violating the Espionage Act (June 26, 2026) _(cited)_
+- `SRC-doj-pr-26-1138-wwg-garland-report` DOJ press release 26-1138, Weaponization Working Group Releases Report on Garland Memo (Oct. 5, 2026) _(cited)_
+- `SRC-doj-pr-26-415-comey-ednc-indictment` DOJ press release 26-415, Federal Grand Jury Indicts Former FBI Director James Comey for Threats to Harm President Trump (Apr. 28, 2026) _(cited)_
+- `SRC-doj-pr-26-84-epstein-3-5-million-pages` Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act (Press Release 26-84) _(draft)_
+- `SRC-dor-oregon-2025-10-04-tro` Oregon v. Trump, No. 3:25-cv-01756-IM (D. Or. Oct. 4, 2025), Opinion and Order Granting Motion for Temporary Restraining Order _(cited)_
+- `SRC-dor-oregon-2025-11-07-findings` Oregon v. Trump, No. 3:25-cv-01756-IM (D. Or. Nov. 7, 2025), Findings of Fact and Conclusions of Law; Permanent Injunction _(cited)_
+- `SRC-ecfr-28-cfr-50-10` 28 C.F.R. § 50.10, eCFR API full-text XML, version dated 2026-11-12 _(cited)_
+- `SRC-ecfr-5-cfr-2635-202` 5 C.F.R. § 2635.202, eCFR API full-text XML, version dated 2026-11-12 _(cited)_
+- `SRC-ecfr-5-cfr-2635-702` 5 C.F.R. § 2635.702, eCFR API full-text XML, version dated 2026-11-12 _(cited)_
+- `SRC-edva-26sw54-opinion-2026-02-24` In the Matter of the Search of the Real Property and Premises of Hannah Natanson, No. 1:26-sw-00054 (WBP), Memorandum Opinion and Order, ECF No. 62 (E.D. Va. Feb. 24, 2026) _(cited)_
+- `SRC-edva-26sw54-opinion-2026-05-04` In the Matter of the Search of the Real Property and Premises of Hannah Natanson, No. 1:26-sw-00054 (WBP-AJT), Memorandum Opinion and Order, ECF No. 122 (E.D. Va. May 4, 2026) _(cited)_
+- `SRC-eo-14158` Executive Order 14158 of 2025-01-20: Establishing and Implementing the President's "Department of Government Efficiency" _(cited)_
+- `SRC-eo-14166-tiktok` Executive Order 14166 of 2025-01-20: Application of Protecting Americans From Foreign Adversary Controlled Applications Act to TikTok (90 Fed. Reg. 8611) _(draft)_
+- `SRC-eo-14169` Executive Order 14169 of 2025-01-20: Reevaluating and Realigning United States Foreign Aid _(cited)_
+- `SRC-eo-14210` Executive Order 14210 of 2025-02-11: Implementing the President's "Department of Government Efficiency" Workforce Optimization Initiative _(cited)_
+- `SRC-eo-14219` Executive Order 14219 of 2025-02-19: Ensuring Lawful Governance and Implementing the President's "Department of Government Efficiency" Deregulatory Initiative _(cited)_
+- `SRC-eo-14222` Executive Order 14222 of 2025-02-26: Implementing the President's "Department of Government Efficiency" Cost Efficiency Initiative _(cited)_
+- `SRC-eo-14258-tiktok` Executive Order 14258 of 2025-04-04: Extending the TikTok Enforcement Delay (90 Fed. Reg. 15209) _(draft)_
+- `SRC-eo-14310-tiktok` Executive Order 14310 of 2025-06-19: Further Extending the TikTok Enforcement Delay (90 Fed. Reg. 26913) _(draft)_
+- `SRC-eo-14347-fr` Executive Order 14347, Restoring the United States Department of War, 90 Fed. Reg. 43893 (Sept. 10, 2025) (govinfo PDF) _(cited)_
+- `SRC-eo-14347-whitehouse` Executive Order 14347, Restoring the United States Department of War (whitehouse.gov, Sept. 5, 2025) _(cited)_
+- `SRC-eo-14350-tiktok` Executive Order 14350 of 2025-09-16: Further Extending the TikTok Enforcement Delay (90 Fed. Reg. 45903) _(draft)_
+- `SRC-eo-14352-tiktok` Executive Order 14352 of 2025-09-25: Saving TikTok While Protecting National Security (90 Fed. Reg. 47219) _(draft)_
+- `SRC-fcc-2025-07-02-gomez-paramount-payout` Commissioner Gomez on Paramount Payout, FCC press statement (July 2, 2025) _(draft)_
+- `SRC-fcc-2025-07-24-skydance-press-release` FCC news release: FCC Approves Skydance's Acquisition of Paramount CBS, with statement of Chairman Carr (July 24, 2025) _(draft)_
+- `SRC-fcc-2025-07-24-trusty-statement` Statement of Commissioner Trusty on FCC approval of merger between Skydance Media and Paramount Global (July 24, 2025) _(draft)_
+- `SRC-fcc-25-43-paramount-skydance-order` FCC 25-43, Memorandum Opinion and Order, Applications for Consent to the Transfer of Control of Paramount Global, MB Docket No. 24-275 (adopted and released July 24, 2025), with Statement of Commissioner Gomez _(draft)_
+- `SRC-fed-2026-01-11-powell-statement` Statement from Federal Reserve Chair Jerome H. Powell (Jan. 11, 2026) _(cited)_
+- `SRC-fed-bio-cook` Lisa D. Cook, Board of Governors member biography _(cited)_
+- `SRC-fed-bio-powell` Jerome H. Powell, Board of Governors member biography _(cited)_
+- `SRC-fisher-decl-2025-02-17` Declaration of Joshua Fisher, New Mexico v. Musk, No. 1:25-cv-429 (D.D.C.), ECF 24-1 _(cited)_
+- `SRC-fr-2025-05-02-90fr18785-news-media-policy` Policy Regarding Obtaining Information From, or Records of, Members of the News Media; and Regarding Questioning, Arresting, or Charging Members of the News Media, 90 Fed. Reg. 18785 (May 2, 2025) _(cited)_
+- `SRC-fr-2026-01805-gifts-calendar-year-2024` Office of the Chief of Protocol; Gifts to Federal Employees From Foreign Government Sources Reported to Employing Agencies in Calendar Year 2024 (91 FR 3949) _(cited)_
+- `SRC-fr-2026-17533-report-under-pl-119-38` Report Under Public Law 119-38, 91 Fed. Reg. 55356 (Aug. 27, 2026), FR Doc. 2026-17533 _(draft)_
+- `SRC-gao-b-337082` GAO B-337082, Department of Homeland Security—Legality of Service of the Senior Official Performing the Duties of the Administrator of the Federal Emergency Management Agency (decision of 2026-05-28) _(cited)_
+- `SRC-gao-b-337137` GAO B-337137, U.S. Department of Transportation, Federal Highway Administration—Application of the Impoundment Control Act to Memorandum Suspending Approval of State Electric Vehicle Infrastructure Deployment Plans (decision of 2025-05-22) _(cited)_
+- `SRC-gao-b-337142-1` GAO B-337142.1, Department of Energy—Application of the Impoundment Control Act to Agency Actions in Response to Presidential Memorandum on Wind Energy (decision of 2025-06-16) _(cited)_
+- `SRC-gao-b-337202` GAO B-337202, Department of Health and Human Services—Application of Impoundment Control Act to Availability of Head Start Program Funds (decision of 2025-07-23) _(cited)_
+- `SRC-gao-b-337203` GAO B-337203, Department of Health and Human Services—National Institutes of Health—Application of Impoundment Control Act to Availability of Funds for Grants (decision of 2025-08-05) _(cited)_
+- `SRC-gao-b-337204-1` GAO B-337204.1, Department of Homeland Security–Application of the Impoundment Control Act to Federal Emergency Management Agency Fiscal Year 2025 Federal Assistance Appropriations (decision of 2025-09-15) _(cited)_
+- `SRC-gao-b-337204-2` GAO B-337204.2, Department of Homeland Security–Application of the Impoundment Control Act to Federal Emergency Management Agency Prior Year Federal Assistance Appropriations (decision of 2025-09-29) _(cited)_
+- `SRC-gao-b-337208` GAO B-337208, Department of Energy—Application of the Impoundment Control Act to Renew America's Schools Program Appropriations (decision of 2025-07-31) _(cited)_
+- `SRC-gao-b-337209` GAO B-337209, U.S. Department of Agriculture—Application of the Impoundment Control Act to Environmental Quality Incentives Program Inflation Reduction Act Appropriations (decision of 2025-08-05) _(cited)_
+- `SRC-gao-b-337233` GAO B-337233, Department of the Interior—Applicability of the Impoundment Control Act to Pause of Large-Scale Water Recycling and Reuse Program (decision of 2025-07-23) _(cited)_
+- `SRC-gao-b-337366` GAO B-337366, Department of Homeland Security—Application of the Impoundment Control Act to Reductions in Force for the Office for Civil Rights and Civil Liberties, the Office of the Immigration Detention Ombudsman, and the Office of the Citizenship and Immigration Services Ombudsman (decision of 2025-07-31) _(cited)_
+- `SRC-gao-b-337375` GAO B-337375, Institute of Museum and Library Services—Applicability of the Impoundment Control Act to Reduction of Agency Functions (decision of 2025-06-16) _(cited)_
+- `SRC-gao-b-337485` GAO B-337485, U.S. Environmental Protection Agency—Application of Impoundment Control Act to the Administration of Community Change Grants (decision of 2026-10-07) _(cited)_
+- `SRC-gao-b-337581` GAO B-337581, Impoundment Control Act of 1974: Review of the President's Special Message of June 3, 2025 (decision of 2025-06-17) _(cited)_
+- `SRC-gao-b-337805` GAO B-337805, Impoundment Control Act of 1974: Review of the President's Special Message of August 28, 2025 (decision of 2025-09-12) _(cited)_
+- `SRC-gao-b-337813` GAO B-337813, U.S. Department of Education—Application of the Impoundment Control Act to Child Care Access Means Parents in School Grant Program (decision of 2026-10-07) _(cited)_
+- `SRC-gao-b-337872` GAO B-337872, Department of Health and Human Services—Agency for Healthcare Research and Quality—Application of Impoundment Control Act to the Availability of Funds for Grants (decision of 2026-10-07) _(cited)_
+- `SRC-gao-b-338788` GAO B-338788, Impoundment Control Act of 1974: Review of the President's Special Message of September 25, 2026 (decision of 2026-09-29) _(cited)_
+- `SRC-garcia-2026-11-18-kushner-letter` Letter from Ranking Member Garcia, House Oversight, to Jared Kushner re 120th Congress (Nov. 18, 2026) _(cited)_
+- `SRC-garcia-wyden-2026-03-19-affinity-letter` Letter from Ranking Members Garcia (House Oversight) and Wyden (Senate Finance) to Affinity Partners (Mar. 19, 2026) _(cited)_
+- `SRC-gettrumpmemes-issuer-page` Official  issuer site (allocation and ownership statement) _(cited)_
+- `SRC-gleason-decl-2025-03-14` Declaration of Amy Gleason, CREW v. U.S. DOGE Service, No. 1:25-cv-511 (D.D.C.), ECF 20-2 _(cited)_
+- `SRC-gleason-decl-2026-01-07` Declaration of Amy Gleason, New Mexico v. Musk, No. 1:25-cv-429 (D.D.C.), ECF 117-1 _(cited)_
+- `SRC-govinfo-ca3-25-2635-opinion` United States v. Giraud, Nos. 25-2635 and 25-2636 (3d Cir. Dec. 1, 2025) (precedential opinion) _(cited)_
+- `SRC-govinfo-dcd-25-2903-opinion` Cook v. Trump, No. 25-cv-2903 (D.D.C. Sept. 9, 2025) (memorandum opinion) _(cited)_
+- `SRC-govinfo-dcd-25-334-opinion` Wilcox v. Trump, No. 25-334 (BAH) (D.D.C. Mar. 6, 2025) (memorandum opinion) _(cited)_
+- `SRC-govinfo-dcd-25-385-opinion` Dellinger v. Bessent, No. 25-0385 (ABJ) (D.D.C. Mar. 1, 2025) (memorandum opinion) _(cited)_
+- `SRC-govinfo-dcd-25-412-opinion` Harris v. Bessent, No. 25-412 (RC) (D.D.C. Mar. 4, 2025) (memorandum opinion granting summary judgment) _(cited)_
+- `SRC-govinfo-dcd-25-415-opinion` Storch v. Hegseth, No. 25-cv-415 (ACR) (D.D.C. Sept. 24, 2025) (memorandum opinion) _(cited)_
+- `SRC-govinfo-dcd-25-909-opinion` Slaughter v. Trump, No. 25-909 (LLA) (D.D.C. July 17, 2025) (memorandum opinion) _(cited)_
+- `SRC-govinfo-dcd-25cv325-doe-opinion-2025-03-22` John and Jane Does 1-9 v. Department of Justice, No. 25-cv-325 (D.D.C. Mar. 22, 2025), Memorandum Opinion and Order (ECF 38) _(cited)_
+- `SRC-govinfo-dcd-26cv2323-brennan-opinion-2026-10-15` Brennan v. Blanche, No. 26-cv-2323 (D.D.C. Oct. 15, 2026), Memorandum Opinion (ECF 33) _(cited)_
+- `SRC-govinfo-hdoc-119-92` House Document 119-92, Letter Informing Congress of Action Taken Consistent with the War Powers Resolution (President's letter of Sept. 4, 2025) _(cited)_
+- `SRC-govinfo-hr5080-ih` H.R. 5080 (119th Cong.), Department of War Restoration Act of 2025, as introduced _(cited)_
+- `SRC-govinfo-hr8800-rh` H.R. 8800 (119th Cong.), National Defense Authorization Act for Fiscal Year 2027, as reported in the House (Rept. 119-698) _(cited)_
+- `SRC-govinfo-mdd-25-1628-opinion` Boyle v. Trump, No. MJM-25-1628 (D. Md. June 13, 2025) (memorandum opinion) _(cited)_
+- `SRC-govinfo-njd-24-cr-768-opinion` United States v. Giraud, No. 1:24-CR-00768 and United States v. Pina, No. 2:25-CR-00436 (D.N.J. Aug. 21, 2025) (memorandum opinion, Brann, C.J., sitting by designation) _(cited)_
+- `SRC-govinfo-plaw-118-50` Public Law 118-50, Division H: Protecting Americans from Foreign Adversary Controlled Applications Act, approved Apr. 24, 2024 _(cited)_
+- `SRC-govinfo-plaw-119-38` Public Law 119-38, Epstein Files Transparency Act (H.R. 4405), approved Nov. 19, 2025 _(cited)_
+- `SRC-govinfo-s2685-is` S. 2685 (119th Cong.), Department of War Restoration Act of 2025, as introduced _(cited)_
+- `SRC-hassan-2026-02-19-letter-to-dhs-oig` Letter from Sen. Margaret Wood Hassan to DHS Inspector General Joseph V. Cuffari (Feb. 19, 2026) requesting an inquiry into statements about the Good and Pretti killings. A senator's letter quoting officials' posts and remarks; secondary for those quotations _(draft)_
+- `SRC-hcao-2026-07-13-evidence-sharing` Hennepin County Attorney's Office announces two-way evidence sharing between state and federal agencies for Metro Surge shootings (July 13, 2026) _(draft)_
+- `SRC-house-clerk-member-data-2026-11-19` Member Data, 119th Congress (Office of the Clerk) _(cited)_
+- `SRC-house-doc-119-124` H.R. Doc. No. 119-124, presidential report to Congress on the Venezuela operation _(cited)_
+- `SRC-house-doc-119-139` H.R. Doc. No. 119-139, presidential War Powers Resolution letter: February 28, 2026 strikes in Iran (letter dated Mar. 2, 2026) _(cited)_
+- `SRC-house-doc-119-162` H.R. Doc. No. 119-162, presidential War Powers Resolution letter: June 9, 2026 strikes in Iran (letter dated June 12, 2026) _(cited)_
+- `SRC-house-doc-119-167` H.R. Doc. No. 119-167, presidential War Powers Resolution letter: June 26 and June 28, 2026 strikes in Iran (letter dated June 29, 2026) _(cited)_
+- `SRC-house-doc-119-169` H.R. Doc. No. 119-169, presidential War Powers Resolution letter: July 7, 2026 strikes in Iran (letter dated July 10, 2026) _(cited)_
+- `SRC-house-doc-119-193` H.R. Doc. No. 119-193, presidential War Powers Resolution letter: September 1, 2026 strikes in Iran (letter dated Sept. 3, 2026) _(cited)_
+- `SRC-house-doc-119-64` H.R. Doc. No. 119-64, presidential War Powers Resolution letter: June 21, 2025 strike on three Iranian nuclear facilities _(cited)_
+- `SRC-house-homeland-2026-04-21-bsecip-statements` House Homeland Security Committee subcommittee hearing, Online Scams, Crypto Fraud, and Digital Extortion (Apr. 21, 2026): witness statements for the record _(cited)_
+- `SRC-house-oversight-dems-2025-02-24-letter-dod-firings` Letter from House Oversight Committee Democrats to Secretary Hegseth about the DoD firings (Feb. 24, 2025) [congressional letter, context only] _(cited)_
+- `SRC-house-rollcall-119-2-0085` U.S. House of Representatives Roll Call 85, 119th Congress, 2nd Session: H.Con.Res. 38, Iran hostilities (Mar. 5, 2026) _(cited)_
+- `SRC-house-rollcall-119-2-0114` U.S. House of Representatives Roll Call 114, 119th Congress, 2nd Session: H.Con.Res. 40, Iran hostilities (Apr. 16, 2026) _(cited)_
+- `SRC-house-rollcall-119-2-0170` U.S. House of Representatives Roll Call 170, 119th Congress, 2nd Session: H.Con.Res. 75, Iran hostilities (May 14, 2026) _(cited)_
+- `SRC-house-rollcall-119-2-0199` U.S. House of Representatives Roll Call 199, 119th Congress, 2nd Session: H.Con.Res. 86, Iran hostilities (June 3, 2026) _(cited)_
+- `SRC-house-rollcall-119-2-0282` U.S. House of Representatives Roll Call 282, 119th Congress, 2nd Session: H.Con.Res. 89, Iran hostilities (July 23, 2026) _(cited)_
+- `SRC-house-rollcall-119-2-0307` U.S. House of Representatives Roll Call 307, 119th Congress, 2nd Session: H.Con.Res. 93, Iran hostilities (Sept. 15, 2026) _(cited)_
+- `SRC-hsgac-psi-2025-02-25-blumenthal-letter-spacex` Letter from Sen. Richard Blumenthal, Ranking Member, Permanent Subcommittee on Investigations, to the Acting General Counsel of Space Exploration Technologies, Feb. 25, 2025 _(cited)_
+- `SRC-ia-cspan-patel-senate-judiciary-2025-09-16` C-SPAN broadcast of the Senate Judiciary Committee FBI oversight hearing, Sept. 16, 2025, with uncorrected closed captions (Internet Archive capture) _(cited)_
+- `SRC-kaine-2026-01-03-venezuela` Kaine statement on Trump administration's unauthorized military attack on Venezuela _(cited)_
+- `SRC-larson-2026-06-26-ndaa-amendment` Rep. John B. Larson, press release: Larson Files Amendment to Stop Costly 'Department of War' Name Change at the Pentagon (June 26, 2026) _(cited)_
+- `SRC-leadig-oss-q3-2026` Lead Inspector General, Operation Southern Spear, Report to the U.S. Congress, April 1-June 30, 2026 (oversight.gov copy) _(cited)_
+- `SRC-lii-frcrmp-17` Fed. R. Crim. P. 17 (Subpoena) _(cited)_
+- `SRC-lii-us-295-602` Humphrey's Executor v. United States, 295 U.S. 602 (1935) _(cited)_
+- `SRC-lii-us-343-579` Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952) _(cited)_
+- `SRC-lii-us-462-919` INS v. Chadha, 462 U.S. 919 (1983) _(cited)_
+- `SRC-lii-us-524-417` Clinton v. City of New York, 524 U.S. 417 (1998) _(cited)_
+- `SRC-lii-usc-12-242` 12 U.S.C. 242 (Federal Reserve Board: appointment, terms, removal for cause) _(cited)_
+- `SRC-lii-usc-15-2053` 15 U.S.C. 2053 (Consumer Product Safety Commission, structure and removal) _(cited)_
+- `SRC-lii-usc-15-41` 15 U.S.C. 41 (Federal Trade Commission, appointment and removal) _(cited)_
+- `SRC-lii-usc-18-202` 18 U.S.C. § 202, Definitions _(cited)_
+- `SRC-lii-usc-18-208` 18 U.S.C. § 208, Acts affecting a personal financial interest _(cited)_
+- `SRC-lii-usc-18-401` 18 U.S.C. § 401, Power of court _(cited)_
+- `SRC-lii-usc-2-684` 2 U.S.C. § 684, Proposed deferrals of budget authority _(cited)_
+- `SRC-lii-usc-28-546` 28 U.S.C. § 546, Vacancies _(cited)_
+- `SRC-lii-usc-29-153` 29 U.S.C. 153 (National Labor Relations Board, appointment and removal) _(cited)_
+- `SRC-lii-usc-3-105` 3 U.S.C. § 105 (Legal Information Institute) _(cited)_
+- `SRC-lii-usc-31-1301` 31 U.S.C. § 1301 (Legal Information Institute) _(cited)_
+- `SRC-lii-usc-40-8106` 40 U.S.C. § 8106 (Legal Information Institute) _(cited)_
+- `SRC-lii-usc-40-8722` 40 U.S.C. § 8722 (Legal Information Institute) _(cited)_
+- `SRC-lii-usc-42-2000aa` 42 U.S.C. § 2000aa, Searches and seizures by government officers and employees in connection with investigation or prosecution of criminal offenses _(cited)_
+- `SRC-lii-usc-42-4332` 42 U.S.C. § 4332 (Legal Information Institute) _(cited)_
+- `SRC-lii-usc-44-3101` 44 U.S.C. § 3101, Records management by agency heads; general duties _(cited)_
+- `SRC-lii-usc-5-1202` 5 U.S.C. 1202 (Merit Systems Protection Board, term of office and removal) _(cited)_
+- `SRC-lii-usc-5-1211` 5 U.S.C. 1211 (Special Counsel, appointment and removal) _(cited)_
+- `SRC-lii-usc-5-3345` 5 U.S.C. § 3345, Acting officer _(cited)_
+- `SRC-lii-usc-5-402` 5 U.S.C. § 402, Establishment and purpose of Offices of Inspector General _(cited)_
+- `SRC-lii-usc-5-403` 5 U.S.C. 403 (Inspector General Act, appointment and removal), as shown on LII _(cited)_
+- `SRC-lii-usc-5-7323` 5 U.S.C. § 7323, Political activity authorized; prohibitions _(cited)_
+- `SRC-lii-usc-5-7342` 5 U.S.C. § 7342, Receipt and disposition of foreign gifts and decorations _(cited)_
+- `SRC-lii-usc-5-7513` 5 U.S.C. § 7513, Cause and procedure _(cited)_
+- `SRC-lii-usc-50-1543` 50 U.S.C. § 1543, Reporting requirement _(cited)_
+- `SRC-lii-usc-50-21` 50 U.S.C. § 21, Restraint, regulation, and removal (Alien Enemies Act) _(cited)_
+- `SRC-lii-usc-54-100101` 54 U.S.C. § 100101 (Legal Information Institute) _(cited)_
+- `SRC-lii-usc-54-101101` 54 U.S.C. § 101101 (Legal Information Institute) _(cited)_
+- `SRC-lii-usc-54-306108` 54 U.S.C. § 306108 (Legal Information Institute) _(cited)_
+- `SRC-lii-usc-54-307104` 54 U.S.C. § 307104 (Legal Information Institute) _(cited)_
+- `SRC-lii-usc-8-1231` 8 U.S.C. § 1231, Detention and removal of aliens ordered removed _(cited)_
+- `SRC-lii-usc-8-1451` 8 U.S.C. § 1451, Revocation of naturalization _(cited)_
+- `SRC-markey-lujan-2025-07-10-letter-to-trusty` Letter from Senators Markey and Lujan to FCC Commissioner Olivia Trusty on the Paramount-Skydance merger (July 10, 2025) _(draft)_
+- `SRC-markey-lujan-2025-07-24-press-release` Senators Markey, Lujan Slam FCC's Partisan Approval of Paramount, Skydance Merger (press release, July 24, 2025) _(draft)_
+- `SRC-mnd-26cr25-order-to-unseal-2026-05-26` United States v. Armstrong, No. 26-cr-25 (LMP/DLM), In re: Search Warrants, Order to Unseal, Doc. 524 (D. Minn. May 26, 2026) _(cited)_
+- `SRC-mnd-26cv107-order-2026-01-26` Juan T.R. v. Noem, No. 26-cv-0107 (PJS/DLM) (D. Minn. Jan. 26, 2026), Order to Show Cause, ECF No. 7 _(draft)_
+- `SRC-mnd-26cv107-order-2026-01-28` Juan T.R. v. Noem, No. 26-cv-0107 (PJS/DLM) (D. Minn. Jan. 28, 2026), Order, ECF No. 10 _(draft)_
+- `SRC-mnd-26cv107-order-2026-02-26` Juan T.R. v. Noem, No. 26-cv-0107 (PJS/DLM) (D. Minn. Feb. 26, 2026), Supplemental Order, ECF No. 12 _(draft)_
+- `SRC-mnd-26cv4231-ganger-complaint-2026-10-01` Ganger v. Ross, No. 0:26-cv-04231 (D. Minn. filed Oct. 1, 2026), Complaint, ECF No. 1. A private plaintiffs' pleading; its facts and its quotations of officials are allegations. Copy hosted by plaintiffs' counsel _(draft)_
+- `SRC-mnd-26cv628-opinion-2026-02-02` Minnesota Bureau of Criminal Apprehension v. Noem, No. 26-cv-628 (ECT/DTS), Opinion and Order, ECF No. 24 (D. Minn. Feb. 2, 2026) _(draft)_
+- `SRC-mnd-26mj205-order-2026-03-06` In re: Search Warrants, Nos. 26-mj-205 to 26-mj-208 (JFD), Order Keeping Under Advisement Three Search Warrant Applications and Denying the Fourth, Doc. 4 (D. Minn. Mar. 6, 2026; unsealed May 2026) _(cited)_
+- `SRC-mnd-26mj206-order-2026-02-24` In re: Search Warrants, Nos. 26-mj-205 to 26-mj-209 (JFD), Order Denying Search Warrant Applications (D. Minn. Feb. 24, 2026) (copy filed Feb. 25, 2026 in No. 26-mj-206, Doc. 2; unsealed May 2026) _(cited)_
+- `SRC-murray-2026-06-08-letter-to-dot-oig-road-trip` Letter from Sens. Murray, Warren, Blumenthal, Hirono, Duckworth and Luján to the DOT Office of Inspector General requesting an investigation of "The Great American Road Trip" (June 8, 2026) _(cited)_
+- `SRC-nara-bill-of-rights-transcript` The Bill of Rights: A Transcription _(cited)_
+- `SRC-nara-constitution-transcript` The Constitution of the United States: A Transcription _(cited)_
+- `SRC-ncpc-commission-action-8733-2026-04-02` NCPC Commission Action, East Wing Modernization Project, NCPC File 8733 (Apr. 2, 2026) _(cited)_
+- `SRC-ncpc-faq-east-wing-modernization` NCPC East Wing Modernization Project Frequently Asked Questions (file dated Jan. 2026) _(cited)_
+- `SRC-ncpc-staff-report-8733-2026-03-05` NCPC Executive Director's Recommendation, East Wing Modernization Project, NCPC File 8733 (Commission meeting Mar. 5, 2026) _(cited)_
+- `SRC-ndtx-2-24-cv-236-notice-closing-case` Notice directing the Clerk to close the case, Trump v. CBS Broadcasting Inc., No. 2:24-cv-236-Z (N.D. Tex.), ECF No. 71 (July 25, 2025) _(draft)_
+- `SRC-ndtx-2-24-cv-236-notice-of-settlement` Joint Notice of Settlement, Trump v. Paramount Global, No. 2:24-cv-00236-Z (N.D. Tex.), ECF No. 69 (filed July 2, 2025) _(draft)_
+- `SRC-ndtx-2-24-cv-236-stipulation-of-dismissal` Joint Stipulation of Dismissal With Prejudice, Trump v. Paramount Global, No. 2:24-cv-00236-Z (N.D. Tex.), ECF No. 70 (filed July 22, 2025) _(draft)_
+- `SRC-nm-v-musk-opinion-2025-02-18` Memorandum Opinion and Order denying TRO, New Mexico v. Musk, No. 25-cv-429 (D.D.C. Feb. 18, 2025) _(cited)_
+- `SRC-nm-v-musk-opinion-2025-05-27` Memorandum Opinion on motion to dismiss, New Mexico v. Musk, No. 25-cv-429 (D.D.C. May 27, 2025) _(cited)_
+- `SRC-nm-v-musk-opinion-2026-03-23` Memorandum Opinion, New Mexico v. Musk and JACL v. Musk, Nos. 25-cv-429, 25-cv-643 (D.D.C. Mar. 23, 2026) _(cited)_
+- `SRC-npr-2026-01-03-venezuela-republicans` NPR report on congressional reaction to the Venezuela strikes _(draft)_
+- `SRC-npr-2026-05-12-duffy-road-trip-sponsors` Transportation Secretary Duffy filmed a reality show, funded by firms he regulates (NPR) _(cited)_
+- `SRC-nps-fonsi-east-wing-ballroom-2025-08-28` NPS Finding of No Significant Impact, White House East Wing Modernization and State Ballroom (Aug. 28, 2025) _(cited)_
+- `SRC-nysd-24cr556-adams-rule48-opinion-2025-04-02` United States v. Adams, No. 24-CR-556 (S.D.N.Y. Apr. 2, 2025), Opinion and Order on Rule 48(a) motion (ECF 177) _(cited)_
+- `SRC-nysd-25cv7625-comey-opinion-2026-10-26` Comey v. U.S. Department of Justice, No. 25-CV-7625 (S.D.N.Y. Oct. 26, 2026), Opinion and Order (ECF 96) _(cited)_
+- `SRC-oge-2025-02-07-warren-letter` OGE letter to Ranking Member Warren and Rep. Auchincloss on meme coins _(cited)_
+- `SRC-oge-278e-trump-annual-2025` OGE Form 278e, Donald J. Trump, President of the United States, annual report for calendar year 2025 (847 pages) _(cited)_
+- `SRC-oge-foia-fy26-105-musk-spacex-release` OGE FOIA FY 26-105, responsive records released 2026-10-15 (request: ethics agreements, recusals, screening, waivers and OGE-White House communications about Musk and SpaceX) _(cited)_
+- `SRC-oig-2026-fmic-b-016-report` Federal Reserve: Evaluation of the Eccles-1951 Renovation Project Management and Construction Costs, Evaluation Report 2026-FMIC-B-016 (Sept. 29, 2026) _(cited)_
+- `SRC-olc-2025-12-23-venezuela` Office of Legal Counsel memorandum on the Venezuela operation (redacted) _(cited)_
+- `SRC-omar-house-2026-10-12-office-statement` Office of Rep. Ilhan Omar Statement on DHS Raid (Oct. 12, 2026) _(cited)_
+- `SRC-ousc-10-111` 10 U.S.C. § 111, Executive department (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-10-113` 10 U.S.C. § 113, Secretary of Defense (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-10-12406` 10 U.S.C. § 12406, National Guard in Federal service: call (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-10-152` 10 U.S.C. § 152, Chairman: appointment; grade and rank (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-10-7037` 10 U.S.C. § 7037, Judge Advocate General, Deputy Judge Advocate General, and general officers of Judge Advocate General’s Corps: appointment; duties (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-10-8088` 10 U.S.C. § 8088, Judge Advocate General’s Corps: Office of the Judge Advocate General; Judge Advocate General; appointment, term, emoluments, duties (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-10-9037` 10 U.S.C. § 9037, Judge Advocate General, Deputy Judge Advocate General: appointment; duties (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-18-1385` 18 U.S.C. § 1385, Use of Army, Navy, Marine Corps, Air Force, and Space Force as posse comitatus (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-44-2911` 44 U.S.C. § 2911, Disclosure requirement for official business conducted using non-official electronic messaging accounts (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-50-3023` 50 U.S.C. § 3023, Director of National Intelligence (Office of the Law Revision Counsel) _(cited)_
+- `SRC-ousc-6-313` 6 U.S.C. § 313, Federal Emergency Management Agency (Office of the Law Revision Counsel) _(cited)_
+- `SRC-oversight-2025-08-05-doj-subpoena` Chairman Comer Subpoenas Bill and Hillary Clinton, Former U.S. Attorneys General and FBI Directors, and Records Related to Jeffrey Epstein _(draft)_
+- `SRC-oversight-2025-08-18-doj-complying` Chairman Comer: DOJ Complying with Epstein Records Subpoena _(draft)_
+- `SRC-oversight-dems-2024-01-04-white-house-for-sale` White House for Sale: How Princes, Prime Ministers, and Premiers Paid Off President Trump (Oversight Committee Democratic staff report) _(cited)_
+- `SRC-raskin-2026-10-12-statement-omar-search` RELEASE: Ranking Member Raskin Statement on Federal Search Conducted on Rep. Ilhan Omar's Home (Oct. 12, 2026) _(cited)_
+- `SRC-reason-2026-01-03-venezuela-authorization` Reason commentary on congressional authorization for the Venezuela strikes _(draft)_
+- `SRC-reuters-2025-01-20-trump-coin-ethics` Trump's new crypto coin sparks ethics concerns _(draft)_
+- `SRC-sasc-2026-04-30-dod-budget-hearing-transcript` Senate Armed Services Committee, full transcript, hearing on the Department of Defense budget request for FY2027 (Apr. 30, 2026) _(cited)_
+- `SRC-sasc-hegseth-hearing-2025-01-14` Senate Armed Services Committee, stenographic transcript of the confirmation hearing on the expected nomination of Mr. Peter B. Hegseth to be Secretary of Defense (Jan. 14, 2025) _(cited)_
+- `SRC-sasc-hegseth-opening-statement` Pete Hegseth, Opening Statement, Secretary of Defense Nomination Hearing, Senate Armed Services Committee (Jan. 14, 2025) _(cited)_
+- `SRC-schiff-2025-05-13-dod-ig-letter` Letter from Sen. Schiff and eight other senators to Acting DoD Inspector General Stebbins requesting an inquiry into the Qatar aircraft _(cited)_
+- `SRC-scotus-24-656-opinion-2025-01-17` TikTok Inc. v. Garland, Nos. 24-656 and 24-657, per curiam opinion with opinions of Justice Sotomayor and Justice Gorsuch concurring (Jan. 17, 2025) _(draft)_
+- `SRC-scotus-24a1007-alito-dissent-2025-04-19` A.A.R.P. v. Trump, No. 24A1007 (U.S. Apr. 19, 2025), Alito, J., dissenting from the April 19 order _(draft)_
+- `SRC-scotus-24a1007-opinion-2025-05-16` A.A.R.P. v. Trump, No. 24A1007 (U.S. May 16, 2025), per curiam opinion with Kavanaugh concurrence and Alito dissent _(draft)_
+- `SRC-scotus-24a1063-order` Social Security Administration v. American Federation of State, County, and Municipal Employees, No. 24A1063 (order and dissent, June 6, 2025) _(cited)_
+- `SRC-scotus-24a1153-order-2025-06-23` Department of Homeland Security v. D.V.D., No. 24A1153 (U.S. June 23, 2025), order granting stay, with Sotomayor dissent _(draft)_
+- `SRC-scotus-24a1153-order-2025-07-03` Department of Homeland Security v. D.V.D., No. 24A1153 (U.S. July 3, 2025), order on motion for clarification, with Kagan concurrence and Sotomayor dissent _(draft)_
+- `SRC-scotus-24a790-appendix` Appendix to the application in No. 24A790 (D.C. Circuit orders of Feb. 12 and 15, 2025 and D.D.C. TRO of Feb. 12, 2025) _(cited)_
+- `SRC-scotus-24a790-application` Application to vacate the TRO, Bessent v. Dellinger, No. 24A790 (U.S. filed Feb. 16, 2025) _(cited)_
+- `SRC-scotus-24a790-order` Bessent v. Dellinger, No. 24A790 (order and Gorsuch, J., dissenting, Feb. 21, 2025) _(cited)_
+- `SRC-scotus-24a931-opinion` Trump v. J.G.G., No. 24A931 (U.S. Apr. 7, 2025), per curiam opinion with Kavanaugh concurrence and Sotomayor and Jackson dissents _(draft)_
+- `SRC-scotus-24a949-opinion` Noem v. Abrego Garcia, No. 24A949 (U.S. Apr. 10, 2025), order with statement of Sotomayor, J. _(draft)_
+- `SRC-scotus-24a966-application` Application to stay the judgments, Trump v. Wilcox and Bessent v. Harris, No. 24A966 (U.S. filed Apr. 9, 2025), with appendix _(cited)_
+- `SRC-scotus-24a966-order` Trump v. Wilcox, No. 24A966 (order and Kagan, J., dissenting, May 22, 2025) _(cited)_
+- `SRC-scotus-25-332-opinion` Trump v. Slaughter, No. 25-332 (opinion of the Court, concurrence and dissent, June 29, 2026) _(cited)_
+- `SRC-scotus-25a11-application` Application for stay, Trump v. Boyle, No. 25A11 (U.S. filed July 2, 2025) _(cited)_
+- `SRC-scotus-25a11-order` Trump v. Boyle, No. 25A11 (order, Kavanaugh, J., concurring, Kagan, J., dissenting, July 23, 2025) _(cited)_
+- `SRC-scotus-25a264-appendix` Appendix to the application in No. 25A264 (D.C. Circuit order of Sept. 2, 2025 and D.D.C. orders of July 17 and 24, 2025) _(cited)_
+- `SRC-scotus-25a264-application` Application for stay, Trump v. Slaughter, No. 25A264 (U.S. filed Sept. 4, 2025) _(cited)_
+- `SRC-scotus-25a264-order` Trump v. Slaughter, No. 25A264 (order and Kagan, J., dissenting, Sept. 22, 2025) _(cited)_
+- `SRC-scotus-25a312-application` Application for a stay of the injunction, Trump v. Cook, No. 25A312 (filed Sept. 18, 2025) _(cited)_
+- `SRC-scotus-25a312-docket` Docket for 25A312, Trump v. Cook (Supreme Court) _(cited)_
+- `SRC-scotus-25a312-opinion` Trump v. Cook, No. 25A312 (opinion of the Court, concurrences and dissents, June 29, 2026) _(cited)_
+- `SRC-scotus-25a443-order` Trump v. Illinois, No. 25A443 (U.S. Dec. 23, 2025), order on application for stay, with concurrence and dissents _(cited)_
+- `SRC-scotus-26a203-opinion-2026-08-31` National Park Service v. National Trust for Historic Preservation in the United States, No. 26A203 (U.S. Aug. 31, 2026), per curiam, with Roberts, C.J., dissenting _(cited)_
+- `SRC-scotus-current-members` Members of the Supreme Court of the United States (Justices 1789 to Present) _(cited)_
+- `SRC-scotus-docket-24-656` Supreme Court docket for No. 24-656, TikTok Inc., et al. v. Garland _(draft)_
+- `SRC-scotus-docket-24a1007` Docket for No. 24A1007, A.A.R.P. v. Trump (U.S.), including the April 19, 2025 order _(draft)_
+- `SRC-scotus-docket-24a1063` Supreme Court docket for No. 24A1063 _(cited)_
+- `SRC-scotus-docket-24a1122` Supreme Court docket for No. 24A1122 (U.S. DOGE Service v. CREW; cert. No. 24-1246) _(cited)_
+- `SRC-scotus-docket-24a790` Supreme Court docket for No. 24A790 (Bessent v. Dellinger) _(cited)_
+- `SRC-scotus-docket-24a831` Docket for No. 24A831, Department of State v. AIDS Vaccine Advocacy Coalition (Supreme Court of the United States) _(cited)_
+- `SRC-scotus-docket-24a966` Supreme Court docket for No. 24A966 (Trump v. Wilcox) _(cited)_
+- `SRC-scotus-docket-25-1103` Supreme Court docket for No. 25-1103 (U.S. DOGE Service v. U.S. District Court for the District of Columbia) _(cited)_
+- `SRC-scotus-docket-25-332` Supreme Court docket for No. 25-332 (Trump v. Slaughter; stay application No. 25A264) _(cited)_
+- `SRC-scotus-docket-25a11` Supreme Court docket for No. 25A11 (Trump v. Boyle) _(cited)_
+- `SRC-scotus-docket-25a269` Docket for No. 25A269, Department of State v. AIDS Vaccine Advocacy Coalition (Supreme Court of the United States) _(cited)_
+- `SRC-scotus-docket-26-426` Docket for No. 26-426 (and 26A406), Department of Homeland Security v. D.V.D. (U.S.), including the September 29, 2026 order _(draft)_
+- `SRC-scotus-order-25a269-2025-09-26` Department of State v. AIDS Vaccine Advocacy Coalition, No. 25A269, order and Kagan dissent (Sept. 26, 2025) _(cited)_
+- `SRC-sdny-2025-12-09-maxwell-order` United States v. Maxwell, 20 Cr. 330 (PAE), Dkt. 820, Opinion and Order (Dec. 9, 2025), granting DOJ motion under the Epstein Files Transparency Act _(draft)_
+- `SRC-sdny-25cv10189-2026-09-30` ACLU v. U.S. Department of Justice, No. 25 Civ. 10189 (PAE) (S.D.N.Y. Sept. 30, 2026), Opinion & Order (FOIA; OLC boat-strike memorandum) _(cited)_
+- `SRC-sec-data-submissions-spacex-cik-1181412-2026-11-19` SEC EDGAR submissions index (JSON) for Space Exploration Technologies Corp, CIK 0001181412, as retrieved 2026-11-19: lists form type, filing date and accession number for DRS, S-1, S-1/A, EFFECT, 424B4 and 8-A12B filings _(cited)_
+- `SRC-sec-form-adv-a-fin-management-crd-315482` Form ADV, A Fin Management LLC (d/b/a Affinity Partners), CRD 315482, annual amendment as served by the SEC adviser search _(cited)_
+- `SRC-sec-oracle-10k-2025-06-18` Oracle Corporation Form 10-K for fiscal year ended May 31, 2025 (filed June 18, 2025) _(draft)_
+- `SRC-sec-oracle-10q-2026-03-11` Oracle Corporation Form 10-Q for quarter ended Feb. 28, 2026 (filed Mar. 11, 2026) _(draft)_
+- `SRC-sec-paramount-skydance-8k-2026-06-18` Paramount Skydance Corporation Form 8-K (filed June 18, 2026) reporting DOJ Antitrust Division statement on the Warner Bros. Discovery merger _(draft)_
+- `SRC-sec-skydance-10q-2026-11-09` Skydance Corporation (f/k/a Paramount Skydance Corporation) Form 10-Q for quarter ended Sept. 30, 2026 (filed Nov. 9, 2026) _(draft)_
+- `SRC-sec-spacex-424b4-2026-06-12` Space Exploration Technologies Corp., final prospectus (Form 424(b)(4)), SEC accession 0001628280-26-042639 (June 12, 2026) _(cited)_
+- `SRC-senate-approps-minority-2026-05-19-duffy-road-trip-exchange` Senator Murray Questions Secretary Duffy on Corporate-Paid Reality TV Road Trip as Americans Pay Sky-High Gas Prices (minority news release with hearing exchange; hearing date May 19, 2026 per SRC-murray-2026-06-08-letter-to-dot-oig-road-trip) _(cited)_
+- `SRC-senate-banking-2025-01-23-meme-coin-letter` Warren, Auchincloss Investigate Trump Meme Coins; Raise Concerns about Consumer Ripoffs, Foreign Influence-Peddling, Conflicts of Interest _(draft)_
+- `SRC-senate-banking-minority-2026-06-09-warren-letter-sec-spacex-ipo` Letter from Sen. Elizabeth Warren, Ranking Member, Senate Banking Committee, to SEC Chair Paul Atkins on the SpaceX initial public offering, June 9, 2026 _(cited)_
+- `SRC-senate-banking-minority-2026-06-10-warren-press-release-spacex-ipo` Senate Banking minority press release: Warren Calls on SEC to Delay SpaceX IPO, June 10, 2026 _(cited)_
+- `SRC-senate-banking-minority-2026-06-17-national-security-for-sale` American National Security For Sale (Senate Banking Committee Democratic minority staff report) _(cited)_
+- `SRC-senate-dems-2026-06-07-wpr-letter-to-trump` Letter from Senators Schiff, Kaine, Schumer, Reed and others to President Trump disputing the May 1, 2026 War Powers notification and requesting release of any OLC opinion (June 7, 2026) _(cited)_
+- `SRC-senate-judiciary-durbin-letter-2025-02-04` Durbin and Senate Judiciary Democrats, letter to Chairman Grassley on the Patel nomination (Feb. 4, 2025), Senate Judiciary Committee minority press release _(cited)_
+- `SRC-senate-judiciary-hearing-page-2025-09-16` Senate Judiciary Committee hearing page, Oversight of the Federal Bureau of Investigation (Sept. 16, 2025) _(cited)_
+- `SRC-senate-judiciary-mcdonald-qfr-2026-03-04` Responses of Colin McDonald to Senator Durbin's written questions, nominee for Assistant Attorney General for the National Fraud Enforcement Division (Mar. 4, 2026) _(cited)_
+- `SRC-senate-judiciary-patel-statement-2025-09-16` Statement of Kash Patel, Director, FBI, before the Senate Committee on the Judiciary, Oversight of the Federal Bureau of Investigation (Sept. 16, 2025) _(cited)_
+- `SRC-senate-noms-confirmed-noncivilian-xml` U.S. Senate, Nominations Confirmed (Non-Civilian), 119th Congress, XML list _(cited)_
+- `SRC-senate-rollcall-119-1-00015` U.S. Senate Roll Call Vote 119th Congress, 1st Session, Vote 15: Confirmation of Peter Hegseth to be Secretary of Defense (Jan. 24, 2025) _(cited)_
+- `SRC-senate-rollcall-119-1-00213` U.S. Senate Roll Call Vote 119th Congress, 1st Session, Vote 213: Confirmation of Lt. Gen. John D. Caine (Retired) to be General and Chairman of the Joint Chiefs of Staff (XML) _(cited)_
+- `SRC-senate-rollcall-119-1-00328` U.S. Senate Roll Call Vote 119th Congress, 1st Session, Vote 328: Motion to Discharge S.J.Res. 59, Iran hostilities (June 27, 2025) _(cited)_
+- `SRC-senate-rollcall-119-2-00046` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 46: Motion to Discharge S.J.Res. 104, Iran hostilities (Mar. 4, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00058` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 58: Motion to Discharge S.J.Res. 118, Iran hostilities (Mar. 18, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00069` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 69: Motion to Discharge S.J.Res. 116, Iran hostilities (Mar. 24, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00079` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 79: Motion to Discharge S.J.Res. 123, Iran hostilities (Apr. 15, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00088` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 88: Motion to Discharge S.J.Res. 114, Iran hostilities (Apr. 22, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00113` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 113: Motion to Discharge S.J.Res. 184, Iran hostilities (Apr. 30, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00118` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 118: Motion to Discharge S.J.Res. 163, Iran hostilities (May 13, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00129` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 129: Motion to Discharge S.J.Res. 185, Iran hostilities (May 19, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00174` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 174: Motion to Discharge S.J.Res. 172, Iran hostilities (June 16, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00184` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 184: On the Concurrent Resolution H.Con.Res. 86, Iran hostilities (June 23, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00192` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 192: Motion to Proceed to S.J.Res. 185, Iran hostilities (June 24, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00207` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 207: Motion to Discharge S.J.Res. 180, Iran hostilities (July 23, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00216` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 216: Motion to Discharge S.J.Res. 181, Iran hostilities (July 30, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00244` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 244: On the Concurrent Resolution H.Con.Res. 89, Iran hostilities (Sept. 24, 2026) _(cited)_
+- `SRC-senate-rollcall-119-2-00269` U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 269: On the Concurrent Resolution H.Con.Res. 93, Iran hostilities (Nov. 19, 2026) _(cited)_
+- `SRC-senate-rollcall-menu-119-1` U.S. Senate Roll Call Votes, 119th Congress, 1st Session (2025), vote list _(cited)_
+- `SRC-senate-senators-xml-2026-11-19` Senators of the Congress, contact information XML (U.S. Senate) _(cited)_
+- `SRC-sfrc-minority-2026-10-whose-interests` Senate Foreign Relations Committee minority report, October 2026 (Part III: U.S. Foreign Policy or Private Enrichment?) _(cited)_
+- `SRC-shrg-117-977-austin` S. Hrg. 117-977, Confirmation hearing on the expected nomination of Lloyd J. Austin III to be Secretary of Defense (Senate Armed Services Committee, Jan. 19, 2021; GPO print on congress.gov) _(cited)_
+- `SRC-southcom-2025-12-01-relinquishment-release` SOUTHCOM to host relinquishment-of-command Dec. 12 (press release, Dec. 1, 2025) _(cited)_
+- `SRC-southcom-2025-12-12-pettus-assumes-command` Lt. Gen. Pettus Assumes Command of SOUTHCOM; Adm. Holsey Retires (news, Dec. 12, 2025) _(cited)_
+- `SRC-trumpstruth-2026-01-14-capture` Trump's Truth archive page for Truth Social status 115893625622462941 (post date and time capture) _(cited)_
+- `SRC-trumpstruth-2026-01-31-capture` Trump's Truth archive page for Truth Social status 115989916560112535 (post date and time capture) _(cited)_
+- `SRC-truthsocial-2025-02-21-trump-caine-nomination` Donald J. Trump, Truth Social post announcing the nomination of Dan Caine and five further nominations (status JSON, posted 2025-02-22T00:30:11Z) _(cited)_
+- `SRC-truthsocial-2026-01-14-omar-thrown-out-wayback` Truth Social post by Donald J. Trump (@realDonaldTrump), status 115893625622462941, Internet Archive capture of 2026-08-28 _(cited)_
+- `SRC-truthsocial-2026-01-31-scammer-omar-wayback` Truth Social post by Donald J. Trump (@realDonaldTrump), status 115989916560112535, Internet Archive capture of 2026-08-28 _(cited)_
+- `SRC-ucsb-truth-2025-04-17` Truth Social Posts of April 17, 2025 (The American Presidency Project archive) _(cited)_
+- `SRC-ucsb-truth-2025-08-01` Truth Social Posts of August 1, 2025 (The American Presidency Project archive) _(cited)_
+- `SRC-ucsb-truth-2025-08-12` Truth Social Posts of August 12, 2025 (The American Presidency Project archive) _(cited)_
+- `SRC-ucsb-truth-2026-01-13` Truth Social Posts of January 13, 2026 (The American Presidency Project archive) _(cited)_
+- `SRC-ucsb-truth-2026-09-30` Truth Social Posts of September 30, 2026 (The American Presidency Project archive) _(cited)_
+- `SRC-usaspending-oracle-by-agency-2025-01-20-to-2025-09-30` USAspending API POST search/spending_by_category/awarding_agency, request body {"filters":{"recipient_search_text":["ORACLE AMERICA","ORACLE HEALTH GOVERNMENT SERVICES","ORACLE CORPORATION"],"time_period":[{"start_date":"2025-01-20","end_date":"2025-09-30"}]},"limit":50,"page":1} (transaction-level obligations to recipients matching ORACLE AMERICA, ORACLE HEALTH GOVERNMENT SERVICES or ORACLE CORPORATION) _(cited)_
+- `SRC-usaspending-oracle-by-agency-2025-10-01-to-2026-09-30` USAspending API POST search/spending_by_category/awarding_agency, request body {"filters":{"recipient_search_text":["ORACLE AMERICA","ORACLE HEALTH GOVERNMENT SERVICES","ORACLE CORPORATION"],"time_period":[{"start_date":"2025-10-01","end_date":"2026-09-30"}]},"limit":50,"page":1} (transaction-level obligations to recipients matching ORACLE AMERICA, ORACLE HEALTH GOVERNMENT SERVICES or ORACLE CORPORATION) _(cited)_
+- `SRC-usaspending-recipient-oracle-america-fkucygrk1eq3` USAspending API GET recipient/272478a2-195f-1dd5-da03-0969b678caf4-C/ (recipient profile, Oracle America, Inc, lists parent ORACLE CORP) _(cited)_
+- `SRC-usaspending-recipient-oracle-america-he98wlubnw88` USAspending API GET recipient/356513a4-7506-f7a6-46cb-afad7507daf6-C/ (recipient profile, Oracle America, Inc., lists parent ORACLE CORPORATION) _(cited)_
+- `SRC-usaspending-recipient-oracle-health-government-services` USAspending API GET recipient/9232b26d-789d-bdd2-5a6d-28714f1dfa2c-C/ (recipient profile, Oracle Health Government Services, Inc., lists parent ORACLE CORP) _(cited)_
+- `SRC-usaspending-recipient-search-space-exploration-technologies` USAspending API POST recipient/, request body {"keyword":"SPACE EXPLORATION TECHNOLOGIES","limit":10} (recipient profiles matching the name, with UEIs) _(cited)_
+- `SRC-usaspending-spacex-by-agency-2025-01-20-to-2025-05-28` USAspending API POST search/spending_by_category/awarding_agency, request body {"filters":{"recipient_search_text":["SPACE EXPLORATION TECHNOLOGIES"],"time_period":[{"start_date":"2025-01-20","end_date":"2025-05-28"}]},"limit":50,"page":1} (transaction-level obligations to recipients matching SPACE EXPLORATION TECHNOLOGIES, 2025-01-20 to 2025-05-28) _(cited)_
+- `SRC-usaspending-spacex-by-agency-2025-01-20-to-2025-09-30` USAspending API POST search/spending_by_category/awarding_agency, request body {"filters":{"recipient_search_text":["SPACE EXPLORATION TECHNOLOGIES"],"time_period":[{"start_date":"2025-01-20","end_date":"2025-09-30"}]},"limit":50,"page":1} (transaction-level obligations to recipients matching SPACE EXPLORATION TECHNOLOGIES, 2025-01-20 to 2025-09-30) _(cited)_
+- `SRC-usaspending-spacex-by-agency-2025-10-01-to-2026-09-30` USAspending API POST search/spending_by_category/awarding_agency, request body {"filters":{"recipient_search_text":["SPACE EXPLORATION TECHNOLOGIES"],"time_period":[{"start_date":"2025-10-01","end_date":"2026-09-30"}]},"limit":50,"page":1} (transaction-level obligations to recipients matching SPACE EXPLORATION TECHNOLOGIES, 2025-10-01 to 2026-09-30) _(cited)_
+- `SRC-usaspending-spacex-by-agency-2026-10-01-to-2026-11-19` USAspending API POST search/spending_by_category/awarding_agency, request body {"filters":{"recipient_search_text":["SPACE EXPLORATION TECHNOLOGIES"],"time_period":[{"start_date":"2026-10-01","end_date":"2026-11-19"}]},"limit":50,"page":1} (transaction-level obligations to recipients matching SPACE EXPLORATION TECHNOLOGIES, 2026-10-01 to 2026-11-19) _(cited)_
+- `SRC-usaspending-spacex-top-transactions-2025-01-20-to-2025-05-28` USAspending API POST search/spending_by_transaction, request body {"filters":{"recipient_search_text":["SPACE EXPLORATION TECHNOLOGIES"],"time_period":[{"start_date":"2025-01-20","end_date":"2025-05-28"}],"award_type_codes":["A","B","C","D"]},"fields":["Award ID","Recipient Name","Transaction Amount","Action Date","Awarding Agency","Awarding Sub Agency","Mod","Transaction Description","Award Type","generated_internal_id"],"sort":"Transaction Amount","order":"desc","limit":10,"page":1} (10 largest contract transactions to recipients matching SPACE EXPLORATION TECHNOLOGIES during 2025-01-20 to 2025-05-28) _(cited)_
+- `SRC-usaspending-spacex-top-transactions-2025-01-20-to-2026-11-19` USAspending API POST search/spending_by_transaction, request body {"filters":{"recipient_search_text":["SPACE EXPLORATION TECHNOLOGIES"],"time_period":[{"start_date":"2025-01-20","end_date":"2026-11-19"}],"award_type_codes":["A","B","C","D"]},"fields":["Award ID","Recipient Name","Transaction Amount","Action Date","Awarding Agency","Awarding Sub Agency","Mod","Transaction Description","Award Type","generated_internal_id"],"sort":"Transaction Amount","order":"desc","limit":15,"page":1} (15 largest contract transactions to recipients matching SPACE EXPLORATION TECHNOLOGIES) _(cited)_
+- `SRC-war-gov-2025-02-21-hegseth-general-officer-nominations` Secretary of Defense Pete Hegseth Statement on General Officer Nominations (release, Feb. 21, 2025) _(cited)_
+- `SRC-war-gov-2025-02-25-transcript-hegseth-saudi-minister` Transcript: Secretary of Defense Pete Hegseth Greets Saudi Minister of Defense Khalid bin Salman at the Pentagon (posted Feb. 25, 2025; remarks of Feb. 24) _(cited)_
+- `SRC-war-gov-2025-08-25-navy-installs-34th-cno` Navy Installs 34th Chief of Naval Operations (Navy Public Affairs, Aug. 25, 2025) _(cited)_
+- `SRC-warner-floor-2025-11-20-fbi-cyber` Sen. Mark Warner, press release on Senate floor speech, Political Purge of FBI, Collapse of U.S. Cyber Defenses (Nov. 20, 2025) _(cited)_
+- `SRC-warren-2025-08-06-meink-letter` Letter from Sens. Warren, Duckworth, Markey, Schiff and Reps. Garamendi, Raskin to Air Force Secretary Meink on Qatar jet retrofit funding _(cited)_
+- `SRC-wh-factsheet-2025-09-25-tiktok` Fact Sheet: President Donald J. Trump Saves TikTok While Protecting National Security (Sept. 25, 2025) _(draft)_
+- `SRC-whitehouse-2025-07-31-ballroom-announcement` The White House Announces White House Ballroom Construction to Begin (July 31, 2025) _(cited)_
+- `SRC-whitehouse-2025-10-21-ballroom-legacy-release` White House Ballroom Continues Proud Presidential Legacy (Oct. 21, 2025) _(cited)_
+- `SRC-whitehouse-2026-01-16-gaza-plan-statement` Statement on President Trump's Comprehensive Plan to End the Gaza Conflict (The White House, Jan. 16, 2026) _(cited)_
+- `SRC-whitehouse-2026-05-01-wpr-letter-iran-hostilities-terminated` President Trump letter to the President pro tempore of the Senate, May 1, 2026, on U.S. forces posture and the Iran hostilities (White House copy, PDF) _(cited)_
+- `SRC-whitehouse-2026-10-07-cook-committee-memo` Establishment of a Committee of Inquiry to Investigate Allegations of False Statements by Lisa DeNell Cook (Presidential Memorandum, Oct. 7, 2026) _(cited)_
+- `SRC-whitehouse-cabinet` The Cabinet _(cited)_
+- `SRC-whitehouse-jd-vance` Vice President JD Vance _(cited)_
+- `SRC-wyden-2024-09-24-affinity-letter` Letter from Chairman Wyden, Senate Committee on Finance, to Affinity Partners Chief Legal Officer Chad Mizelle (Sept. 24, 2024) _(cited)_

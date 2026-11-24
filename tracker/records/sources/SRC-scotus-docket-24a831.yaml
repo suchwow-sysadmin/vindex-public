@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-scotus-docket-24a831
+title: 'Docket for No. 24A831, Department of State v. AIDS Vaccine Advocacy Coalition (Supreme Court of the United States)'
+url: https://www.supremecourt.gov/docket/docketfiles/html/public/24a831.html
+source_type: court_filing
+publisher: Supreme Court of the United States
+published_on: 2025-03-05
+retrieved_on: 2026-11-19
+content_sha256: 600abeb5659be745434df56d1f61db274db6f8c6a57601fbfd31818bbbec1e3e
+verification:
+  status: cited

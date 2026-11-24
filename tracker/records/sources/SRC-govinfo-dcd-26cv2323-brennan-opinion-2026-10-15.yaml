@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-govinfo-dcd-26cv2323-brennan-opinion-2026-10-15
+title: Brennan v. Blanche, No. 26-cv-2323 (D.D.C. Oct. 15, 2026), Memorandum Opinion (ECF 33)
+url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_26-cv-02323/pdf/USCOURTS-dcd-1_26-cv-02323-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo), U.S. Courts Opinions
+published_on: "2026-10-15"
+retrieved_on: "2026-11-19"
+content_sha256: b296ede56d70bc49e93a6b07a75b3210d6a8d0cdb830235cc961d6d321227dd5
+verification:
+  status: cited

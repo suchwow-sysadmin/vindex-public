@@ -1,0 +1,22 @@
+kind: Actor
+id: ACT-lindsey-halligan
+name: Lindsey Halligan
+actor_type: person
+offices:
+  - title: >-
+      Interim U.S. Attorney, Eastern District of Virginia, as appointed by the Attorney General
+      under 28 U.S.C. § 546 on Sept. 22, 2025 (appointment held invalid by the district court on
+      Nov. 24, 2025)
+    body: U.S. Attorney's Office for the Eastern District of Virginia
+    branch: executive
+    start: "2025-09-22"
+sources:
+  - SRC-courtlistener-vaed-25cr272-comey-opinion-2025-11-24
+  - SRC-courtlistener-vaed-25cr122-james-opinion-2025-11-24
+notes: >-
+  The court describes her as "a former White House aide with no prior prosecutorial experience" and
+  records that she appeared before the grand jury on Sept. 25, 2025 (Comey) and Oct. 9, 2025
+  (James). The court held her appointment invalid; it did not find her personally at fault. Whether
+  she still holds any post after Nov. 24, 2025 is not stated in the sources reviewed.
+verification:
+  status: draft

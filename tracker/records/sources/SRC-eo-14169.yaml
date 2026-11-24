@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-eo-14169
+title: 'Executive Order 14169 of 2025-01-20: Reevaluating and Realigning United States Foreign Aid'
+url: https://www.federalregister.gov/documents/full_text/text/2025/01/30/2025-02091.txt
+source_type: primary_law
+publisher: Office of the Federal Register
+published_on: 2025-01-30
+retrieved_on: 2026-11-19
+content_sha256: 113c1e694c7b06f43ffb01216bb8292d5d414f1c50335081f061c36050298179
+verification:
+  status: cited

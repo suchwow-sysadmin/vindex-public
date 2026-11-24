@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-oversight-2025-08-05-doj-subpoena
+title: >-
+  Chairman Comer Subpoenas Bill and Hillary Clinton, Former U.S. Attorneys General and FBI Directors, and Records Related to Jeffrey Epstein
+url: https://oversight.house.gov/release/chairman-comer-subpoenas-bill-and-hillary-clinton-former-u-s-attorneys-general-and-fbi-directors-and-records-related-to-jeffrey-epstein/
+source_type: government_publication
+publisher: >-
+  House Committee on Oversight and Government Reform
+published_on: 2025-08-05
+retrieved_on: 2026-11-19
+content_sha256: 11d9b458ffbe16be29c378fb5f1da41af26b14f9bcd4763d6fe4846fc6d151f6
+verification:
+  status: draft

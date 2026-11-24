@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-jesse-m-furman
+name: Jesse M. Furman
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: United States District Court for the Southern District of New York
+    branch: judicial
+sources:
+  - SRC-nysd-25cv7625-comey-opinion-2026-10-26
+notes: Signed the Oct. 26, 2026 opinion in Comey v. Department of Justice. Listed as a judge on decision records only.
+verification:
+  status: draft

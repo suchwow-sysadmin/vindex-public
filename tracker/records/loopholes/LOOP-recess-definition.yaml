@@ -1,0 +1,15 @@
+kind: Loophole
+id: LOOP-recess-definition
+title: Recess Definition
+loophole_type: constitutional
+basis: Art. II, §2, cl. 3
+exploitation_pattern: Ambiguous "recess" allows manufactured appointments
+provisions:
+  - PROV-const-art2-s2-c3
+categories:
+  - CAT-recess-appointments
+fix_difficulty: amendment
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

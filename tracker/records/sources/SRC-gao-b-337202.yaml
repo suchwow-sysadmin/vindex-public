@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337202
+title: 'GAO B-337202, Department of Health and Human Services—Application of Impoundment Control Act to Availability of Head Start Program Funds (decision of 2025-07-23)'
+url: https://www.gao.gov/assets/890/880226.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-07-23
+retrieved_on: 2026-11-19
+content_sha256: 69f16f59c76d8101e6d0fd59fb5fde94219f42ddbe56e8d4f6507e13b4f3e5de
+verification:
+  status: cited

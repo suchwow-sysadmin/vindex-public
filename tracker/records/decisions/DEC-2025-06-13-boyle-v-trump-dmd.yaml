@@ -1,0 +1,27 @@
+kind: Decision
+id: DEC-2025-06-13-boyle-v-trump-dmd
+court: district_court
+court_name: United States District Court for the District of Maryland
+case_name: Boyle v. Trump
+docket_number: 8:25-cv-01628-MJM
+decision_date: "2025-06-13"
+docket_type: final_judgment
+order_type: judgment
+reasoning_provided: true
+citation: Boyle v. Trump, No. MJM-25-1628 (D. Md. June 13, 2025)
+summary: >-
+  "For the foregoing reasons, Plaintiffs’ Motion for Summary Judgment is granted, and Defendants’
+  Cross-Motion for Summary Judgment is denied." The court described the claim: "On May 8 and 9,
+  2025, Plaintiffs received notifications sent on behalf of President Donald J. Trump purporting to
+  terminate them from their positions without cause."
+judges:
+  - ACT-matthew-j-maddox
+sources:
+  - SRC-govinfo-mdd-25-1628-opinion
+  - SRC-scotus-25a11-application
+notes: >-
+  Judge Matthew J. Maddox. The separate declaratory judgment and permanent injunction are not in the
+  govinfo file. Stayed by the Supreme Court on July 23, 2025 (DEC-2025-07-23-trump-v-boyle). The
+  Fourth Circuit appeal (No. 25-1687) was not located; its outcome is a gap.
+verification:
+  status: draft

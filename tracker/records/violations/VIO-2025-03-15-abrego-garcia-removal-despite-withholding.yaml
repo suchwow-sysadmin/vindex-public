@@ -1,0 +1,66 @@
+kind: Violation
+id: VIO-2025-03-15-abrego-garcia-removal-despite-withholding
+title: The Government removed a man to El Salvador despite an immigration judge's order forbidding
+  removal there
+date_occurred: 2025-03-15
+branch: executive
+category: CAT-due-process
+severity: critical
+summary: On March 15, 2025 the Government removed Kilmar Abrego Garcia to El Salvador. The Supreme
+  Court recorded that "The United States acknowledges that Abrego Garcia was subject to a
+  withholding order forbidding his removal to El Salvador, and that the removal to El Salvador was
+  therefore illegal." Judge Xinis found at the preliminary-injunction stage that the removal
+  "violates Section 1231(b)(3)(A)." The Government called it an "administrative error." He was
+  returned to the United States on June 6, 2025.
+description: "Findings (D. Md., Apr. 6, 2025): \"the record plainly reflects that Defendants' forced
+  migration to El Salvador violates Section 1231(b)(3)(A). He is guaranteed success on the merits of
+  Count I.\" and \"nothing in the record suggests that Abrego Garcia received any process at all.
+  Accordingly, he is likely to succeed on the merits of Count II.\" At the April 4 hearing
+  Government counsel said: \"We concede he should not have been removed to El Salvador.\" The
+  Government also \"concede[d] that it cannot even produce the documents which reflect any
+  authority, lawful or otherwise, to transfer him to El Salvador.\" Supreme Court (Apr. 10): the
+  order requiring the Government to \"facilitate\" his release and treat his case as it would have
+  been had he not been improperly sent was proper. Sotomayor's separate statement (joined by Kagan
+  and Jackson) said the Government \"has cited no basis in law\" for the arrest, removal or
+  confinement; that is a statement, not a holding. Later: the D. Md. opinion of December 11, 2025
+  says he was returned (paroled June 6, 2025) and describes his removal as \"wrongful detention in
+  El Salvador.\""
+actors:
+  - actor: ACT-kristi-noem
+    role: primary
+defense_claimed: "From the Supreme Court's order: \"The United States represents that the removal to
+  El Salvador was the result of an 'administrative error.'\" The Government also alleged \"that
+  Abrego Garcia has been found to be a member of the gang MS–13\" and that his return \"would pose a
+  threat to the public\"; the D. Md. noted the Government \"abandon[ed]\" the danger argument at the
+  hearing and that \"No evidence before the Court connects Abrego Garcia to MS-13.\" Sotomayor's
+  statement says the Government described the removal as an \"oversight\" in a declaration and
+  argued that \"United States courts cannot grant relief once a deportee crosses the border.\""
+provisions:
+  - PROV-const-amend5-due-process
+  - PROV-usc-8-1231-b-3
+loopholes:
+  - LOOP-mass-deportation-without-hearing
+decisions:
+  - DEC-2025-04-06-abrego-garcia-ddmd-preliminary-injunction
+  - DEC-2025-04-10-noem-v-abrego-garcia
+  - DEC-2025-04-17-abrego-garcia-ca4-stay-denial
+  - DEC-2025-12-11-abrego-garcia-ddmd-habeas
+legal_status: found_by_court
+finding_source: DEC-2025-04-06-abrego-garcia-ddmd-preliminary-injunction
+status: resolved
+sources:
+  - SRC-ddmd-abrego-opinion-2025-04-06
+  - SRC-scotus-24a949-opinion
+  - SRC-ca4-abrego-order-2025-04-17
+  - SRC-ddmd-abrego-opinion-2025-12-11
+notes: "A judgment call on legal_status: the court's statement is made in a preliminary-injunction
+  opinion and rests on the Government's concession, so a reviewer may prefer a different label; no
+  final merits judgment on the March 15 removal appears in the sources reviewed. status is resolved
+  because he was returned on June 6, 2025; later events (re-detention, release on December 11, 2025,
+  third-country removal attempts) are separate matters not recorded here. Noem is listed as the
+  named lead defendant and DHS Secretary; the opinions attribute the act to \"Defendants\" and \"the
+  United States.\" The named person is a party in the case caption; no further personal detail is
+  recorded beyond what the court orders say. Draft written 2026-11-19 from fetched, hashed sources
+  only."
+verification:
+  status: draft

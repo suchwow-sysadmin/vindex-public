@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ca1-dvd-opinion-2026-09-18
+title: D.V.D. v. DHS, No. 26-1212 (1st Cir. Sept. 18, 2026), opinion of Aframe, J.
+url: https://www.govinfo.gov/content/pkg/USCOURTS-ca1-26-01212/pdf/USCOURTS-ca1-26-01212-0.pdf
+source_type: court_opinion
+publisher: U.S. Court of Appeals for the First Circuit, via GovInfo
+published_on: 2026-09-18
+retrieved_on: 2026-11-19
+content_sha256: cac221f6b653b8139414ade1bf6b262aef9fa5af9ddacb7aee925bd34a519ec3
+verification:
+  status: draft

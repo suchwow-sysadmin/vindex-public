@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-fed-bio-cook
+title: >-
+  Lisa D. Cook, Board of Governors member biography
+url: https://www.federalreserve.gov/aboutthefed/bios/board/cook.htm
+source_type: government_publication
+publisher: Board of Governors of the Federal Reserve System
+retrieved_on: "2026-11-19"
+content_sha256: 6509d152407bfada107e1efbd6e0ebf122d15a87a358c21c9f0df3b5c3f06f2c
+verification:
+  status: cited

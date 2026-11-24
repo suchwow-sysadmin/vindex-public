@@ -1,0 +1,31 @@
+kind: Decision
+id: DEC-2025-04-18-dvd-ddma-preliminary-injunction
+court: district_court
+court_name: U.S. District Court for the District of Massachusetts
+case_name: D.V.D. v. U.S. Department of Homeland Security
+docket_number: 1:25-cv-10676-BEM
+decision_date: 2025-04-18
+docket_type: preliminary_injunction
+order_type: injunction
+reasoning_provided: true
+citation: No. 1:25-cv-10676-BEM, ECF No. 64 (D. Mass. Apr. 18, 2025)
+summary: "Judge Murphy certified a class and granted a preliminary injunction against third-country
+  removals without notice. Operative words: \"the Court orders that, prior to removing any alien to
+  a third country, i.e., any country not explicitly provided for on the alien's order of removal,
+  Defendants must: (1) provide written notice to the alien—and the alien's immigration counsel, if
+  any—of the third country to which the alien may be removed, in a language the alien can
+  understand; (2) provide meaningful opportunity for the alien to raise a fear of return for
+  eligibility for CAT protections; (3) move to reopen the proceedings if the alien demonstrates
+  'reasonable fear'; and (4) if the alien is not found to have demonstrated 'reasonable fear,'
+  provide meaningful opportunity, and a minimum of 15 days, for that alien to seek to move to reopen
+  immigration proceedings.\" Disposition: \"Plaintiffs' motion for class certification (Dkt. 4) is
+  GRANTED and motion for a preliminary injunction (Dkt. 6) is GRANTED in part.\""
+judges:
+  - ACT-brian-e-murphy
+sources:
+  - SRC-ddma-dvd-opinion-2025-04-18
+notes: The Supreme Court stayed this injunction on June 23, 2025 (DEC-2025-06-23-dhs-v-dvd). How the
+  February 25, 2026 opinion disposed of this injunction was not checked. Plaintiffs proceed under
+  initials in the caption.
+verification:
+  status: draft

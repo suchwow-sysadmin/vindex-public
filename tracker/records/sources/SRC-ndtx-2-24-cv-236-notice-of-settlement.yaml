@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-ndtx-2-24-cv-236-notice-of-settlement
+title: >-
+  Joint Notice of Settlement, Trump v. Paramount Global, No. 2:24-cv-00236-Z (N.D. Tex.), ECF No. 69
+  (filed July 2, 2025)
+url: https://storage.courtlistener.com/recap/gov.uscourts.txnd.396451/gov.uscourts.txnd.396451.69.0.pdf
+source_type: court_filing
+publisher: >-
+  U.S. District Court, N.D. Tex. (copy hosted by CourtListener RECAP)
+published_on: 2025-07-02
+retrieved_on: 2026-11-19
+content_sha256: 9b9aa7e35963df891cd944f4a2b8ede9b6f2e430c64ea1eed3009bcd68f92053
+verification:
+  status: draft

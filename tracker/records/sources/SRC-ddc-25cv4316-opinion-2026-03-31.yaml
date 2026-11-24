@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ddc-25cv4316-opinion-2026-03-31
+title: "National Trust for Historic Preservation v. National Park Service, No. 1:25-cv-04316 (D.D.C. Mar. 31, 2026), memorandum opinion (Leon, J.), Dkt. 60"
+url: "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04316/pdf/USCOURTS-dcd-1_25-cv-04316-1.pdf"
+source_type: court_opinion
+publisher: "U.S. District Court for the District of Columbia"
+published_on: 2026-03-31
+retrieved_on: 2026-11-19
+content_sha256: f1e6396e5ede4a644bab6c46b09b69976c4ca9fc4881e61940aafb56ae50ae36
+verification:
+  status: cited

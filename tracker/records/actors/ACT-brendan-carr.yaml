@@ -1,0 +1,18 @@
+kind: Actor
+id: ACT-brendan-carr
+name: Brendan Carr
+actor_type: person
+offices:
+  - title: Chairman
+    body: Federal Communications Commission
+    branch: executive
+sources:
+  - SRC-fcc-25-43-paramount-skydance-order
+  - SRC-fcc-2025-07-24-skydance-press-release
+notes: >-
+  Named as Chairman, FCC, in the order (it cites a letter to him from the Center for American Rights
+  and his own Feb. 11, 2025 letter to Comcast as "Brendan Carr, Chairman, FCC") and issued the
+  Chairman's statement in the July 24, 2025 FCC news release. Start date not stated in the sources
+  reviewed; fcc.gov leadership pages returned HTTP 403 to a scripted request and were not fetched.
+verification:
+  status: draft

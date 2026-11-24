@@ -1,0 +1,21 @@
+kind: Provision
+id: PROV-usc-10-8088
+title: "Navy Judge Advocate General: appointment, term, independence"
+provision_type: statute
+citation: 10 U.S.C. § 8088
+bluebook:
+  title: 10
+  code: U.S.C.
+  sections: "8088"
+text_excerpt: >-
+  The Judge Advocate General shall be appointed by the President, by and with the advice and
+  consent of the Senate, for a term of four years.
+primary_source: SRC-ousc-10-8088
+notes: >-
+  Subsection (b). This is the Navy JAG statute. 10 U.S.C. § 8037, which the request cited, is
+  "Assistant Chiefs of Naval Operations"; the Congressional Record entry confirming the Navy JAG
+  on July 31, 2025 cites section 8088. Subsection (e) bars interference with the JAG’s ability to
+  give independent legal advice. Subsection (f), the five-day removal notice to the Armed Services
+  Committees, was added by Pub. L. 119-60 (Dec. 18, 2025).
+verification:
+  status: cited

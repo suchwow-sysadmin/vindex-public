@@ -1,0 +1,27 @@
+kind: Decision
+id: DEC-2025-09-02-slaughter-v-trump-dc-cir
+court: court_of_appeals
+court_name: United States Court of Appeals for the District of Columbia Circuit
+case_name: Slaughter v. Trump
+docket_number: "25-5261"
+decision_date: "2025-09-02"
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: >-
+  Slaughter v. Trump, No. 25-5261 (D.C. Cir. Sept. 2, 2025) (order denying stay; Rao, J.,
+  dissenting)
+summary: >-
+  The panel denied the government's stay motion: "ORDERED that the administrative stay entered on
+  July 21, 2025, be dissolved. It is FURTHER ORDERED that the motion for stay pending appeal be
+  denied." Its reason: "The government has no likelihood of success on appeal given controlling and
+  directly on point Supreme Court precedent."
+sources:
+  - SRC-scotus-25a264-appendix
+notes: >-
+  Panel: "BEFORE: Millett, Pillard, and Rao*, Circuit Judges". Footnote: "* A statement by Circuit
+  Judge Rao dissenting from the denial of a stay is attached." Read from the government's appendix
+  (SRC-scotus-25a264-appendix), not the court's site. Stayed by the Supreme Court on Sept. 22, 2025
+  (DEC-2025-09-22-trump-v-slaughter-stay).
+verification:
+  status: draft

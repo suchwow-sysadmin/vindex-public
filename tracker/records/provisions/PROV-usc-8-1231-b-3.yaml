@@ -1,0 +1,16 @@
+kind: Provision
+id: PROV-usc-8-1231-b-3
+title: Withholding of removal where life or freedom would be threatened
+provision_type: statute
+citation: 8 U.S.C. § 1231(b)(3)
+bluebook:
+  title: 8
+  code: U.S.C.
+  sections: 1231(b)(3)
+text_excerpt: may not remove an alien to a country if the Attorney General decides that the alien
+primary_source: SRC-lii-usc-8-1231
+notes: INA § 241(b)(3)(A). Cited by the D. Md. in Abrego Garcia (Apr. 6, 2025) and by the First
+  Circuit in D.V.D. (Sept. 18, 2026). The excerpt stops before an apostrophe because the LII page
+  renders it with a stray space.
+verification:
+  status: cited

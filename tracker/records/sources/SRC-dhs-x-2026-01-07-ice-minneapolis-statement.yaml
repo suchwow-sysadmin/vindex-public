@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-dhs-x-2026-01-07-ice-minneapolis-statement
+title: >-
+  Post by the official U.S. Department of Homeland Security account (@DHSgov) on X, Jan. 7, 2026, on the ICE shooting in Minneapolis. Hash is of the Internet Archive copy, not the live post
+url: https://x.com/DHSgov/status/2008958123092979817
+source_type: government_publication
+publisher: U.S. Department of Homeland Security (@DHSgov on X), via Internet Archive
+published_on: 2026-01-07
+retrieved_on: 2026-11-19
+archive_url: http://web.archive.org/web/20261026091337/https://x.com/DHSgov/status/2008958123092979817
+content_sha256: 21827277b5a0e9f3d67d51a35e7eb94e426ccf3a42655d9004b2b42580307ed6
+verification:
+  status: draft

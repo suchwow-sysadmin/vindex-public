@@ -1,0 +1,16 @@
+kind: Actor
+id: ACT-rebecca-slaughter
+name: Rebecca Kelly Slaughter
+actor_type: person
+offices:
+  - title: Commissioner
+    body: Federal Trade Commission
+    branch: executive
+sources:
+  - SRC-scotus-25-332-opinion
+  - SRC-govinfo-dcd-25-909-opinion
+notes: >-
+  Removed March 2025 (Mar. 18 per the government's application); see
+  VIO-2025-03-18-ftc-commissioners-removal. Office-holding record only.
+verification:
+  status: draft

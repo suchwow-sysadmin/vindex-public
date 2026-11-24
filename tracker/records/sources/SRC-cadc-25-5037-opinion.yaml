@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-cadc-25-5037-opinion
+title: >-
+  Harris v. Bessent, No. 25-5037, consolidated with No. 25-5055 (D.C. Cir. Dec. 5, 2025) (opinion;
+  Wilcox v. Trump, No. 25-5057, decided the same day)
+url: >-
+  https://media.cadc.uscourts.gov/opinions/docs/2025/12/25-5037-2148841.pdf
+source_type: court_opinion
+publisher: U.S. Court of Appeals for the D.C. Circuit
+published_on: "2025-12-05"
+retrieved_on: "2026-11-19"
+content_sha256: 7725a34b67e97e4b94b8ddcd961da267580c5a665d36425b11866f5e63286e08
+verification:
+  status: cited

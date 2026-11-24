@@ -1,0 +1,28 @@
+kind: Loophole
+id: LOOP-war-powers-60-day-clock
+title: War Powers 60-Day Clock Reset by Declaration
+loophole_type: statutory
+origin: interpretation
+basis: 50 U.S.C. §§ 1541–1548
+exploitation_pattern: >-
+  The War Powers Resolution ends unauthorized hostilities after 60 days, but the executive decides when
+  hostilities exist. A ceasefire can be declared to stop the clock, the hostilities declared "terminated,"
+  and later strikes reported as new actions. On Iran, the President told Congress on May 1, 2026 that "The
+  hostilities that began on February 28, 2026, have terminated"; the Secretary of War testified that "the
+  60-day clock pauses or stops in a ceasefire"; Senate Democrats answered in a June 7 letter that "the 60-day clock specified in the
+  War Powers Resolution does not have a pause button." Congress's remedies, joint and concurrent
+  resolutions, mostly failed on the floor.
+provisions:
+  - PROV-usc-50-1541-1548
+  - PROV-const-art1-s8-c11
+categories:
+  - CAT-separation-of-powers
+first_exploited: 2026-04-07
+fix_difficulty: legislation
+sources:
+  - SRC-whitehouse-2026-05-01-wpr-letter-iran-hostilities-terminated
+  - SRC-sasc-2026-04-30-dod-budget-hearing-transcript
+  - SRC-senate-dems-2026-06-07-wpr-letter-to-trump
+verification:
+  status: draft
+  notes: Created 2026-11-19 from the Iran branch. Type, origin and fix difficulty are VINDEX's reading. The Venezuela record may show the same pattern; not yet checked.

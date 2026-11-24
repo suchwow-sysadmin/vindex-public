@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-eo-14350-tiktok
+title: >-
+  Executive Order 14350 of 2025-09-16: Further Extending the TikTok Enforcement Delay (90 Fed. Reg.
+  45903)
+url: https://www.federalregister.gov/documents/full_text/text/2025/09/23/2025-18482.txt
+source_type: primary_law
+publisher: >-
+  Office of the Federal Register
+published_on: 2025-09-23
+retrieved_on: 2026-11-19
+content_sha256: 643a6e625055445758402e2b2830ca8e12c5c0668a68fc37eadcbd0bbb326e57
+verification:
+  status: draft

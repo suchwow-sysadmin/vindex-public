@@ -1,0 +1,53 @@
+kind: Violation
+id: VIO-2026-06-26-iran-hormuz-response-strikes
+title: Trump ordered strikes on Iran on June 26 and June 28, 2026, after the June 17 memorandum of
+  understanding
+date_occurred: 2026-06-26
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: On June 26 and June 28, 2026, U.S. forces struck targets in Iran at President Donald
+  Trump's direction, which his June 29 report says responded to Iranian attacks on neutral-flagged
+  commercial vessels in the Strait of Hormuz on June 25 and June 27, after he signed a memorandum of
+  understanding with Iran on June 17. The report cites Article II. No new authorization for force is
+  identified in the sources reviewed.
+description: "The June 29, 2026 report says: 'Despite this commitment, Iran attacked a
+  neutral-flagged commercial vessel transiting the Strait of Hormuz on June 25, 2026. At my
+  direction, United States Armed Forces responded on June 26, 2026, with defensive strikes against
+  targets within Iran including unmanned aerial vehicle launch sites, missile storage facilities,
+  and command and control capabilities.' It adds that after a second attack on June 27, forces
+  'responded at my direction on June 28, 2026, with precision strikes' on a longer list of targets.
+  The House Document caption cites '87 STAT. 555' without a section number. The June 26 strikes came
+  three days after Senate Vote 184 (June 23), in which the Senate agreed to H.Con.Res. 86, 50 to 48.
+  Congress after this date: see the later votes listed. These resolutions concern hostilities with
+  Iran in general; none names this action, so they are context, not findings about it."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+defense_claimed: '"I directed these military actions consistent with my responsibility to protect
+  Americans and United States interests both at home and abroad and in furtherance of United States
+  national security and foreign policy interests. I acted pursuant to my constitutional authority as
+  Commander in Chief and as Chief Executive to conduct United States foreign relations." The strikes
+  "were limited, measured, planned, and executed in a manner designed to minimize civilian
+  casualties." (H.R. Doc. 119-167, June 29, 2026.)'
+provisions:
+  - PROV-const-art1-s8-c11
+  - PROV-const-art2-s2-c1
+  - PROV-usc-50-1541-1548
+legal_status: contested
+status: contested
+sources:
+  - SRC-house-doc-119-167
+  - SRC-senate-rollcall-119-2-00184
+  - SRC-senate-dems-2026-06-07-wpr-letter-to-trump
+  - SRC-senate-rollcall-119-2-00207
+  - SRC-senate-rollcall-119-2-00216
+  - SRC-senate-rollcall-119-2-00244
+  - SRC-senate-rollcall-119-2-00269
+  - SRC-house-rollcall-119-2-0282
+  - SRC-house-rollcall-119-2-0307
+notes: Drafted 2026-11-19. The MOU itself and the June 25 and 27 vessel attacks are described only
+  in the President's report; no independent official source was fetched. The report's official
+  transmittal date to the House is July 6, 2026 (referral).
+verification:
+  status: draft

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-truthsocial-2026-01-31-scammer-omar-wayback
+title: Truth Social post by Donald J. Trump (@realDonaldTrump), status 115989916560112535, Internet Archive capture of 2026-08-28
+url: http://web.archive.org/web/20260828183143/https://truthsocial.com/@realDonaldTrump/posts/115989916560112535
+source_type: other
+publisher: Truth Social (archived copy at web.archive.org)
+retrieved_on: 2026-11-19
+content_sha256: 5a7ef3620927186a7b83de7bd782a681762e48b1996acb24cebda5322f8847e9
+archive_url: http://web.archive.org/web/20260828183143/https://truthsocial.com/@realDonaldTrump/posts/115989916560112535
+verification:
+  status: cited

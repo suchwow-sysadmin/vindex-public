@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-mnd-26cv107-order-2026-01-26
+title: Juan T.R. v. Noem, No. 26-cv-0107 (PJS/DLM) (D. Minn. Jan. 26, 2026), Order to Show Cause,
+  ECF No. 7
+url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.230171/gov.uscourts.mnd.230171.7.0.pdf
+source_type: court_opinion
+publisher: CourtListener (Free Law Project) RECAP archive, mirroring the D. Minn. docket
+published_on: 2026-01-26
+retrieved_on: 2026-11-19
+content_sha256: 2cec1afd166b475b309f607f5e04f28810e4d9283fdfbe63c89179e8ae6fc159
+verification:
+  status: draft

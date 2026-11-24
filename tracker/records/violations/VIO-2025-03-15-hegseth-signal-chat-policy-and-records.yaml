@@ -1,0 +1,67 @@
+kind: Violation
+id: VIO-2025-03-15-hegseth-signal-chat-policy-and-records
+title: Secretary of Defense sent nonpublic operational information over Signal from a personal
+  phone; DoD Inspector General found DoD policy and 44 U.S.C. § 2911 not complied with
+date_occurred: 2025-03-15
+date_discovered: 2025-03-24
+branch: executive
+category: CAT-records-and-classified-information
+severity: high
+summary: On March 15, 2025, about two to four hours before U.S. strikes on Houthi forces in Yemen,
+  the Secretary of Defense sent nonpublic information on the quantity and timing of manned aircraft
+  over Signal from his personal phone, to a group chat the DoD Inspector General says had 19 members
+  including a journalist. The DoD IG (Report No. DODIG-2026-021, Dec. 2, 2025) concluded the
+  Secretary's actions "did not comply with DoD Instruction 8170.01" and that "the Secretary and OSD
+  did not comply with 44 U.S.C. § 2911 and DoDI 5015.02." The IG did not assess criminal law and
+  found the Secretary has authority to determine classification of DoD information.
+description: "What the IG found, in its words. Facts: \"On March 15, 2025, beginning at
+  approximately 1345 Eastern Daylight Time (EDT), U.S. forces conducted air and missile strikes on
+  Houthi forces in Yemen. Approximately 2 hours before these strikes, information containing
+  specific details of the strike package was included in a group chat on Signal that included 19
+  members, including the Secretary and a journalist.\" Conclusion on the message: \"We concluded
+  that the Secretary sent sensitive, nonpublic, operational information that he determined did not
+  require classification over the Signal chat on his personal cell phone.\" Policy: \"we concluded
+  that the Secretary's actions did not comply with DoD Instruction 8170.01, which prohibits using a
+  personal device for official business and using a nonapproved commercially available messaging
+  application to send nonpublic DoD information.\" Records: \"Because we sent our request for copies
+  of the messages more than 20 days after the messages were sent from the Secretary's personal cell
+  phone, we concluded that the Secretary and OSD did not comply with 44 U.S.C. § 2911 and DoDI
+  5015.02.\" Risk: \"the Secretary's actions created a risk to operational security that could have
+  resulted in failed U.S. mission objectives and potential harm to U.S. pilots.\" Limits the IG
+  states: \"our report does not try to identify whether any person violated criminal laws,\" and
+  \"The Secretary is the head original classification authority in the DoD ... and holds the
+  authority to determine the required classification level of all DoD information he communicates.\"
+  The Secretary \"declined to be interviewed\" and gave a written statement dated July 25, 2025. The
+  IG made one recommendation, to USCENTCOM's Special Security Office on portion marking, which it
+  closed; it made no recommendation about the Secretary's own use of Signal because it \"represented
+  only one instance of a DoD-wide issue\" handled in report DODIG-2026-022."
+actors:
+  - actor: ACT-pete-hegseth
+    role: primary
+defense_claimed: "From the IG's summary of the Secretary's July 25, 2025 written statement: as an
+  original classification authority he has authority to decide whether information should be
+  classified, and in his 1144 EDT message he took \"non-specific general details\" that he
+  determined were either not classified or that he could safely declassify and use to create an
+  \"unclassified summary\" for the chat participants. The DoD Deputy General Counsel for
+  Legislation, Investigations, and Oversight gave additional context that the IG says came without
+  supporting documentation and so did not include in the body of the report; it appears in the
+  report's Management Comments section (not read here)."
+provisions:
+  - PROV-usc-44-2911
+legal_status: found_by_official_body
+finding_source: SRC-dodig-2026-021
+status: contested
+sources:
+  - SRC-dodig-2026-021
+  - SRC-ousc-44-2911
+notes: Draft written 2026-11-19. The IG report is cited from a copy on cloudfront
+  (d3i6fh83elv35t.cloudfront.net); the official URLs
+  (media.defense.gov/2025/Dec/04/2003834916/-1/-1/1/DODIG_2026_021.PDF and the dodig.mil report
+  page) returned Access Denied to scripted fetches, so someone should confirm the copy is
+  byte-identical in a browser. Only 44 U.S.C. § 2911 is a statute; DoDI 8170.01 and DoDI 5015.02 are
+  DoD instructions with no Provision record here. `status` is contested because the sources do not
+  say whether the conduct continued; the IG's Appendix C mentions additional chats reported publicly
+  (not a conclusion, not recorded). The report's companion DODIG-2026-022 was not fetched. Press
+  reports of the Secretary's reaction to the report are not recorded.
+verification:
+  status: draft

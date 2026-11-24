@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-eo-14352-tiktok
+title: >-
+  Executive Order 14352 of 2025-09-25: Saving TikTok While Protecting National Security (90 Fed.
+  Reg. 47219)
+url: https://www.federalregister.gov/documents/full_text/text/2025/09/30/2025-19139.txt
+source_type: primary_law
+publisher: >-
+  Office of the Federal Register
+published_on: 2025-09-30
+retrieved_on: 2026-11-19
+content_sha256: 1a49afc73aed8e548f040e4dae4ebaa7ee374582abc87ab758fb1784defb1f5b
+verification:
+  status: draft

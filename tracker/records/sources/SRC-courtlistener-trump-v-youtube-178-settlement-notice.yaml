@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-courtlistener-trump-v-youtube-178-settlement-notice
+title: "Notice of Settlement and Stipulation of Dismissal, Trump v. YouTube, LLC, No. 4:21-cv-08009-YGR (N.D. Cal. Sept. 29, 2025), Dkt. 178 (CourtListener copy)"
+url: "https://www.courtlistener.com/docket/60643878/178/trump-v-youtube-llc/"
+source_type: court_filing
+publisher: "U.S. District Court for the Northern District of California (via CourtListener)"
+published_on: 2025-09-29
+retrieved_on: 2026-11-19
+content_sha256: 4dbe036f3c03846eec1db9626db717f472acff9540f1014467ad351dee12148a
+verification:
+  status: cited

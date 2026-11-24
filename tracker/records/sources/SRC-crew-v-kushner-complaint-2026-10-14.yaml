@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-crew-v-kushner-complaint-2026-10-14
+title: Complaint, Citizens for Responsibility and Ethics in Washington v. Kushner, No. 1:26-cv-03580
+  (D.D.C. filed Oct. 14, 2026)
+url: https://www.citizensforethics.org/wp-content/uploads/2026/10/2026-10-14-01-Complaint_Redacted.pdf
+source_type: court_filing
+publisher: Plaintiff CREW (copy on plaintiff's site)
+published_on: 2026-10-14
+retrieved_on: 2026-11-19
+content_sha256: e18acd577a363258bfd3c9e2d702a6651a7cd22338f7aa1b790fe27a96ffb0f1
+verification:
+  status: cited

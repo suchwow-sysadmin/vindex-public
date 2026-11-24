@@ -1,0 +1,26 @@
+kind: Actor
+id: ACT-affinity-partners
+name: Affinity Partners (A Fin Management LLC)
+actor_type: company
+sources:
+  - SRC-sec-form-adv-a-fin-management-crd-315482
+  - SRC-wyden-2024-09-24-affinity-letter
+  - SRC-whitehouse-2026-01-16-gaza-plan-statement
+  - SRC-sfrc-minority-2026-10-whose-interests
+  - SRC-crew-v-kushner-complaint-2026-10-14
+  - SRC-garcia-2026-11-18-kushner-letter
+notes: "Private investment firm. Its Form ADV names the adviser A FIN MANAGEMENT LLC, business name
+  AFFINITY PARTNERS, SEC file number 801-122021, CRD 315482. PRIVATE-CITIZEN STATUS OF ITS FOUNDER:
+  Jared Kushner, whom Senate Finance's Sept. 24, 2024 letter calls the firm's owner, has no federal
+  office or employment established by any source fetched, so he gets no Actor record and no
+  violation is recorded against him or the firm. The White House's Jan. 16, 2026 statement lists him
+  among the 'appointed members' of the Board of Peace Executive Board and the Gaza Executive Board;
+  the Senate Foreign Relations minority report says he calls himself a White House 'volunteer';
+  CREW's complaint (No. 1:26-cv-03580, filed 2026-10-14, no ruling in the sources) says he 'claims
+  to fill this position in an unofficial, volunteer capacity' while exercising federal
+  foreign-policy authority. The Foreign Emoluments Clause reaches a 'Person holding any Office of
+  Profit or Trust under' the United States; none is established for him here. Payments to the firm
+  from foreign governments are recorded as Payments only. They do not by themselves establish a
+  violation."
+verification:
+  status: draft

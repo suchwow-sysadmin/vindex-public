@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-sasc-hegseth-hearing-2025-01-14
+title: Senate Armed Services Committee, stenographic transcript of the confirmation hearing on the
+  expected nomination of Mr. Peter B. Hegseth to be Secretary of Defense (Jan. 14, 2025)
+url: https://www.armed-services.senate.gov/imo/media/doc/01-14-25_nom-transcript.pdf
+source_type: testimony
+publisher: U.S. Senate Committee on Armed Services
+published_on: 2025-01-14
+retrieved_on: 2026-11-19
+content_sha256: 8a95a3d6e9492e625bbb5523a21fd7be90028ca839c6d1ac3a84dc0a3285d710
+verification:
+  status: cited

@@ -1,0 +1,15 @@
+kind: Provision
+id: PROV-usc-2-681-688
+title: Impoundment Control Act of 1974
+provision_type: statute
+citation: 2 U.S.C. §§ 681–688
+bluebook:
+  title: 2
+  code: U.S.C.
+  sections: "681"
+  sections_to: "688"
+text_excerpt: proposes to defer any budget authority
+primary_source: SRC-lii-usc-2-684
+notes: Excerpt is from § 684, one section inside the cited range.
+verification:
+  status: cited

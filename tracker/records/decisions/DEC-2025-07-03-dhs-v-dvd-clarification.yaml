@@ -1,0 +1,54 @@
+kind: Decision
+id: DEC-2025-07-03-dhs-v-dvd-clarification
+case_name: Department of Homeland Security v. D.V.D.
+docket_number: 24A1153
+decision_date: 2025-07-03
+docket_type: shadow
+order_type: other
+reasoning_provided: true
+citation: 606 U.S. ___ (2025) (No. 24A1153)
+summary: "On the Government's motion for clarification, the Court held: \"The motion for
+  clarification is granted. Our June 23 order stayed the April 18 preliminary injunction in full.
+  The May 21 remedial order cannot now be used to enforce an injunction that our stay rendered
+  unenforceable.\" The Court's own recital of the lower-court record: \"The District Court later
+  found that the Government had violated that injunction by failing to provide six class members a
+  'meaningful opportunity' to assert CAT claims before such removal.\" It added that if the
+  Government \"wishes to seek additional relief in aid of the execution of our mandate, it may do so
+  through mandamus.\""
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+    wrote_opinion: true
+  - justice: ACT-elena-kagan
+    vote: concur
+    wrote_opinion: true
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+dissents:
+  - author: ACT-sonia-sotomayor
+    joined_by:
+      - ACT-ketanji-brown-jackson
+    key_quotes:
+      - In substance, of course, the Government's new request for relief has nothing to do with
+        clarification, so this Court has no business considering its merits now.
+sources:
+  - SRC-scotus-24a1153-order-2025-07-03
+notes: "Votes as the opinions state them: Kagan \"concurring\" (\"I vote to grant the Government's
+  motion for clarification\"); Sotomayor \"with whom JUSTICE JACKSON joins, dissenting.\" The other
+  six are not_recorded. The Court describes the May 21 order as a \"remedial order\" and says the
+  district court issued it after finding a violation; it does not itself decide whether the
+  violation occurred."
+verification:
+  status: draft

@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-42-4332
+title: "42 U.S.C. § 4332 (Legal Information Institute)"
+url: "https://www.law.cornell.edu/uscode/text/42/4332"
+source_type: primary_law
+publisher: Cornell Legal Information Institute
+retrieved_on: 2026-11-19
+content_sha256: 478f4ef10de2166d81ba9f2d7a8347906e5a2d044db897090f44688e7b50027d
+verification:
+  status: cited

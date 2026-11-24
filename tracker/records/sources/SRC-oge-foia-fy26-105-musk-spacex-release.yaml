@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-oge-foia-fy26-105-musk-spacex-release
+title: "OGE FOIA FY 26-105, responsive records released 2026-10-15 (request: ethics agreements, recusals, screening, waivers and OGE-White House communications about Musk and SpaceX)"
+url: https://extapps2.oge.gov/FOIAStatus/FOIAResponse.nsf/OGE%20FOIA%20Responses/852580AC00659E1D85258E9200067784/$FILE/OGE%20FOIA%20FY%2026-105%20responsive%20records_final__Redacted.pdf?open
+source_type: government_publication
+publisher: "U.S. Office of Government Ethics (FOIA reading room)"
+published_on: 2026-10-15
+retrieved_on: 2026-11-19
+content_sha256: 29fcaddc5db8aa972fda8311ab9459181b791541323c4557bf2be11b711747b0
+verification:
+  status: cited

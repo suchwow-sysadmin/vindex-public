@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-dor-oregon-2025-11-07-findings
+title: Oregon v. Trump, No. 3:25-cv-01756-IM (D. Or. Nov. 7, 2025), Findings of Fact and Conclusions
+  of Law; Permanent Injunction
+url: https://www.govinfo.gov/content/pkg/USCOURTS-ord-3_25-cv-01756/pdf/USCOURTS-ord-3_25-cv-01756-3.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-11-07
+retrieved_on: 2026-11-19
+content_sha256: b88fe2c4da1186a9d9a22838244d22655794e1f2087425c373449593a9cad437
+verification:
+  status: cited

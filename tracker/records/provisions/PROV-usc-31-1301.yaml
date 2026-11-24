@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-31-1301
+title: "Purpose statute: appropriations applied only to their objects"
+provision_type: statute
+citation: "31 U.S.C. § 1301(a)"
+bluebook:
+  title: 31
+  code: "U.S.C."
+  sections: "1301(a)"
+text_excerpt: "Appropriations shall be applied only to the objects for which the appropriations were made except as otherwise provided by law"
+primary_source: SRC-lii-usc-31-1301
+notes: "Cited by the D.C. Circuit majority in No. 26-5123 on the use of donated funds. This record does not include the Antideficiency Act (31 U.S.C. 1341) or the augmentation principle: none of the fetched court opinions applies them to the ballroom."
+verification:
+  status: cited

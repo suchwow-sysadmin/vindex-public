@@ -1,0 +1,50 @@
+kind: Violation
+id: VIO-2026-09-01-iran-defensive-strikes
+title: Trump ordered strikes on Iran and Iranian waters on September 1, 2026, after late August
+  attacks on U.S. forces
+date_occurred: 2026-09-01
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: On September 1, 2026, U.S. forces struck targets in Iran and Iranian territorial waters at
+  President Donald Trump's direction, which his September 3 report says responded to Iran's late
+  August attacks on U.S. forces. Targets included oil tankers belonging to the National Iranian Oil
+  Company. The report cites Article II. No new authorization for force is identified in the sources
+  reviewed.
+description: "The September 3, 2026 report says: 'At my direction, United States Armed Forces
+  responded to Iran's late August 2026 attacks against United States Armed Forces with defensive
+  strikes against targets within Iran and Iranian territorial waters including unmanned surface
+  vessels, minelaying capabilities, radars, integrated air-defense systems, small boats engaged in
+  mining operations, oil tankers belonging to the National Iranian Oil Company, and command and
+  control capabilities.' The House Document caption cites 50 U.S.C. 1543(c). The report says forces
+  'remain postured to take further military action' to ensure Iran 'and Iranian aligned militia
+  groups cease being a threat.' Congress after this date: the House agreed H.Con.Res. 93 on
+  September 15 (220 to 204); the Senate rejected H.Con.Res. 89 on September 24 (49 to 50) and
+  H.Con.Res. 93 on November 19 (48 to 51). These resolutions concern hostilities with Iran in
+  general; none names this action, so they are context, not findings about it."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+defense_claimed: '"I directed these military actions consistent with my responsibility to protect
+  Americans and United States interests both at home and abroad and in furtherance of United States
+  national security and foreign policy interests. I acted pursuant to my constitutional authority as
+  Commander in Chief and as Chief Executive to conduct United States foreign relations." The strikes
+  "were limited, measured, planned, and executed in a manner designed to minimize civilian
+  casualties." (H.R. Doc. 119-193, September 3, 2026.)'
+provisions:
+  - PROV-const-art1-s8-c11
+  - PROV-const-art2-s2-c1
+  - PROV-usc-50-1541-1548
+legal_status: contested
+status: contested
+sources:
+  - SRC-house-doc-119-193
+  - SRC-senate-dems-2026-06-07-wpr-letter-to-trump
+  - SRC-senate-rollcall-119-2-00244
+  - SRC-senate-rollcall-119-2-00269
+  - SRC-house-rollcall-119-2-0307
+notes: Drafted 2026-11-19. The late-August Iranian attacks are described only in the President's
+  report. Later U.S. strikes (early and mid-November 2026, Qeshm Island) are reported in the press
+  but no presidential report or other official source for them was found, so they are not recorded.
+verification:
+  status: draft

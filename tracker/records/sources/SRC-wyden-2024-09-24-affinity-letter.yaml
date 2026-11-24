@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-wyden-2024-09-24-affinity-letter
+title: Letter from Chairman Wyden, Senate Committee on Finance, to Affinity Partners Chief Legal
+  Officer Chad Mizelle (Sept. 24, 2024)
+url: https://www.finance.senate.gov/imo/media/doc/chairman_wyden_to_affinity_partnerspdf.pdf
+source_type: government_publication
+publisher: U.S. Senate Committee on Finance
+published_on: 2024-09-24
+retrieved_on: 2026-11-19
+content_sha256: e753bdd99a262ee0719f397d3df01ac568baddcad74df3633cd7e2ab3a73e8c6
+verification:
+  status: cited

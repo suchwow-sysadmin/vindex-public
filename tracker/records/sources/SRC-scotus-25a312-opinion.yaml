@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-25a312-opinion
+title: >-
+  Trump v. Cook, No. 25A312 (opinion of the Court, concurrences and dissents, June 29, 2026)
+url: https://www.supremecourt.gov/opinions/25pdf/25a312_5468.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: "2026-06-29"
+retrieved_on: "2026-11-19"
+content_sha256: 99c7f2d38490b63529fb021cf37a87396b94314e9132409fcf4cf14f928e3337
+verification:
+  status: cited

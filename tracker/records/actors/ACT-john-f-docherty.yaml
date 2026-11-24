@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-john-f-docherty
+name: John F. Docherty
+actor_type: person
+offices:
+  - title: United States Magistrate Judge
+    body: U.S. District Court for the District of Minnesota
+    branch: judicial
+sources:
+  - SRC-mnd-26mj206-order-2026-02-24
+notes: "Signed the Feb. 24, 2026 and Mar. 6, 2026 orders on the search warrant applications in Nos. 26-mj-205 to 26-mj-209 (signature block: 'United States Magistrate Judge'). Recorded as a judge, not an accused official. Start date not stated."
+verification:
+  status: draft

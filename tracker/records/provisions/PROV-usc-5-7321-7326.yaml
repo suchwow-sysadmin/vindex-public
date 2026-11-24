@@ -1,0 +1,16 @@
+kind: Provision
+id: PROV-usc-5-7321-7326
+title: Hatch Act
+provision_type: statute
+citation: 5 U.S.C. §§ 7321–7326
+bluebook:
+  title: 5
+  code: U.S.C.
+  sections: "7321"
+  sections_to: "7326"
+text_excerpt: use his official authority or influence for the purpose of interfering with or
+  affecting the result of an election
+primary_source: SRC-lii-usc-5-7323
+notes: Excerpt is from § 7323, one section inside the cited range.
+verification:
+  status: cited

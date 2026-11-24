@@ -1,0 +1,19 @@
+kind: Decision
+id: DEC-2026-11-17-ddc-26mc144-omar-warrant-records-minute-order
+court: district_court
+court_name: U.S. District Court for the District of Columbia
+case_name: In re Application of Fourteen Press Organizations for Access to Sealed Search Warrant Records (consolidated with Nos. 26-mc-145 and 26-mc-147)
+docket_number: 1:26-mc-00144 (JEB)
+decision_date: 2026-11-17
+docket_type: other
+order_type: other
+reasoning_provided: false
+citation: In re Application of Fourteen Press Organizations for Access to Sealed Search Warrant Records, No. 1:26-mc-00144 (JEB), Minute Order (D.D.C. Nov. 17, 2026)
+summary: "Chief Judge Boasberg ordered, after a hearing: \"1) By November 20, 2026, the Government shall submit to the Court ex parte all documents on the SW docket (excluding the search-warrant affidavit, but including the docket sheet) in redboxed and redacted forms; 2) Absent a stay, the Court will publish the documents in redacted form on its website no earlier than 5:00 p.m. on November 23, 2026;\" and set November 30, 2026 for applicants' responses to the redactions. The search-warrant affidavit is excluded from the release."
+judges:
+  - ACT-james-e-boasberg
+sources:
+  - SRC-ddc-26mc144-minute-order-2026-11-17
+notes: A minute order with no reasoning. The order does not name Rep. Omar; the connection to the October 12, 2026 search of her residence comes from the government's own filing in the consolidated case No. 26-mc-147 (SRC-ddc-26mc147-gov-motion-2026-10-21). The copy fetched is a notice of electronic filing hosted by Judicial Watch, not the court's own site. As of 2026-11-19 the redacted documents had not been published.
+verification:
+  status: draft

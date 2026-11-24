@@ -1,0 +1,20 @@
+kind: Actor
+id: ACT-kristi-noem
+name: Kristi Noem
+actor_type: person
+offices:
+  - title: Secretary of Homeland Security
+    body: United States Department of Homeland Security
+    branch: executive
+sources:
+  - SRC-scotus-24a949-opinion
+  - SRC-dccir-25-5452-opinion-2026-04-14
+  - SRC-ca1-dvd-opinion-2026-09-18
+notes: Named as Secretary of Homeland Security in the caption of Noem v. Abrego Garcia (Apr. 10,
+  2025). The D.C. Circuit's April 14, 2026 opinion calls her "then-Secretary of Homeland Security
+  Kristi Noem" and says the government identified her as the official responsible for the March 15,
+  2025 transfer decision. The First Circuit's September 18, 2026 opinion calls her "[former]
+  Secretary of Homeland Security Kristi Noem" and names Markwayne Mullin as DHS Secretary. Start and
+  end dates are not stated in the sources reviewed.
+verification:
+  status: draft

@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-garcia-wyden-2026-03-19-affinity-letter
+title: Letter from Ranking Members Garcia (House Oversight) and Wyden (Senate Finance) to Affinity
+  Partners (Mar. 19, 2026)
+url: https://oversightdemocrats.house.gov/imo/media/doc/2026-03-19garciawydenlettertoaffinitypartnersrekushnerfundraisingfinal.pdf
+source_type: government_publication
+publisher: House Committee on Oversight and Government Reform (minority) and Senate Committee on
+  Finance (minority)
+published_on: 2026-03-19
+retrieved_on: 2026-11-19
+content_sha256: 5bf605baabbc59fed5d6e9882068da7c91ae48bf26a25783bcc2f452f0a5e417
+verification:
+  status: cited

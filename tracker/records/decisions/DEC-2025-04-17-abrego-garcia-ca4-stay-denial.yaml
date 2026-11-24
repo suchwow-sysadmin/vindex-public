@@ -1,0 +1,31 @@
+kind: Decision
+id: DEC-2025-04-17-abrego-garcia-ca4-stay-denial
+court: court_of_appeals
+court_name: U.S. Court of Appeals for the Fourth Circuit
+case_name: Abrego Garcia v. Noem
+docket_number: 25-1404
+decision_date: 2025-04-17
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: No. 25-1404, 2025 WL 1135112 (4th Cir. Apr. 17, 2025)
+summary: "Order of Judge Wilkinson, joined by Judges King and Thacker: \"the court denies the motion
+  for an emergency stay pending appeal and for a writ of mandamus.\" On what the Supreme Court
+  required: \"The Supreme Court's decision does not, however, allow the government to do essentially
+  nothing.\" \"'Facilitate' is an active verb. It requires that steps be taken as the Supreme Court
+  has made perfectly clear.\" The Government's position as the order quotes it: that all it must do
+  is \"remove any domestic barriers to [Abrego Garcia's] return.\" The order rejects that:
+  \"Facilitation does not permit the admittedly erroneous deportation of an individual to the one
+  country's prisons that the withholding order forbids and, further, to do so in disregard of a
+  court order that the government not so subtly spurns.\""
+judges:
+  - ACT-j-harvie-wilkinson-iii
+  - ACT-robert-b-king
+  - ACT-stephanie-d-thacker
+sources:
+  - SRC-ca4-abrego-order-2025-04-17
+notes: The order says the Government "has conceded that Abrego Garcia was wrongly or 'mistakenly'
+  deported." The remark that the Government "not so subtly spurns" a court order is the panel's
+  characterization in a stay denial, not a contempt finding.
+verification:
+  status: draft

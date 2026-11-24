@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-rollcall-119-2-00113
+title: "U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 113: Motion to Discharge S.J.Res. 184, Iran hostilities (Apr. 30, 2026)"
+url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00113.htm
+source_type: government_publication
+publisher: U.S. Senate
+published_on: 2026-04-30
+retrieved_on: 2026-11-19
+content_sha256: e9ad8fa0158396a4bf0a05a0f6efc4f187dd409b678accd1051e1a47482f32b9
+verification:
+  status: cited

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ddc-2025-09-03-avac-global-health-opinion
+title: 'AIDS Vaccine Advocacy Coalition v. Department of State, Nos. 25-cv-400 and 25-cv-402 (D.D.C. Sept. 3, 2025), Memorandum Opinion and Order (Doc. 139)'
+url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00402/pdf/USCOURTS-dcd-1_25-cv-00402-5.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Columbia, via GovInfo
+published_on: 2025-09-03
+retrieved_on: 2026-11-19
+content_sha256: ad0aa9e286d046e095b2bf867f5f4a02c3b5f351557319d952d2b0c1178fbf5f
+verification:
+  status: cited

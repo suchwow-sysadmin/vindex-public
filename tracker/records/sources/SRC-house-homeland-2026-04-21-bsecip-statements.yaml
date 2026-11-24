@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-house-homeland-2026-04-21-bsecip-statements
+title: >-
+  House Homeland Security Committee subcommittee hearing, Online Scams, Crypto Fraud, and Digital Extortion (Apr. 21, 2026): witness statements for the record
+url: https://homeland.house.gov/wp-content/uploads/2026/04/2026-04-21-BSECIP-Hearing.pdf
+source_type: testimony
+publisher: U.S. House Committee on Homeland Security
+published_on: "2026-04-21"
+retrieved_on: "2026-11-19"
+content_sha256: 62243616ce3b7ef95eafb0dba67442da157e0a6171b8aa0a2078c4bd8d830797
+verification:
+  status: cited

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-truthsocial-2025-02-21-trump-caine-nomination
+title: "Donald J. Trump, Truth Social post announcing the nomination of Dan Caine and five further nominations (status JSON, posted 2025-02-22T00:30:11Z)"
+url: https://truthsocial.com/api/v1/statuses/114044712489265353
+source_type: government_publication
+publisher: "Donald J. Trump (@realDonaldTrump), Truth Social; public status JSON fetched from the page origin in a browser; the post page is https://truthsocial.com/@realDonaldTrump/posts/114044712489265353"
+published_on: 2025-02-21
+retrieved_on: 2026-11-19
+content_sha256: 8e71f56d7e7722b4fc7cd3c5991c4fbc157559e966515b81a25b1261d9b7f4fb
+verification:
+  status: cited

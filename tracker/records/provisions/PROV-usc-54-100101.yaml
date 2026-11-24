@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-54-100101
+title: "National Park Service Organic Act: conservation purpose"
+provision_type: statute
+citation: "54 U.S.C. § 100101"
+bluebook:
+  title: 54
+  code: "U.S.C."
+  sections: "100101"
+text_excerpt: "to conserve the scenery, natural and historic objects, and wild life in the System units"
+primary_source: SRC-lii-usc-54-100101
+notes: "Excerpt is from subsection (a). The government relies on it, per the Chief Justice's dissent in No. 26A203; the district court and D.C. Circuit majority found it did not authorize the ballroom."
+verification:
+  status: cited

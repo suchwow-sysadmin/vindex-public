@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://vindex.local/schema/Source", "type": "object", "additionalProperties": false,
+  "required": ["kind", "id", "title", "url", "source_type", "verification"],
+  "properties": {
+    "kind": { "const": "Source" },
+    "id": { "$ref": "common#/$defs/srcId" },
+    "title": { "$ref": "common#/$defs/text" },
+    "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+    "source_type": { "enum": ["primary_law", "court_filing", "court_opinion", "government_publication", "news", "legal_analysis", "academic", "testimony", "other"] },
+    "publisher": { "type": "string" },
+    "published_on": { "$ref": "common#/$defs/date" },
+    "retrieved_on": { "$ref": "common#/$defs/date" },
+    "archive_url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+    "content_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "verification": { "$ref": "common#/$defs/verification" }
+  },
+  "allOf": [
+    { "if": { "properties": { "verification": { "properties": { "status": { "enum": ["cited", "verified"] } }, "required": ["status"] } } },
+      "then": { "required": ["retrieved_on", "content_sha256"] } },
+    { "if": { "properties": { "verification": { "properties": { "status": { "const": "verified" } }, "required": ["status"] } } },
+      "then": { "required": ["archive_url"] } }
+  ]
+}

@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-const-art2-s2-c3
+title: Recess Appointments Clause
+provision_type: constitution
+citation: U.S. Const. art. II, § 2, cl. 3
+bluebook:
+  article: 2
+  section: 2
+  clause: 3
+text_excerpt: The President shall have Power to fill up all Vacancies that may happen during the
+  Recess of the Senate
+primary_source: SRC-nara-constitution-transcript
+verification:
+  status: cited

@@ -1,0 +1,64 @@
+kind: Decision
+id: DEC-2025-05-22-trump-v-wilcox
+case_name: Trump v. Wilcox
+docket_number: 24A966
+decision_date: "2025-05-22"
+docket_type: shadow
+order_type: stay
+reasoning_provided: true
+citation: >-
+  Trump v. Wilcox, 605 U.S. ___ (May 22, 2025) (order; Kagan, J., dissenting)
+summary: >-
+  The Court stayed the D.D.C. orders reinstating a member of the NLRB and a member of the MSPB: "The
+  application for stay presented to THE CHIEF JUSTICE and by him referred to the Court is granted."
+  On the merits it said: "But we do not ultimately decide in this posture whether the NLRB or MSPB
+  falls within such a recognized exception; that question is better left for resolution after full
+  briefing and argument."
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-elena-kagan
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+    noted_dissent: true
+dissents:
+  - author: ACT-elena-kagan
+    joined_by:
+      - ACT-sonia-sotomayor
+      - ACT-ketanji-brown-jackson
+    key_quotes:
+      - >-
+        Our Humphrey’s decision remains good law, and it forecloses both the President’s firings and
+        the Court’s decision to award emergency relief.
+    precedents_cited:
+      - PROV-case-humphreys-executor
+sources:
+  - SRC-scotus-24a966-order
+  - SRC-scotus-docket-24a966
+notes: >-
+  Vote as stated: "JUSTICE KAGAN, with whom JUSTICE SOTOMAYOR and JUSTICE JACKSON join, dissenting
+  from the grant of the application for stay." The order does not name the other six. The order does
+  not mention overruling Humphrey's Executor, so no PrecedentViolation record is made for it. The
+  dissent says: "Our Humphrey’s decision remains good law, and it forecloses both the President’s
+  firings and the Court’s decision to award emergency relief." (the dissent's view, not the
+  order's). The order treats the Federal Reserve separately: "The Federal Reserve is a uniquely
+  structured, quasi-private entity that follows in the distinct historical tradition of the First
+  and Second Banks of the United States."
+verification:
+  status: draft

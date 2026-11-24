@@ -1,0 +1,50 @@
+kind: Violation
+id: VIO-2025-01-17-trump-meme-coin
+title: Trump announced $TRUMP before taking office; lawmakers raised foreign-emoluments concerns
+date_occurred: 2025-01-17
+branch: executive
+category: CAT-emoluments
+severity: high
+summary: On January 17, 2025, President-elect Donald Trump announced the $TRUMP meme coin. The
+  issuer's site says CIC Digital LLC, an affiliate of The Trump Organization, and Fight Fight Fight
+  LLC collectively own 80% of the supply, subject to a three-year unlocking schedule. In a January 22
+  letter released January 23, Senator Elizabeth Warren and Representative Jake Auchincloss warned
+  that purchases by foreign governments could benefit Trump-linked businesses. The sources reviewed
+  do not establish that Trump accepted a benefit from a foreign government while in office.
+description: The Foreign Emoluments Clause bars accepting a benefit from a foreign state without the
+  consent of Congress. Trump took office at noon Eastern on January 20, 2025, so the clause could
+  reach only benefits received after that. An allegation needs a dated in-office receipt traced to a
+  foreign state; none is identified here. OGE told the lawmakers on February 7, 2025 that the primary
+  conflict-of-interest statute does not apply to the President and that oversight of presidential
+  ethics rests with Congress.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+defense_claimed: The issuer describes the coin as an expression of support that is not political and
+  not an investment. Ordinary market trades are arguably not emoluments, and no foreign-state payment
+  to Trump has been identified.
+provisions:
+  - PROV-const-art1-s9-c8
+loopholes:
+  - LOOP-emoluments-enforcement
+legal_status: alleged
+status: contested
+sources:
+  - SRC-senate-banking-2025-01-23-meme-coin-letter
+  - SRC-reuters-2025-01-20-trump-coin-ethics
+  - SRC-bbc-2025-01-18-trump-meme-coin
+  - SRC-gettrumpmemes-issuer-page
+  - SRC-oge-2025-02-07-warren-letter
+notes: "Revised 2026-11-18 after adversarial review (an AI-assisted opposing-counsel review). The reviewer's verdict was that this should NOT be a
+  Violation record. It is an ethics risk tied to a pre-office act, and a violation needs a traced,
+  dated in-office benefit from a foreign state. DECISION 2026-11-19 (maintainer): it stays a Violation,
+  because the coin entangles with many other flows and those make it count. It remains legal_status
+  alleged and verification draft. To hold up under review, link post-inauguration foreign-state
+  payments to it as Payment records as they are sourced. Changes made: dropped the Domestic
+  Emoluments Clause (no government payer alleged); attributed the 80% to the issuer as a collective
+  allocation, not Trump's holdings or cash received; dropped the vague 'trading took off Saturday'.
+  The issuer page as retrieved 2026-11-18 says 'Trump Cards' where launch-era copy said $TRUMP; the
+  launch-era allocation still needs an archived copy. The PDFs (OGE letter) were hashed but read via
+  the reviewer's extraction, not by the record's author."
+verification:
+  status: draft

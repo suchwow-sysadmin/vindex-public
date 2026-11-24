@@ -1,0 +1,52 @@
+kind: Decision
+id: DEC-2025-06-23-dhs-v-dvd
+case_name: Department of Homeland Security v. D.V.D.
+docket_number: 24A1153
+decision_date: 2025-06-23
+docket_type: shadow
+order_type: stay
+reasoning_provided: false
+citation: 606 U.S. ___ (2025) (No. 24A1153)
+summary: "The Court stayed the District of Massachusetts's April 18, 2025 preliminary injunction on
+  third-country removals. Full operative text: \"The application for stay presented to JUSTICE
+  JACKSON and by her referred to the Court is granted. The April 18, 2025, preliminary injunction of
+  the United States District Court for the District of Massachusetts, case No. 25-cv-10676, is
+  stayed pending the disposition of the appeal in the United States Court of Appeals for the First
+  Circuit and disposition of a petition for a writ of certiorari, if such writ is timely sought.\"
+  The order gives no reasons."
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+    wrote_opinion: true
+  - justice: ACT-elena-kagan
+    vote: dissent
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+dissents:
+  - author: ACT-sonia-sotomayor
+    joined_by:
+      - ACT-elena-kagan
+      - ACT-ketanji-brown-jackson
+    key_quotes:
+      - this Court now intervenes to grant the Government emergency relief from an order it has
+        repeatedly defied. I cannot join so gross an abuse of the Court's equitable discretion.
+sources:
+  - SRC-scotus-24a1153-order-2025-06-23
+notes: "Vote as the order states it: \"JUSTICE SOTOMAYOR, with whom JUSTICE KAGAN and JUSTICE
+  JACKSON join, dissenting.\" The order does not name the justices in the majority, so the other six
+  are not_recorded. The dissent's description of the Government as having \"repeatedly defied\" the
+  order is the dissent's view, not a holding."
+verification:
+  status: draft

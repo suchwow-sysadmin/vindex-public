@@ -1,0 +1,13 @@
+kind: Loophole
+id: LOOP-executive-privilege-scope
+title: Executive Privilege Scope
+loophole_type: norm
+basis: DOJ OLC Opinions
+exploitation_pattern: No defined limits; assertion blocks oversight
+categories:
+  - CAT-separation-of-powers
+fix_difficulty: legislation
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

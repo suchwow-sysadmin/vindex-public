@@ -1,0 +1,60 @@
+kind: Decision
+id: DEC-2025-09-22-trump-v-slaughter-stay
+case_name: Trump v. Slaughter
+docket_number: 25A264
+decision_date: "2025-09-22"
+docket_type: shadow
+order_type: stay
+reasoning_provided: true
+citation: >-
+  Trump v. Slaughter, 606 U.S. ___ (Sept. 22, 2025) (order; Kagan, J., dissenting)
+summary: >-
+  The Court stayed the D.D.C. order and granted certiorari before judgment: "The application is also
+  treated as a petition for a writ of certiorari before judgment, and the petition is granted."
+  Question presented: "Whether the statutory removal protections for members of the Federal Trade
+  Commission violate the separation of powers and, if so, whether Humphrey’s Executor v. United
+  States, 295 U. S. 602 (1935), should be overruled."
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-elena-kagan
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+    noted_dissent: true
+dissents:
+  - author: ACT-elena-kagan
+    joined_by:
+      - ACT-sonia-sotomayor
+      - ACT-ketanji-brown-jackson
+    key_quotes:
+      - >-
+        Under existing law, what Congress said goes—as this Court unanimously decided nearly a
+        century ago.
+    precedents_cited:
+      - PROV-case-humphreys-executor
+sources:
+  - SRC-scotus-25a264-order
+  - SRC-scotus-docket-25-332
+notes: >-
+  Vote as the docket states: "Justice Kagan, joined by Justice Sotomayor, and Justice Jackson,
+  dissents." The order does not name the other six. The second question presented: "(2) Whether a
+  federal court may prevent a person’s removal from public office, either through relief at equity
+  or at law."
+verification:
+  status: draft

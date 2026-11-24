@@ -1,0 +1,73 @@
+kind: Violation
+id: VIO-2025-03-18-ftc-commissioners-removal
+title: >-
+  FTC commissioners were removed in March 2025 without stated cause; the Supreme Court later held
+  the FTC removal protection unconstitutional
+date_occurred: "2025-03-18"
+branch: executive
+category: CAT-separation-of-powers
+severity: medium
+summary: >-
+  The FTC Act allows removal "for inefficiency, neglect of duty, or malfeasance in office" (15
+  U.S.C. 41). The district court found the removal of Commissioner Slaughter unlawful on July 17,
+  2025, but the Supreme Court reversed on June 29, 2026 and held "We hold that such protection from
+  removal is contrary to the separation of powers enshrined in the Constitution." No authority
+  currently finds the removal unlawful.
+description: >-
+  The Supreme Court's opinion: "He did not identify a cause under the statute." The district court
+  wrote: "Because the law on the removal of FTC Commissioners is clear, and for the reasons
+  explained below, the court will grant Ms. Slaughter’s motion for summary judgment and deny
+  Defendants’ cross-motion for summary judgment." The D.C. Circuit refused a stay on Sept. 2, 2025
+  ("The government has no likelihood of success on appeal given controlling and directly on point
+  Supreme Court precedent."). The Supreme Court stayed the district court's order on Sept. 22, 2025,
+  granted certiorari before judgment, and on June 29, 2026 reversed: "If anything more is left of
+  Humphrey’s, we overrule it."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-trent-morse
+    role: enabling
+  - actor: ACT-alvaro-bedoya
+    role: target
+  - actor: ACT-rebecca-slaughter
+    role: target
+defense_claimed: >-
+  From the government's application to the Supreme Court: "In this case, the lower courts have once
+  again ordered the reinstatement of a high-level officer wielding substantial executive authority
+  whom the President has determined should not exercise any executive power, let alone significant
+  rulemaking and enforcement powers."
+provisions:
+  - PROV-usc-15-41
+  - PROV-case-humphreys-executor
+decisions:
+  - DEC-2025-07-17-slaughter-v-trump-ddc
+  - DEC-2025-09-02-slaughter-v-trump-dc-cir
+  - DEC-2025-09-22-trump-v-slaughter-stay
+  - DEC-2026-06-29-trump-v-slaughter
+legal_status: contested
+status: resolved
+sources:
+  - SRC-scotus-25-332-opinion
+  - SRC-scotus-25a264-order
+  - SRC-scotus-25a264-application
+  - SRC-scotus-25a264-appendix
+  - SRC-govinfo-dcd-25-909-opinion
+  - SRC-scotus-docket-25-332
+  - SRC-lii-usc-15-41
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. History: the district court (D.D.C.,
+  Judge AliKhan, July 17, 2025) found the removal unlawful; that finding was reversed by the Supreme
+  Court on June 29, 2026, which held the FTC removal protection unconstitutional. legal_status is
+  contested because the highest court has held the statutory protection invalid, so no authority
+  currently finds a violation; the record stays so the removal and its litigation are traceable.
+  status is resolved because the Supreme Court has decided the question. The removal date (Mar. 18,
+  2025) is from the government's application ("The President removed respondent on March 18, 2025"),
+  which cites the complaint; the district court says only "March 2025". Commissioner Bedoya's claims
+  were dismissed as moot by the district court. The Supreme Court syllabus places the firing
+  earlier: "Soon after President Trump began his second term in January 2025, he fired the FTC’s two
+  Democratic appointees"; the district court and the application say March 2025, and this record
+  uses the application's date. The PrecedentViolation for the overruling is
+  PV-2026-06-29-trump-v-slaughter-humphreys-executor. Recorded as office-holders in
+  ACT-rebecca-slaughter and ACT-alvaro-bedoya.
+verification:
+  status: draft

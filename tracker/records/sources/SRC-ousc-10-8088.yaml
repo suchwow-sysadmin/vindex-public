@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-ousc-10-8088
+title: "10 U.S.C. § 8088, Judge Advocate General’s Corps: Office of the Judge Advocate General; Judge Advocate General; appointment, term, emoluments, duties (Office of the Law Revision Counsel)"
+url: https://uscode.house.gov/us/usc/119-120/t10/s8088/
+source_type: primary_law
+publisher: "Office of the Law Revision Counsel, U.S. House of Representatives"
+retrieved_on: 2026-11-19
+content_sha256: c54373f49b7849562bc3309a35b3a81d4b8278880c236a1b796345b7d9006391
+verification:
+  status: cited

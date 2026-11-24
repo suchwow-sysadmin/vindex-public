@@ -1,0 +1,114 @@
+kind: Violation
+id: VIO-2026-02-28-iran-operation-epic-fury
+title: Trump launched Operation Epic Fury against Iran without congressional authorization; the
+  administration says hostilities ended April 7
+date_occurred: 2026-02-28
+branch: executive
+category: CAT-separation-of-powers
+severity: critical
+summary: On February 28, 2026, U.S. forces began strikes across Iran at President Donald Trump's
+  direction. His March 2 report to Congress claimed Article II powers and invoked 50 U.S.C.
+  1543(a)(3) and (b). He ordered a ceasefire on April 7. On May 1, the 60-day mark, he wrote
+  Congress that 'the hostilities that began on February 28, 2026, have terminated.' Senators dispute
+  that. No authorization for force against Iran is identified in the sources reviewed. Congress has
+  voted repeatedly on war powers resolutions; both chambers agreed to H.Con.Res. 86 in June. No
+  court ruling and no public OLC opinion were found.
+description: "Three questions, kept apart. (1) Authorization: Article I, § 8, cl. 11 gives Congress
+  the war power. The President's March 2, 2026 report says he acted 'pursuant to my constitutional
+  authority as Commander in Chief and Chief Executive to conduct United States foreign relations.'
+  No statute authorizing force is cited. (2) The 60-day clock: 50 U.S.C. § 1544(b) requires
+  termination of the use of forces within 60 days after a report is submitted or required, absent
+  authorization or extension. The March 2 report was filed under § 1543(a)(3) and § 1543(b); sixty
+  days from March 2 is May 1 (my computation). On May 1 the President wrote the Speaker and the
+  President pro tempore that there had been 'no exchange of fire between United States Forces and
+  Iran since April 7, 2026' and that the hostilities 'have terminated.' Secretary Hegseth told the
+  Senate Armed Services Committee on April 30: 'we are in a ceasefire right now, which our
+  understanding means the 60-day clock pauses or stops in a ceasefire.' Thirty-eight Senate
+  Democrats answered on June 7 that 'hostilities have continued since February 28 and never
+  terminated' and asked for release of any OLC opinion on the point
+  (SRC-senate-dems-2026-06-07-wpr-letter-to-trump). The President's own later reports describe new
+  strikes after the ceasefire (recorded separately as VIO-2026-06-09-iran-post-ceasefire-strikes,
+  VIO-2026-06-26-iran-hormuz-response-strikes, VIO-2026-07-07-iran-hormuz-strikes and
+  VIO-2026-09-01-iran-defensive-strikes). (3) Congress. Senate: 15 recorded votes from March 4 to
+  November 19, 2026. Thirteen were rejected, including motions to discharge S.J.Res. 104 (47 to 53,
+  March 4), S.J.Res. 118 (47 to 53, March 18), S.J.Res. 116 (47 to 53, March 24), S.J.Res. 123 (47
+  to 52, April 15), S.J.Res. 114 (46 to 51, April 22), S.J.Res. 184 (47 to 50, April 30), S.J.Res.
+  163 (49 to 50, May 13), S.J.Res. 172 (47 to 48, June 16), S.J.Res. 180 (47 to 49, July 23),
+  S.J.Res. 181 (49 to 50, July 30). On May 19 the Senate agreed to discharge S.J.Res. 185 (50 to
+  47), but on June 24 the motion to proceed to it was rejected (47 to 50, 1 present). On June 23 the
+  Senate agreed to H.Con.Res. 86, 50 to 48. It rejected H.Con.Res. 89 on September 24 (49 to 50) and
+  H.Con.Res. 93 on November 19 (48 to 51). The roll-call titles describe these as directing removal
+  of forces from hostilities with Iran not authorized by Congress. A concurrent resolution is not
+  presented to the President; whether it has legal force is not established in the sources fetched.
+  House: six recorded votes. H.Con.Res. 38 failed 212 to 219 (March 5), H.Con.Res. 40 failed 213 to
+  214 (April 16), H.Con.Res. 75 failed 212 to 212 (May 14), H.Con.Res. 86 passed 215 to 208 (June
+  3), H.Con.Res. 89 passed 214 to 208 (July 23), H.Con.Res. 93 passed 220 to 204 (September 15).
+  Courts: no ruling found. A suit, National Iranian American Council Action v. Trump, No.
+  1:26-cv-03331 (D.D.C., filed Sept. 24, 2026), is reported pending, but the docket could not be
+  fetched (see notes)."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pete-hegseth
+    role: enabling
+defense_claimed: '"I directed this military action consistent with my responsibility to protect
+  Americans and United States interests both at home and abroad and in furtherance of United States
+  national security and foreign policy interests. I acted pursuant to my constitutional authority as
+  Commander in Chief and Chief Executive to conduct United States foreign relations." The strikes
+  "were undertaken to protect United States forces in the region, protect the United States
+  homeland, advance vital United States national interests, including ensuring the free flow of
+  maritime commerce through the Strait of Hormuz, and in collective self-defense of our regional
+  allies, including Israel." (H.R. Doc. 119-139, March 2, 2026.) On the 60-day clock: "The
+  hostilities that began on February 28, 2026, have terminated." (Letter of May 1, 2026.)'
+provisions:
+  - PROV-const-art1-s8-c11
+  - PROV-const-art2-s2-c1
+  - PROV-usc-50-1541-1548
+loopholes:
+  - LOOP-war-powers-60-day-clock
+legal_status: contested
+status: contested
+sources:
+  - SRC-house-doc-119-139
+  - SRC-whitehouse-2026-05-01-wpr-letter-iran-hostilities-terminated
+  - SRC-sasc-2026-04-30-dod-budget-hearing-transcript
+  - SRC-senate-dems-2026-06-07-wpr-letter-to-trump
+  - SRC-crec-2026-09-15-h5637-massie-hegseth-impeachment-notice
+  - SRC-boardofpeace-announcements
+  - SRC-senate-rollcall-119-2-00046
+  - SRC-senate-rollcall-119-2-00058
+  - SRC-senate-rollcall-119-2-00069
+  - SRC-senate-rollcall-119-2-00079
+  - SRC-senate-rollcall-119-2-00088
+  - SRC-senate-rollcall-119-2-00113
+  - SRC-senate-rollcall-119-2-00118
+  - SRC-senate-rollcall-119-2-00129
+  - SRC-senate-rollcall-119-2-00174
+  - SRC-senate-rollcall-119-2-00184
+  - SRC-senate-rollcall-119-2-00192
+  - SRC-senate-rollcall-119-2-00207
+  - SRC-senate-rollcall-119-2-00216
+  - SRC-senate-rollcall-119-2-00244
+  - SRC-senate-rollcall-119-2-00269
+  - SRC-house-rollcall-119-2-0085
+  - SRC-house-rollcall-119-2-0114
+  - SRC-house-rollcall-119-2-0170
+  - SRC-house-rollcall-119-2-0199
+  - SRC-house-rollcall-119-2-0282
+  - SRC-house-rollcall-119-2-0307
+notes: "Drafted 2026-11-19 from fetched official documents only. 'Board of Peace': the Board's own
+  page shows entries on January 16 and 22, 2026, all about Gaza; strikes began February 28. Nothing
+  fetched links the Board of Peace to the Iran action; the two are related by date only. Hegseth as enabling actor rests on his SASC
+  testimony (SRC-sasc-2026-04-30-dod-budget-hearing-transcript), where he states the
+  administration's clock position and describes the blockade, and on Rep. Massie's notice of
+  articles of impeachment (SRC-crec-2026-09-15-h5637-massie-hegseth-impeachment-notice), which is an
+  allegation by a Member, not a finding. The Department of War transcripts that describe his
+  operational role (war.gov) refused scripted download and are not cited. The State Department Legal
+  Adviser statement of April 21, 2026 (state.gov) also refused download. Open: OLC opinion (senators
+  asked for it on June 7; none found public); NIAC Action docket (CourtListener refused scripted
+  download); casualty and cost figures; the 60-day extension certification (the Massie notice says
+  none was submitted by May 1; not verified here); consultation records. The post-ceasefire strikes
+  are recorded as separate Violations; whether they are new hostilities or a continuation of these
+  is the disputed question above."
+verification:
+  status: draft

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-defensenews-2025-05-20-meink-qatar-jet
+title: Meink vows security as Qatar-gifted jet turned into Air Force One (Defense News)
+url: https://www.defensenews.com/air/2025/05/20/meink-vows-security-as-qatar-gifted-jet-turned-into-air-force-one
+source_type: news
+publisher: Defense News
+published_on: 2025-05-20
+retrieved_on: 2026-11-19
+content_sha256: 5e304b68eba49b9934bb78559d2bb5f9210e862d4038767353a9163be0910bad
+verification:
+  status: cited

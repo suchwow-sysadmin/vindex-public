@@ -1,0 +1,16 @@
+kind: Actor
+id: ACT-gwynne-wilcox
+name: Gwynne Wilcox
+actor_type: person
+offices:
+  - title: Member
+    body: National Labor Relations Board
+    branch: executive
+sources:
+  - SRC-govinfo-dcd-25-334-opinion
+notes: >-
+  Second five-year term from a Senate confirmation in September 2023 (Wilcox opinion). Purportedly
+  terminated Jan. 27, 2025; the lawfulness of that removal is the subject of
+  VIO-2025-01-27-nlrb-member-wilcox-removal. Office-holding record only.
+verification:
+  status: draft

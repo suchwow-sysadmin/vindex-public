@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-cameron-mcgowan-currie
+name: Cameron McGowan Currie
+actor_type: person
+offices:
+  - title: >-
+      Senior United States District Judge (District of South Carolina), sitting by designation in
+      the Eastern District of Virginia
+    body: United States District Court
+    branch: judicial
+sources:
+  - SRC-courtlistener-vaed-25cr272-comey-opinion-2025-11-24
+notes: Signed the Nov. 24, 2025 opinions in United States v. Comey and United States v. James. Listed as a judge on decision records only.
+verification:
+  status: draft

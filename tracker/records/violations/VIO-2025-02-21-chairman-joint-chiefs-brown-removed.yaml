@@ -1,0 +1,80 @@
+kind: Violation
+id: VIO-2025-02-21-chairman-joint-chiefs-brown-removed
+title: >-
+  Chairman of the Joint Chiefs of Staff Gen. Brown was replaced on February 21, 2025 with no
+  reason stated in official records
+date_occurred: "2025-02-21"
+date_discovered: "2025-02-21"
+branch: executive
+category: CAT-separation-of-powers
+severity: medium
+summary: >-
+  On the evening of Feb. 21, 2025 the President announced on Truth Social that he was nominating
+  Lt. Gen. Dan Caine to be the next Chairman of the Joint Chiefs of Staff, and the Secretary of
+  Defense’s release the same evening called Gen. Charles Q. Brown, Jr. "the outgoing Chairman".
+  Neither official record gives a reason for ending Brown’s service and neither uses the word
+  fired or removed; the AP, secondary only, reports he was fired. The legal question: 10 U.S.C. §
+  152(a)(1) says the Chairman "serves at the pleasure of the President for a term of four years",
+  so the statute points toward presidential authority to end the service at will, and no court or
+  official body has said otherwise. No legal requirement shown unmet in the records fetched; this
+  is recorded as alleged because the removal is the act, not because any authority found a
+  violation. A second question is whether the replacement met § 152(b)(1), which requires prior
+  service as Vice Chairman, a service chief or a combatant commander unless the President waives
+  it under § 152(b)(2); the records fetched do not show whether a waiver determination was made.
+  No official statement fetched raises civilian control or nonpartisanship.
+description: >-
+  Announcement and date. The President’s Truth Social post (status JSON, created
+  2025-02-22T00:30:11Z, which is 7:30 p.m. Eastern on Feb. 21) says: "I want to thank General
+  Charles “CQ” Brown for his over 40 years of service to our country, including as our current
+  Chairman of the Joint Chiefs of Staff." and "Today, I am honored to announce that I am
+  nominating Air Force Lieutenant General Dan “Razin” Caine to be the next Chairman of the Joint
+  Chiefs of Staff." The Department’s release of Feb. 21, 2025 says: "This evening the President
+  announced that he intends to nominate Lieutenant General Dan "Razin" Caine, USAF, for the
+  position of Chairman of the Joint Chiefs of Staff" and "The outgoing Chairman, Gen. Charles "CQ"
+  Brown, Jr., USAF, has served with distinction in a career spanning four decades of honorable
+  service." Stated reason: none in either record. Who decided: the official records show the
+  President announcing the successor and the Secretary of Defense issuing the release; they do not
+  say who decided to end Brown’s service. AP (secondary) says "President Donald Trump abruptly
+  fired Air Force Gen. CQ Brown Jr." Replacement and appointment: the Senate list shows PN27, "Lt.
+  Gen. John D. Caine (Retired), to be General", received 2025-03-10 and confirmed 2025-04-11;
+  Senate roll call 213 (April 11, 2025) records "Nomination Confirmed" with 60 yeas and 25 nays.
+  PN28 on the same list, "to be Major General", was received and confirmed on the same dates. The
+  committee hearing and committee vote are on congress.gov, which showed a bot challenge to a
+  scripted browser and was not used.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pete-hegseth
+    role: enabling
+  - actor: ACT-charles-q-brown-jr
+    role: target
+defense_claimed: >-
+  No reason in the President’s words or the Secretary’s release for Brown’s departure. The release
+  says only: "Under President Trump, we are putting in place new leadership that will focus our
+  military on its core mission of deterring, fighting and winning wars." On the replacement, the
+  release says: "General Caine embodies the warfighter ethos and is exactly the leader we need to
+  meet the moment." and the President’s post calls Caine "an accomplished pilot, national security
+  expert, successful entrepreneur, and a “warfighter” with significant interagency and special
+  operations experience."
+provisions:
+  - PROV-usc-10-152
+legal_status: alleged
+status: resolved
+sources:
+  - SRC-war-gov-2025-02-21-hegseth-general-officer-nominations
+  - SRC-truthsocial-2025-02-21-trump-caine-nomination
+  - SRC-senate-noms-confirmed-noncivilian-xml
+  - SRC-senate-rollcall-119-1-00213
+  - SRC-ap-2025-02-22-trump-fires-brown
+  - SRC-house-oversight-dems-2025-02-24-letter-dod-firings
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources. Removed officer: ACT-charles-q-brown-jr.
+  Replacement: ACT-john-d-caine. The schema has no field linking either to the violation. The
+  House Oversight Democrats’ letter of Feb. 24, 2025 is listed as context only; no statement above
+  rests on it. The AP says Caine "does not meet the legal requirements" of § 152(b)(1) absent a
+  waiver (secondary; the official record of his service was not fetched, and no waiver document
+  was found). Gaps: effective date of Brown’s departure, any written reason, any waiver, committee
+  action on PN27. status is resolved because the office has a Senate-confirmed successor, not
+  because any question above was answered.
+verification:
+  status: draft

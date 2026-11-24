@@ -1,0 +1,40 @@
+kind: Violation
+id: VIO-2026-02-24-doj-warrant-applications-for-journalists-lemon-fort-youtube-records
+title: DOJ applied twice for warrants for YouTube account records of journalists Don Lemon and Georgia Fort; a magistrate judge declined to sign and DOJ withdrew
+date_occurred: 2026-02-24
+branch: executive
+category: CAT-weaponized-justice
+severity: medium
+summary: On February 24, 2026, and again after amendment on March 6, 2026, a Homeland Security special agent applied to a magistrate judge in Minnesota for warrants for records of the YouTube accounts of Don Lemon and Georgia Fort, two of the nine defendants indicted over the January 18, 2026 protest at Cities Church in St. Paul. The judge declined to sign, finding no probable cause in the first round and that the Privacy Protection Act "potentially forbids" the warrants in the second. He wrote that DOJ's own press regulations appeared not to have been followed. The government withdrew the applications on March 26, 2026. The warrants were never issued. Whether the two were acting as journalists is disputed by the defendants and was not decided in the sources reviewed.
+description: >-
+  The applications and the two orders (SRC-mnd-26mj206-order-2026-02-24; SRC-mnd-26mj205-order-2026-03-06). Feb. 24 order: "None of the five applications establish probable cause to believe that evidence of a crime will be found in the places to be searched ... The applications are all DENIED." Of Ms. Fort's application: "There is no information at all in the indictment about defendant Georgia Fort having a YouTube channel." Mar. 6 order: "When the government presented these warrants, both originally and for re-presentment, it did not direct the Court’s attention to the Privacy Protection Act, 42 U.S.C. § 2000aa. It should have." And: "Almost none of the procedures set out in the regulations seem to have been followed in this case." The Court also wrote: "There is no indication that the government has plans to put a filter team in place or even that a filter team was considered, no indication that the government engaged in any negotiations with either YouTube or the defendants over the scope of the warrants, and no indication that use of subpoenas duces tecum was attempted before resort was made to search warrants."
+
+  Unsealing order, May 26, 2026 (SRC-mnd-26cr25-order-to-unseal-2026-05-26): "The Court found that three of the re-submitted warrants were subject to the Privacy Protection Act, 42 U.S.C. § 2000aa, that regulations promulgated by the U.S. Department of Justice appeared to not have been complied with ... On March 26, 2026, the United States notified the Court by email that it was withdrawing the search warrant applications." The same order records that "There was no such litigation because the United States withdrew the search warrant applications" and that the court therefore "will not express any views on these legal questions."
+
+  The prosecution. Per the court: "the grand jury indicted nine defendants for allegedly conspiring to interfere with the right to religious freedom at a place of worship in violation of 18 U.S.C. § 241 (Count One) and with injuring, intimidating, and interfering with the exercise of religious freedom at a place of worship in violation of 18 U.S.C. § 248(a)(2), (b), and 2(a) (Count Two)." The Mar. 6 order says the three YouTube defendants "were all, according to the search warrant application affidavits submitted by the government itself, preparing YouTube broadcasts about the events at Cities Church." The indictment itself, and the January 2026 arrests and complaint, were not fetched. This record does not assess the prosecution.
+actors:
+  - actor: ACT-us-doj
+    role: primary
+  - actor: ACT-us-dhs
+    role: primary
+defense_claimed: The government's May 15, 2026 response to the court's order to show cause was not fetched. The unsealing order says only that "The United States has taken the opportunity to express its views on some of the issues which this Court, in its March 6, 2026 Order, sought to clarify through adversarial litigation," and that the government "did not object to unsealing so long as Personally Identifiable Information ... was first redacted." No DOJ statement of why it sought the warrants was fetched. The Mar. 6 order reports that the government's own affidavits describe the three as preparing broadcasts.
+provisions:
+  - PROV-const-amend1-speech-press
+  - PROV-usc-42-2000aa
+  - PROV-cfr-28-50-10
+loopholes:
+  - LOOP-doj-news-media-guidelines-no-enforceable-rights
+decisions:
+  - DEC-2026-02-24-mnd-26mj205-209-docherty-denial-of-warrant-applications
+  - DEC-2026-03-06-mnd-26mj205-208-docherty-ppa-order
+legal_status: contested
+status: resolved
+sources:
+  - SRC-mnd-26mj206-order-2026-02-24
+  - SRC-mnd-26mj205-order-2026-03-06
+  - SRC-mnd-26cr25-order-to-unseal-2026-05-26
+  - SRC-lii-usc-42-2000aa
+  - SRC-ecfr-28-cfr-50-10
+notes: "Draft written 2026-11-19. 'legal_status: contested' because the court made findings about the applications (no probable cause for one, PPA concerns and apparent non-compliance with 28 C.F.R. § 50.10 for others) but held no adversarial proceeding and expressed no view on the legal questions; the defendants' filings, not fetched here, dispute that the affidavits were accurate. Mr. Lemon and Ms. Fort are named as the court names them; the other defendants are not recorded. 'status: resolved' refers to the warrant applications only; the prosecution is separate and was not assessed. The Attorney General's public post of January 30, 2026 about the arrests, referenced in a FOIA complaint, was not found in an official copy."
+verification:
+  status: draft

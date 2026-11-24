@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ddma-dvd-opinion-2025-04-18
+title: D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. Apr. 18, 2025), Memorandum and Order on class
+  certification and preliminary injunction, ECF No. 64
+url: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-10676/pdf/USCOURTS-mad-1_25-cv-10676-1.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Massachusetts, via GovInfo
+published_on: 2025-04-18
+retrieved_on: 2026-11-19
+content_sha256: 7a21b6dd8be2d60e36474091c7d98fd4b43022f5a0c4fa86242a7ca8f6f67fb2
+verification:
+  status: draft

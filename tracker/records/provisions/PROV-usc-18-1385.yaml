@@ -1,0 +1,16 @@
+kind: Provision
+id: PROV-usc-18-1385
+title: Posse Comitatus Act
+provision_type: statute
+citation: 18 U.S.C. § 1385
+bluebook:
+  title: 18
+  code: U.S.C.
+  sections: "1385"
+text_excerpt: Whoever, except in cases and under circumstances expressly authorized by the
+  Constitution or Act of Congress, willfully uses any part of the Army, the Navy, the Marine Corps,
+  the Air Force, or the Space Force as a posse comitatus or otherwise to execute the laws shall be
+  fined under this title or imprisoned not more than two years, or both.
+primary_source: SRC-ousc-18-1385
+verification:
+  status: cited

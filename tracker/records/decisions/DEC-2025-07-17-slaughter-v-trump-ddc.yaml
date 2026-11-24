@@ -1,0 +1,26 @@
+kind: Decision
+id: DEC-2025-07-17-slaughter-v-trump-ddc
+court: district_court
+court_name: United States District Court for the District of Columbia
+case_name: Slaughter v. Trump
+docket_number: 1:25-cv-00909 (LLA)
+decision_date: "2025-07-17"
+docket_type: final_judgment
+order_type: judgment
+reasoning_provided: true
+citation: Slaughter v. Trump, No. 25-909 (LLA) (D.D.C. July 17, 2025)
+summary: >-
+  "Because the law on the removal of FTC Commissioners is clear, and for the reasons explained
+  below, the court will grant Ms. Slaughter’s motion for summary judgment and deny Defendants’
+  cross-motion for summary judgment."
+judges:
+  - ACT-loren-l-alikhan
+sources:
+  - SRC-govinfo-dcd-25-909-opinion
+  - SRC-scotus-25a264-appendix
+notes: >-
+  Judge Loren L. AliKhan. The court dismissed Commissioner Bedoya's claims as moot (Conclusion).
+  Reversed by the Supreme Court on June 29, 2026 (DEC-2026-06-29-trump-v-slaughter). The July 24,
+  2025 order denying a stay is in SRC-scotus-25a264-appendix.
+verification:
+  status: draft

@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-senate-rollcall-menu-119-1
+title: U.S. Senate Roll Call Votes, 119th Congress, 1st Session (2025), vote list
+url: https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_1.htm
+source_type: government_publication
+publisher: U.S. Senate
+retrieved_on: 2026-11-19
+content_sha256: 70e5ba5a19dfd0a4109167cee293c5085c06f53fa4c5c08273f9b4d88b5d77fd
+verification:
+  status: cited

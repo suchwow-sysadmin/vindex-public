@@ -1,0 +1,11 @@
+kind: Actor
+id: ACT-us-border-patrol
+name: U.S. Border Patrol
+actor_type: institution
+sources:
+  - SRC-mnd-26cv628-opinion-2026-02-02
+  - SRC-dhs-x-2026-01-24-border-patrol-minneapolis-statement
+notes: >-
+  Component of CBP. The Jan. 24, 2026 DHS post says an individual approached US Border Patrol officers.
+verification:
+  status: draft

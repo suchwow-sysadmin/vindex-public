@@ -1,0 +1,29 @@
+kind: Decision
+id: DEC-2025-03-22-does-v-doj-ddc-discovery-order
+court: district_court
+court_name: United States District Court for the District of Columbia
+case_name: John and Jane Does 1-9 v. Department of Justice; Federal Bureau of Investigation Agents Association v. Department of Justice
+docket_number: 25-cv-325; 25-cv-328
+decision_date: "2025-03-22"
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: >-
+  John and Jane Does 1-9 v. Department of Justice, No. 25-cv-325 (JMC), ECF 38 (D.D.C. Mar. 22, 2025) (memorandum opinion and order on expedited discovery)
+summary: >-
+  Order granting limited expedited discovery. It sets out, from the plaintiffs' pleadings and attachments, the Jan.
+  31, 2025 "Terminations" memo, which "listed eight FBI employees by name and directed that they be terminated" and
+  directed the Acting FBI Director to identify "all current and former FBI personnel assigned at any time to
+  investigations and/or prosecutions relating to (1) events that occurred at or near the United States Capitol on
+  January 6, 2021; and (2) United States v. Haniyeh, et al., 24 Mag. 438 (S.D.N.Y.)."
+judges:
+  - ACT-jia-m-cobb
+sources:
+  - SRC-govinfo-dcd-25cv325-doe-opinion-2025-03-22
+notes: >-
+  A discovery order, not a ruling on whether the memo or the survey was lawful. The court states it "draws these
+  factual allegations from Plaintiffs' amended complaint, ECF 24, motion for preliminary injunction, ECF 25, and
+  attachments thereto." It also quotes Bove's Feb. 5, 2025 email to FBI personnel. Later rulings in these
+  cases were not fetched (the Jul. 17, 2025 opinion, ECF 54, was seen only on a non-government host and not recorded); that is a gap.
+verification:
+  status: draft

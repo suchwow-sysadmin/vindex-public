@@ -1,0 +1,70 @@
+kind: Violation
+id: VIO-2025-03-15-jgg-cecot-removals-without-process
+title: Venezuelan detainees were removed to a Salvadoran prison under the Alien Enemies Act with no
+  notice or chance to contest
+date_occurred: 2025-03-15
+branch: executive
+category: CAT-due-process
+severity: critical
+summary: On March 15 and 16, 2025 the Government removed people to El Salvador's Terrorism
+  Confinement Center solely under Proclamation 10903, without telling them of their designation or
+  that they could challenge it. On December 22, 2025 Chief Judge Boasberg held the class "received
+  constitutionally inadequate process." The Government appealed the remedial order that followed,
+  which has been stayed. The December 22 ruling had not been stayed or vacated in the sources
+  reviewed.
+description: "Holding: \"the Court holds that the entire class received constitutionally inadequate
+  process on the weekend of March 14–16, 2025, when class members were given no meaningful notice of
+  their AEA designations and no opportunity to challenge them.\" On the facts: \"They were not told
+  of their designation or informed that they could challenge it before being loaded onto planes and
+  shipped out of the United States mere hours after Proclamation 10903 was made public.\" The
+  Government's position as the court records it: it \"does not dispute that the Proclamation was the
+  sole basis for their removal,\" and \"At various points in this litigation, the Government itself
+  has not even contested that the detainees who now make up the CECOT class received inadequate
+  process prior to their removal.\" The Supreme Court had said on April 7, 2025 that such detainees
+  \"must receive notice\" allowing them \"to actually seek habeas relief in the proper venue before
+  such removal occurs.\" Remedy: on February 12, 2026 the court ordered the Government \"to
+  facilitate the return from third countries of those Plaintiffs who so desire,\" an order the
+  district court later stayed pending the Government's appeal (D.C. Cir. No. 26-5074). Not decided:
+  whether the Proclamation lawfully invoked the Act, or whether any individual is a gang member; the
+  plaintiffs did not ask for either ruling in that motion. The opinion's class is described
+  elsewhere as 137 people."
+actors:
+  - actor: ACT-kristi-noem
+    role: primary
+  - actor: ACT-donald-j-trump
+    role: enabling
+defense_claimed: The Government opposed class certification and jurisdiction in the December 2025
+  summary-judgment briefing; the opinion records its arguments that "habeas petitions are
+  incompatible with class actions" and that only a detainee or his "next friend" can bring an action
+  in habeas. The Supreme Court recorded that the Government "expressly agrees that 'TdA members
+  subject to removal under the Alien Enemies Act get judicial review.'" The Government's stated
+  position on the merits of the due-process claim is not set out in the sources reviewed; the court
+  says it did not contest the point at several stages.
+provisions:
+  - PROV-const-amend5-due-process
+  - PROV-usc-50-21-24
+loopholes:
+  - LOOP-mass-deportation-without-hearing
+decisions:
+  - DEC-2025-04-07-trump-v-jgg
+  - DEC-2025-05-16-aarp-v-trump
+  - DEC-2025-12-22-jgg-ddc-due-process-class
+  - DEC-2026-02-12-jgg-ddc-facilitate-return
+legal_status: found_by_court
+finding_source: DEC-2025-12-22-jgg-ddc-due-process-class
+status: contested
+sources:
+  - SRC-ddc-jgg-opinion-2025-12-22
+  - SRC-ddc-jgg-opinion-2026-02-12
+  - SRC-dccir-26-5074-joint-motion-2026-03-19
+  - SRC-scotus-24a931-opinion
+  - SRC-scotus-24a1007-opinion-2025-05-16
+notes: The finding is a district-court summary-judgment holding by a single judge; the remedy order
+  is stayed and on appeal. Trump is listed as enabling only because he issued Proclamation 10903 and
+  the Government does not dispute it was the sole basis for the removals; the court did not hold the
+  Proclamation unlawful. Noem is listed as the DHS Secretary and named defendant; the December 22
+  opinion attributes the conduct to "the Government." The stay of the February 12 order rests on the
+  March 19, 2026 joint motion, not the stay order itself. Draft written 2026-11-19 from fetched,
+  hashed sources only. This record concerns official conduct only and names no private person.
+verification:
+  status: draft

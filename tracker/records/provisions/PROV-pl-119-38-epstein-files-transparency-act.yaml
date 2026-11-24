@@ -1,0 +1,23 @@
+kind: Provision
+id: PROV-pl-119-38-epstein-files-transparency-act
+title: Epstein Files Transparency Act
+provision_type: other
+citation: Pub. L. No. 119-38, 139 Stat. 656 (2025)
+text_excerpt: >-
+  Not later than 30 days after the date of enactment of this Act, the Attorney General shall,
+  subject to subsection (b), make publicly available in a searchable and downloadable format all
+  unclassified records, documents, communications, and investigative materials in the possession of
+  the Department of Justice
+primary_source: SRC-govinfo-plaw-119-38
+notes: >-
+  H.R. 4405, approved Nov. 19, 2025. Excerpt is from sec. 2(a). Sec. 2(b)(1) bars withholding, delay
+  or redaction for embarrassment, reputational harm or political sensitivity; sec. 2(c)(1) lists
+  five permitted withholdings (victim privacy, CSAM, active investigation if narrowly tailored and
+  temporary, images of death or injury, properly classified material); sec. 2(c)(2) requires a
+  written justification for redactions published in the Federal Register and submitted to Congress;
+  sec. 3 requires a report to the Judiciary Committees within 15 days of completing the release.
+  provision_type is "other" because the Act is an uncodified public law and the validator's statute
+  renderer only handles U.S.C. citations. The govinfo page is the Statutes at Large print, with page
+  markers 139 Stat. 656-658. Not checked here for any later amendment.
+verification:
+  status: cited

@@ -1,0 +1,49 @@
+kind: Violation
+id: VIO-2025-06-21-iran-nuclear-facilities-strike
+title: Trump ordered U.S. strikes on three Iranian nuclear facilities; the Senate rejected a war
+  powers resolution
+date_occurred: 2025-06-21
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: On the night of June 21, 2025, U.S. forces struck three nuclear facilities in Iran at
+  President Donald Trump's direction. His June 23 report to Congress claimed his Article II powers
+  as the basis. No congressional authorization for force against Iran is identified in the sources
+  reviewed. On June 27 the Senate voted 47 to 53 against discharging S.J.Res. 59, a joint resolution
+  to direct removal of forces from hostilities against Iran. No court ruling and no public OLC
+  opinion on this strike were found.
+description: "Two questions, kept apart. (1) Authorization: Article I, § 8, cl. 11 gives Congress
+  the war power; the President's report relies on Article II and does not cite a statute authorizing
+  force. (2) War Powers Resolution duties: the House Document caption lists the report as made
+  'PURSUANT TO 50 U.S.C. 1543(a)(3)' and the letter is dated June 23, 2025, referred to the
+  Committee on Foreign Affairs the same day. Whether that met the 48-hour deadline depends on when
+  the clock started, which the report does not state. The report describes the strike as 'limited in
+  scope and purpose' and says it 'discretely targeted three Iranian nuclear facilities.' The same
+  strike is later called 'Operation MIDNIGHT HAMMER' in the President's March 2, 2026 report
+  (SRC-house-doc-119-139). Congress: Senate Vote 328 (June 27, 2025), motion to discharge S.J.Res.
+  59, rejected 47 to 53. No House roll call on this strike was found in the sources reviewed."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+defense_claimed: "\"The strike was taken to advance vital United States national interests, and in
+  collective self-defense of our ally, Israel, by eliminating Iran's nuclear program.\" \"I acted
+  pursuant to my constitutional authority as Commander in Chief and Chief Executive and pursuant to
+  my constitutional authority to conduct United States foreign relations.\" (H.R. Doc. 119-64, June
+  23, 2025.)"
+provisions:
+  - PROV-const-art1-s8-c11
+  - PROV-const-art2-s2-c1
+  - PROV-usc-50-1541-1548
+legal_status: contested
+status: resolved
+sources:
+  - SRC-house-doc-119-64
+  - SRC-senate-rollcall-119-1-00328
+  - SRC-house-doc-119-139
+notes: "Drafted 2026-11-19 from fetched official documents only. Report quoted directly from H.R.
+  Doc. 119-64. Gaps: any OLC opinion (none located); any House vote in 2025; consultation records;
+  whether the report met the 48-hour deadline; why S.J.Res. 59 is the only 2025 vote found (the 2025
+  Senate menu was searched for 'Iran' and returned one vote). Status 'resolved' means this single
+  strike ended; the later campaign is recorded separately."
+verification:
+  status: draft

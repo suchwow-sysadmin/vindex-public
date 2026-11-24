@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-dccir-26-5123-opinion-2026-08-07
+title: "National Trust for Historic Preservation v. National Park Service, No. 26-5123 (consolidated with 26-5134) (D.C. Cir. Aug. 7, 2026), opinion of Millett and Garcia, JJ., with Rao, J., dissenting"
+url: "https://media.cadc.uscourts.gov/opinions/docs/2026/08/26-5123.pdf"
+source_type: court_opinion
+publisher: "U.S. Court of Appeals for the D.C. Circuit"
+published_on: 2026-08-07
+retrieved_on: 2026-11-19
+content_sha256: a8049999f5ac67566f504874cbf486479350e9fb7462513fcca033ffda5eb770
+verification:
+  status: cited

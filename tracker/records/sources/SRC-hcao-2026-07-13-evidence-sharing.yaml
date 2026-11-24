@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-hcao-2026-07-13-evidence-sharing
+title: Hennepin County Attorney's Office announces two-way evidence sharing between state and federal agencies for Metro Surge shootings (July 13, 2026)
+url: https://www.hennepinattorney.org/news/news/2026/July/evidence-sharing
+source_type: government_publication
+publisher: Hennepin County Attorney's Office
+published_on: 2026-07-13
+retrieved_on: 2026-11-19
+content_sha256: 7152d2e4520bece526fd54842951239ecb4d8e3d63b740b214ed89604fd28811
+verification:
+  status: draft

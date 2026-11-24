@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-rollcall-119-2-0114
+title: "U.S. House of Representatives Roll Call 114, 119th Congress, 2nd Session: H.Con.Res. 40, Iran hostilities (Apr. 16, 2026)"
+url: https://clerk.house.gov/Votes/2026114
+source_type: government_publication
+publisher: Office of the Clerk, U.S. House of Representatives
+published_on: 2026-04-16
+retrieved_on: 2026-11-19
+content_sha256: cab34f2be8c4c442f54deb7746b0f3e9d3cbd0a8493a9f737b3e25f9f1512e4c
+verification:
+  status: cited

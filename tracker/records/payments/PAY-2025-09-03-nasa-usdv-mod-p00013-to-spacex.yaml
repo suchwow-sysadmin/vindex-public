@@ -1,0 +1,14 @@
+kind: Payment
+id: PAY-2025-09-03-nasa-usdv-mod-p00013-to-spacex
+payer: ACT-us-nasa
+payee: ACT-spacex
+amount: 325000000
+currency: USD
+date: 2025-09-03
+purpose: "NASA contract 80JSC024CA002, modification P00013: United States Deorbit Vehicle for the final deorbit of the International Space Station"
+basis: official_disclosure
+sources:
+  - SRC-usaspending-spacex-top-transactions-2025-01-20-to-2026-11-19
+notes: "This is one contract action (modification or order) that is also counted inside the fiscal-year aggregate for NASA and SpaceX; do not add the two. Action date 2025-09-03, after Musk's special Government employee service ended (2025-05-28, ACT-elon-musk). Award ID 80JSC024CA002, definitive contract, mod P00013. The transaction description in the response reads: 'DESIGN, DEVELOP, MANUFACTURE, TEST, INTEGRATE, ACHIEVE NASA ACCEPTANCE, DELIVER, AND SUSTAIN ITS UNITED STATES DEORBIT VEHICLE (USDV) SUCH THAT THE USDV CAN PERFORM THE FINAL DEORBIT OF THE INTERNATIONAL SPACE STATION (ISS)' (SRC-usaspending-spacex-top-transactions-2025-01-20-to-2026-11-19)."
+verification:
+  status: draft

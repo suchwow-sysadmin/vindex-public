@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-southcom-2025-12-12-pettus-assumes-command
+title: "Lt. Gen. Pettus Assumes Command of SOUTHCOM; Adm. Holsey Retires (news, Dec. 12, 2025)"
+url: https://www.southcom.mil/MEDIA/NEWS-ARTICLES/Article/4359115/lt-gen-pettus-assumes-command-of-southcom-adm-holsey-retires/
+source_type: government_publication
+publisher: "U.S. Southern Command Public Affairs (retrieved through a browser; the page spells the admiral Hosley once in the body)"
+published_on: 2025-12-12
+retrieved_on: 2026-11-19
+content_sha256: 9b1cbc4257bcce2dac1c87f6bc8dc84d60c63163959925e1a8fdd7b2e170c7ee
+verification:
+  status: cited

@@ -1,0 +1,33 @@
+kind: Decision
+id: DEC-2025-04-02-us-v-adams-sdny-rule48
+court: district_court
+court_name: United States District Court for the Southern District of New York
+case_name: United States v. Adams
+docket_number: 24-CR-556
+decision_date: "2025-04-02"
+docket_type: other
+order_type: dismissal
+reasoning_provided: true
+citation: >-
+  United States v. Adams, No. 24-CR-556 (DEH), ECF 177 (S.D.N.Y. Apr. 2, 2025) (opinion and order on DOJ's Rule 48(a) motion)
+summary: >-
+  DOJ's motion to dismiss "is GRANTED to the extent that the Indictment is dismissed. But it is DENIED as to the
+  request that dismissal be 'without prejudice.' Accordingly, it is hereby ORDERED that the Indictment against
+  Eric Adams, ECF No. 2, is DISMISSED WITH PREJUDICE."
+judges:
+  - ACT-dale-e-ho
+sources:
+  - SRC-nysd-24cr556-adams-rule48-opinion-2025-04-02
+  - SRC-courtlistener-nysd-24cr556-bove-letter-2025-02-13
+notes: >-
+  The court's own words on DOJ's two stated reasons. On "appearances of impropriety": "unsupported by any
+  objective evidence ... All of this suggests that the 'appearances of impropriety' rationale is not just thin,
+  but pretextual." On immigration enforcement: "Everything here smacks of a bargain: dismissal of the
+  Indictment in exchange for immigration policy concessions." The court nonetheless declined to deny the
+  motion: "The Court ultimately declines their invitation to deny the Motion." It records that Adams's
+  counsel denied any quid pro quo and that Acting DAG Bove said "you have a record undisputed that there is no
+  quid pro quo". It also records the Feb. 13, 2025 resignations of five Public
+  Integrity Section attorneys (citing a news article filed as an exhibit, ECF 150-2) and AUSA Hagan Scotten's
+  Feb. 14 resignation email, which called DOJ's first justification "so weak as to be transparently pretextual."
+verification:
+  status: draft

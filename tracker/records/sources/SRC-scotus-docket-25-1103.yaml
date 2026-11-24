@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-scotus-docket-25-1103
+title: "Supreme Court docket for No. 25-1103 (U.S. DOGE Service v. U.S. District Court for the District of Columbia)"
+url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-1103.html
+source_type: government_publication
+publisher: Supreme Court of the United States
+retrieved_on: 2026-11-19
+content_sha256: bed79891361b3fb8587de0aea7806dad62acee5f9174e0f00176ac5addd60e45
+verification:
+  status: cited

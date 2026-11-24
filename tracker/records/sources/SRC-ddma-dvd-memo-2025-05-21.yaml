@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ddma-dvd-memo-2025-05-21
+title: D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. May 21, 2025), Memorandum on Preliminary
+  Injunction, ECF No. 118
+url: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-10676/pdf/USCOURTS-mad-1_25-cv-10676-2.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Massachusetts, via GovInfo
+published_on: 2025-05-21
+retrieved_on: 2026-11-19
+content_sha256: 15b951f7b252df611fd5d35036fbadb67092f9f165be1ae8635e504cadb1b636
+verification:
+  status: draft

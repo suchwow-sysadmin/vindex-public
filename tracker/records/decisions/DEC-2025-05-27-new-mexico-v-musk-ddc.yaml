@@ -1,0 +1,25 @@
+kind: Decision
+id: DEC-2025-05-27-new-mexico-v-musk-ddc
+court: district_court
+court_name: United States District Court for the District of Columbia
+case_name: State of New Mexico v. Musk (consolidated with Japanese American Citizens League v. Musk)
+docket_number: 1:25-cv-00429
+decision_date: 2025-05-27
+docket_type: other
+order_type: dismissal
+reasoning_provided: true
+citation: New Mexico v. Musk, No. 25-cv-429 (TSC) (D.D.C. May 27, 2025) (memorandum opinion)
+parties:
+  - ACT-elon-musk
+  - ACT-us-doge-service
+  - ACT-us-doge-service-temporary-organization
+summary: >-
+  Fourteen states "sued Musk, DOGE, U.S. DOGE Service Temporary Organization, and President Trump,
+  alleging violations of the Appointments Clause of the U.S. Constitution ... and conduct in excess of
+  statutory authority." The court held: "the court will DENY Defendants’ motion to dismiss Counts I and II,
+  but GRANT Defendants’ motion to dismiss President Trump." A ruling at the pleading stage, not a finding
+  on the merits.
+sources:
+  - SRC-nm-v-musk-opinion-2025-05-27
+verification:
+  status: draft

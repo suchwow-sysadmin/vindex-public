@@ -1,0 +1,11 @@
+kind: Actor
+id: ACT-aryam-investment-1
+name: Aryam Investment 1 (Delaware and Abu Dhabi entities)
+actor_type: company
+sources:
+  - SRC-senate-banking-minority-2026-06-17-national-security-for-sale
+notes: The Senate Banking minority staff report says two entities by this name were created in
+  Delaware and Abu Dhabi and 'were associated with Sheikh Tahnoon' (the UAE National Security
+  Advisor). It does not say the entities are a foreign state.
+verification:
+  status: draft

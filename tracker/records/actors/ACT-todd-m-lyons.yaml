@@ -1,0 +1,17 @@
+kind: Actor
+id: ACT-todd-m-lyons
+name: Todd M. Lyons
+actor_type: person
+offices:
+  - title: Acting Director
+    body: U.S. Immigration and Customs Enforcement
+    branch: executive
+sources:
+  - SRC-mnd-26cv107-order-2026-01-26
+  - SRC-ca1-dvd-opinion-2026-09-18
+notes: Named as "Acting Director of U.S. Immigration and Customs Enforcement" in the D. Minn. orders
+  of January 2026 and as "Todd M. Lyons, Acting Director, ICE" in the First Circuit's September 18,
+  2026 opinion (author of the July 9, 2025 ICE memorandum on third-country removals). Start and end
+  dates are not stated in the sources reviewed.
+verification:
+  status: draft

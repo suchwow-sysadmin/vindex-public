@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337204-2
+title: 'GAO B-337204.2, Department of Homeland Security–Application of the Impoundment Control Act to Federal Emergency Management Agency Prior Year Federal Assistance Appropriations (decision of 2025-09-29)'
+url: https://www.gao.gov/assets/890/881838.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-09-29
+retrieved_on: 2026-11-19
+content_sha256: 8b943e46c70ced0de5c05dffe5f8a6b65e1117ea70007c88831448d15807f066
+verification:
+  status: cited

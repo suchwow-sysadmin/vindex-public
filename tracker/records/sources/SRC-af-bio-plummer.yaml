@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-af-bio-plummer
+title: "Air Force biography: Lt. Gen. Charles L. Plummer (current as of March 2025)"
+url: https://www.af.mil/About-Us/Biographies/Display/Article/964808/charles-l-plummer/
+source_type: government_publication
+publisher: "U.S. Air Force (retrieved through a browser)"
+retrieved_on: 2026-11-19
+content_sha256: a10ab0973f8399a5b44736a62e6e28026a8e11d7667eec2f51616f15b5037b70
+verification:
+  status: cited

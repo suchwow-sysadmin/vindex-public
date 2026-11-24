@@ -1,0 +1,13 @@
+kind: Provision
+id: PROV-const-art2-s2-c1
+title: Commander in Chief and Pardon Power (Art. II, § 2, cl. 1)
+provision_type: constitution
+citation: U.S. Const. art. II, § 2, cl. 1
+bluebook:
+  article: 2
+  section: 2
+  clause: 1
+text_excerpt: The President shall be Commander in Chief of the Army and Navy of the United States
+primary_source: SRC-nara-constitution-transcript
+verification:
+  status: cited

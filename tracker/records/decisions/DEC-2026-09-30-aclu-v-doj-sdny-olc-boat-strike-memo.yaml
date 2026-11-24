@@ -1,0 +1,28 @@
+kind: Decision
+id: DEC-2026-09-30-aclu-v-doj-sdny-olc-boat-strike-memo
+court: district_court
+court_name: United States District Court for the Southern District of New York
+case_name: American Civil Liberties Union v. U.S. Department of Justice
+docket_number: 1:25-cv-10189 (PAE)
+decision_date: 2026-09-30
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: ACLU v. U.S. Department of Justice, No. 25 Civ. 10189 (PAE), ECF 72 (S.D.N.Y. Sept. 30,
+  2026) (opinion & order on summary judgment, Exemption Five)
+summary: "FOIA case over \"a September 2025 memorandum authored by the Office of Legal Counsel
+  ('OLC') of the United States Department of Justice ('DOJ') regarding the Executive Branch's legal
+  authority to order lethal drone strikes on boats allegedly engaged in narcotics trafficking.\"
+  \"The agencies withheld the Memo in full.\" Holding on Exemption Five: \"the Court rejects the
+  privilege claim with respect to two of the three privileges the agencies invoke (the deliberative
+  process and attorney-client privileges).\" The court ordered more information on the third
+  (presidential communications) privilege."
+judges:
+  - ACT-paul-a-engelmayer
+sources:
+  - SRC-sdny-25cv10189-2026-09-30
+notes: "The court does not rule on whether the strikes are lawful. Relevance: it is the official
+  record that the OLC memorandum exists and is dated September 2025, and that the agencies withheld
+  it in full as of this order. The memo's text is not public in the sources fetched."
+verification:
+  status: draft

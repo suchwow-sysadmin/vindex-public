@@ -1,0 +1,14 @@
+kind: Actor
+id: ACT-eric-c-tostrud
+name: Eric C. Tostrud
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: U.S. District Court for the District of Minnesota
+    branch: judicial
+sources:
+  - SRC-mnd-26cv628-opinion-2026-02-02
+notes: >-
+  Signed the Feb. 2, 2026 opinion and order in No. 26-cv-628 (ECT/DTS). The signature block reads "United States District Court"; the title is taken from the caption's court. Recorded as a judge, not an accused official. Start date not stated.
+verification:
+  status: draft

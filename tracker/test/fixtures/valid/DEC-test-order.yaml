@@ -1,0 +1,15 @@
+kind: Decision
+id: DEC-test-order
+case_name: Example v. Sample II
+docket_number: 25A123
+decision_date: 2026-01-02
+docket_type: shadow
+order_type: stay
+reasoning_provided: false
+citation: "Example v. Sample II, No. 25A123 (U.S. Jan. 2, 2026) (order)"
+votes:
+  - { justice: ACT-test-justice, vote: dissent, noted_dissent: true }
+dissents:
+  - { author: ACT-test-justice, key_quotes: ["A fictional quote."], precedents_cited: [PROV-test-case] }
+sources: [SRC-test-order]
+verification: { status: draft }

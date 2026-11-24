@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337581
+title: 'GAO B-337581, Impoundment Control Act of 1974: Review of the President''s Special Message of June 3, 2025 (decision of 2025-06-17)'
+url: https://www.gao.gov/assets/880/878941.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-06-17
+retrieved_on: 2026-11-19
+content_sha256: 71228c16888a9757c6c4b2c843330a5007e99676363f881cccd6940f2688760f
+verification:
+  status: cited

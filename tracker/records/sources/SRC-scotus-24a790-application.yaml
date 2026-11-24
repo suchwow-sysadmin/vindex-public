@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-scotus-24a790-application
+title: >-
+  Application to vacate the TRO, Bessent v. Dellinger, No. 24A790 (U.S. filed Feb. 16, 2025)
+url: >-
+  https://www.supremecourt.gov/DocketPDF/24/24A790/342909/20250216104125294_Bessent%20v%20Dellinger%20Vacatur%20Application.pdf
+source_type: court_filing
+publisher: >-
+  Supreme Court of the United States (docket filing by the Acting Solicitor General)
+published_on: "2025-02-16"
+retrieved_on: "2026-11-19"
+content_sha256: 109e799ae766af59ba246d81578a335b74acb02a87925648a7f352ba1a9e5e81
+verification:
+  status: cited

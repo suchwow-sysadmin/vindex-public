@@ -1,0 +1,29 @@
+kind: Actor
+id: ACT-jerome-h-powell
+name: Jerome H. Powell
+actor_type: person
+offices:
+  - title: Member, Board of Governors of the Federal Reserve System
+    body: Board of Governors of the Federal Reserve System
+    branch: executive
+    start: 2012-05-25
+  - title: Chair, Board of Governors of the Federal Reserve System
+    body: Board of Governors of the Federal Reserve System
+    branch: executive
+    start: 2018-02-05
+    end: 2026-05-22
+sources:
+  - SRC-fed-bio-powell
+  - SRC-oig-2026-fmic-b-016-report
+notes: >-
+  Dates from SRC-fed-bio-powell: first took office as a member on May 25, 2012; chair from
+  February 5, 2018 to May 22, 2026; reappointed member term ends January 31, 2028. The Member
+  office has no end date because the biography gives none; the Sept. 29, 2026 inspector general
+  report calls him "then-Chairman". Recorded as the target of the actions in
+  VIO-2026-01-09-powell-grand-jury-subpoenas and
+  VIO-2025-04-17-trump-pressure-on-powell-rates-and-removal, not as an accused official. The branch
+  value for the Board is a recorder's choice: Justice Thomas's dissent in Trump v. Cook calls the
+  Board "a federal executive agency", while the majority describes the Federal Reserve's structure
+  as unique.
+verification:
+  status: draft

@@ -1,0 +1,107 @@
+kind: Violation
+id: VIO-2025-08-25-cook-removal-attempt
+title: >-
+  President Trump purported to remove Federal Reserve Governor Lisa Cook on August 25, 2025, citing
+  pre-office mortgage allegations and giving no notice or hearing; courts left her in office, and a
+  new White House process began October 7, 2026
+date_occurred: "2025-08-25"
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: >-
+  The Federal Reserve Act lets the President remove a Governor only "for cause" (12 U.S.C. 242). On
+  August 25, 2025 the President wrote to Cook: "you are hereby removed from your position on the
+  Board of Governors of the Federal Reserve, effective immediately." The Supreme Court called it the
+  first time in the Federal Reserve's 111-year history that a President attempted to fire a
+  Governor. The district court found a strong showing that the removal violated the "for cause"
+  provision and likely violated due process; on June 29, 2026 the Supreme Court denied the
+  Government's stay application 5-4, holding "the President failed to afford Cook the procedural
+  protections to which she was entitled by statute." These are preliminary-stage rulings, not a final
+  judgment, so legal_status is contested.
+description: >-
+  Sequence from the court records. On August 20, 2025 the FHFA Director posted a letter dated
+  August 15 addressed to the Attorney General and a Special Attorney, accusing Cook of mortgage
+  fraud: "it appears an individual, Ms. Lisa DeNell Cook, has falsified bank documents and property
+  records to acquire more favorable loan terms, potentially committing mortgage fraud under the
+  criminal statute." The Supreme Court records that "Less than 30 minutes later, President Trump
+  posted to social media that “Cook must resign, now!!!”" and that two days later he told reporters
+  he would "fire her if she doesn’t resign." The August 25 letter said: "I have determined that
+  there is sufficient cause to remove you from your position" and "In light of your deceitful and
+  potentially criminal conduct in a financial matter, they cannot and I do not have such confidence
+  in your integrity." The conduct alleged predates her service (2021 mortgages; she took office May
+  23, 2022). The district court (Sept. 9, 2025): "“For cause” thus does not contemplate removing an
+  individual purely for conduct that occurred before they began in office." The D.C. Circuit denied a
+  stay on Sept. 15, 2025 (Katsas, J., would grant it); Judge Garcia's concurring statement says "the
+  government does not dispute that it failed to provide Cook even minimal process". The Supreme
+  Court, 5-4: "Nothing could be more corrosive of the independence that Congress sought to
+  preserve." It left open the merits: "To be clear, the ultimate question of whether the President
+  can remove Cook for cause will depend in part on the underlying facts." It read the injunction
+  "to forbid the implementation of “the President’s letter of August 25” in which he purported to
+  fire Cook—but not to forbid the President from trying again, if he chooses to do so." On October
+  7, 2026 the President issued a memorandum creating a committee of inquiry to "report to me
+  whether there is “cause” for Governor Cook’s removal within the meaning of 12 U.S.C. 242, as
+  construed in Trump v. Cook", with a closed hearing at the White House at which Cook "shall appear at the hearing
+  and be examined by the Committee, its representatives, and her legal counsel, if any." Trump v.
+  Slaughter, decided the same day as Trump v. Cook, held the FTC protection unconstitutional but
+  said the Federal Reserve may be different (quoted in PROV-usc-12-242).
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-william-j-pulte
+    role: enabling
+  - actor: ACT-lisa-d-cook
+    role: target
+defense_claimed: >-
+  From the Government's stay application to the Supreme Court: "Put simply, the President may
+  reasonably determine that interest rates paid by the American people should not be set by a
+  Governor who appears to have lied about facts material to the interest rates she secured for
+  herself—and refuses to explain the apparent misrepresentations." From the removal letter: "I have
+  determined that faithfully executing the law requires your immediate removal from office." From
+  the same application: "The statutory “for cause” language at issue commits the determination of
+  cause to the President’s unreviewable discretion." The Supreme Court rejected that last claim: "We
+  see no such textual commitment."
+provisions:
+  - PROV-usc-12-242
+  - PROV-const-amend5-due-process
+  - PROV-const-art2-s3
+loopholes:
+  - LOOP-for-cause-removal-undefined
+decisions:
+  - DEC-2025-09-09-cook-v-trump-ddc
+  - DEC-2025-09-15-cook-v-trump-dc-cir
+  - DEC-2026-06-29-trump-v-cook
+  - DEC-2026-06-29-trump-v-slaughter
+legal_status: contested
+status: ongoing
+sources:
+  - SRC-courtlistener-dcd-25-2903-ecf-1-4-removal-letter
+  - SRC-courtlistener-dcd-25-2903-ecf-1-3-truth-post
+  - SRC-courtlistener-dcd-25-2903-ecf-1-2-pulte-referral
+  - SRC-govinfo-dcd-25-2903-opinion
+  - SRC-dccir-25-5326-order
+  - SRC-scotus-25a312-application
+  - SRC-scotus-25a312-opinion
+  - SRC-scotus-25a312-docket
+  - SRC-scotus-25-332-opinion
+  - SRC-whitehouse-2026-10-07-cook-committee-memo
+  - SRC-lii-usc-12-242
+  - SRC-fed-bio-cook
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. legal_status is contested, not
+  found_by_court: every court ruling so far is at the stay or preliminary-injunction stage (the
+  district court found Cook "likely to succeed"; the Supreme Court held the Government had "not
+  shown that it is likely to prevail") and no court has entered a final judgment that the removal
+  was unlawful. The Supreme Court did not reach the constitutional due process claim ("We thus need
+  not address Cook’s constitutional due process argument") and decided on the statute. status is
+  ongoing because Cook remains in office under the injunction and the October 7, 2026 process is
+  pending; the memorandum sets a November 5, 2026 hearing, which press reports say was
+  rescheduled to December 14, 2026 with Cook declining to attend without changes (press only, not
+  fetched from an official source, so not relied on). The Supreme Court also records that the FHFA
+  Director's letter was addressed to the Attorney General and that he posted it publicly; whether
+  the Department of Justice opened a criminal investigation of Cook is reported by the press but no
+  official source was fetched (gap). Cook has not been charged as far as the fetched records show.
+  Related records: VIO-2025-03-18-ftc-commissioners-removal and DEC-2026-06-29-trump-v-slaughter
+  (the Court's statement about the Federal Reserve is at slip op. 27-28). Recorded as an
+  office-holder in ACT-lisa-d-cook.
+verification:
+  status: draft

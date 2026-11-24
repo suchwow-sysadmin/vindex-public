@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-25-332-opinion
+title: >-
+  Trump v. Slaughter, No. 25-332 (opinion of the Court, concurrence and dissent, June 29, 2026)
+url: https://www.supremecourt.gov/opinions/25pdf/25-332_new_geil.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: "2026-06-29"
+retrieved_on: "2026-11-19"
+content_sha256: 1b69d54328a45389a16742f675ae87788287836aae373358208dc5bee8a56983
+verification:
+  status: cited

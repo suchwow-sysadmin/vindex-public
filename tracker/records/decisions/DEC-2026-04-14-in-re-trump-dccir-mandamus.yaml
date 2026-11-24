@@ -1,0 +1,36 @@
+kind: Decision
+id: DEC-2026-04-14-in-re-trump-dccir-mandamus
+court: court_of_appeals
+court_name: U.S. Court of Appeals for the D.C. Circuit
+case_name: In re Trump
+docket_number: 25-5452
+decision_date: 2026-04-14
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: No. 25-5452 (D.C. Cir. Apr. 14, 2026)
+summary: "A second mandamus petition arising from J.G.G. The panel (Rao, Walker, Childs) granted the
+  writ and ended the criminal-contempt proceedings: \"we issue the writ of mandamus to confine the
+  district court to its lawful jurisdiction and terminate these criminal contempt proceedings. So
+  ordered.\" It recites that after the first writ, \"the government identified then-Secretary of
+  Homeland Security Kristi Noem as the official responsible for the transfer decision,\" and that
+  the district court had ordered hearings with two former government lawyers as witnesses. Rao's
+  reasoning: the order \"said nothing about transferring custody of the plaintiffs and therefore
+  lacks the clarity to support criminal contempt based on the transfer of custody.\" Judge Childs
+  dissented: \"Contempt of court is a public offense, and the fate of our democratic republic will
+  depend on whether we treat it as such.\""
+judges:
+  - ACT-neomi-rao
+  - ACT-justin-r-walker
+  - ACT-j-michelle-childs
+dissents:
+  - author: ACT-j-michelle-childs
+    key_quotes:
+      - Contempt of court is a public offense, and the fate of our democratic republic will depend
+        on whether we treat it as such.
+sources:
+  - SRC-dccir-25-5452-opinion-2026-04-14
+notes: Walker filed a concurrence. The opinion treats the Government's petition as one for a writ of
+  prohibition in substance. Whether rehearing or further review was sought is a gap.
+verification:
+  status: draft

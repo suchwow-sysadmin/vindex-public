@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ousc-44-2911
+title: 44 U.S.C. § 2911, Disclosure requirement for official business conducted using non-official
+  electronic messaging accounts (Office of the Law Revision Counsel)
+url: https://uscode.house.gov/us/usc/119-120/t44/s2911/
+source_type: primary_law
+publisher: Office of the Law Revision Counsel, U.S. House of Representatives
+retrieved_on: 2026-11-19
+content_sha256: 8639f26ca53ac5f1c37f5680d387b1dd9fb9670439b8dde1d5d31ff5980c9469
+verification:
+  status: cited

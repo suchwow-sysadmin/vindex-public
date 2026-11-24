@@ -1,0 +1,64 @@
+kind: Violation
+id: VIO-2026-01-01-minnesota-ice-habeas-order-noncompliance
+title: ICE did not comply with dozens of federal habeas orders in Minnesota in early 2026, the
+  District's Chief Judge found
+date_occurred: 2026-01-01
+date_discovered: 2026-01-28
+branch: executive
+category: CAT-court-defiance
+severity: high
+summary: On January 28, 2026 Chief Judge Schiltz wrote that an appendix "identifies 96 court orders
+  that ICE has violated in 74 cases" since January 1. After the U.S. Attorney disputed the count,
+  the court wrote on February 26 that "ICE violated 97 orders in 66 of the cases referred to in the
+  January 28 order" and listed "113 additional orders that ICE has violated in 77 additional cases."
+  The court ordered the Acting ICE Director to appear and show cause why he should not be held in
+  contempt, then canceled the hearing after the petitioner's release. No official has been held in
+  contempt in the sources reviewed.
+description: "Findings. Jan. 28, 2026: \"ICE has likely violated more court orders in January 2026
+  than some federal agencies have violated in their entire existence.\" \"ICE is not a law unto
+  itself. ICE has every right to challenge the orders of this Court, but, like any litigant, ICE
+  must follow those orders unless and until they are overturned or vacated.\" Feb. 26, 2026: \"the
+  bottom line is that ICE violated 97 orders in 66 of the cases referred to in the January 28
+  order.\" \"Increasingly, this Court has had to resort to using the threat of civil contempt to
+  force ICE to comply with orders.\" The underlying case. Jan. 26: after a habeas grant required a
+  bond hearing within seven days or release, \"Respondents neither held a bond hearing within the
+  required time nor released\" the petitioner; the court ordered that Todd Lyons, Acting Director of
+  ICE, \"must appear in person to show cause why he should not be held in contempt for violating the
+  Court's January 14, 2026, order.\" Jan. 28: the hearing was canceled after a release stipulation.
+  Not established: the contents of the two appendices were not reviewed; the court itself says it
+  found \"some mistakes—mistakes that cut both ways.\""
+actors:
+  - actor: ACT-todd-m-lyons
+    role: primary
+defense_claimed: "As the court quotes the U.S. Attorney for the District of Minnesota's February 9,
+  2026 email: \"the information compiled by others for your order was far beyond the pale of
+  accuracy for an order that would be wielded so publicly and so sharply,\" with a review of the
+  first 12 cases showing in \"six of those eight cases, there was no violation at all.\" The email
+  also said: \"we commit to the court that we will redouble our efforts to achieve compliance by our
+  client across the board.\" The court rejected the criticism and wrote that this assurance
+  \"appears to be untrue.\""
+provisions:
+  - PROV-usc-18-401
+loopholes:
+  - LOOP-injunction-enforcement
+  - LOOP-court-order-defiance-cycle
+decisions:
+  - DEC-2026-01-28-mnd-26cv107-ice-noncompliance-order
+  - DEC-2026-02-26-mnd-26cv107-supplemental-order
+legal_status: found_by_court
+finding_source: DEC-2026-02-26-mnd-26cv107-supplemental-order
+status: ongoing
+sources:
+  - SRC-mnd-26cv107-order-2026-01-26
+  - SRC-mnd-26cv107-order-2026-01-28
+  - SRC-mnd-26cv107-order-2026-02-26
+notes: The findings are one chief judge's counts across habeas cases in his district, made in an
+  order in a single case and expressly drawn from other judges' reports; the appendices were not
+  reviewed here. They are findings that orders were violated, not contempt adjudications. status is
+  ongoing because the February 26 order reports more violations after January 28; later developments
+  are a gap. Lyons is listed because the court ordered him to show cause and names him as head of
+  ICE; the court's finding is about "ICE." The petitioner is identified only as the caption does
+  (first name and last initial under the district's policy). Draft written 2026-11-19 from fetched,
+  hashed sources only.
+verification:
+  status: draft

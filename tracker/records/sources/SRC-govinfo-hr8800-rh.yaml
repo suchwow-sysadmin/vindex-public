@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-govinfo-hr8800-rh
+title: H.R. 8800 (119th Cong.), National Defense Authorization Act for Fiscal Year 2027, as reported
+  in the House (Rept. 119-698)
+url: https://www.govinfo.gov/content/pkg/BILLS-119hr8800rh/html/BILLS-119hr8800rh.htm
+source_type: primary_law
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2026-05-13
+retrieved_on: 2026-11-19
+content_sha256: d7556cb4bb10fe2096ef04ca30d8a34acf09b08f1101f6d74df84ddcbab18787
+verification:
+  status: cited

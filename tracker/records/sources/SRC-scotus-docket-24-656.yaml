@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-docket-24-656
+title: >-
+  Supreme Court docket for No. 24-656, TikTok Inc., et al. v. Garland
+url: https://www.supremecourt.gov/docket/docketfiles/html/public/24-656.html
+source_type: court_filing
+publisher: >-
+  Supreme Court of the United States
+retrieved_on: 2026-11-19
+content_sha256: c5648ad13108ad2810e0b08997fd86a1b6529758edea560652892314cfc7365a
+verification:
+  status: draft

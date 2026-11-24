@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-govinfo-dcd-25-2903-opinion
+title: >-
+  Cook v. Trump, No. 25-cv-2903 (D.D.C. Sept. 9, 2025) (memorandum opinion)
+url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-02903/pdf/USCOURTS-dcd-1_25-cv-02903-0.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Columbia, via GovInfo
+published_on: "2025-09-09"
+retrieved_on: "2026-11-19"
+content_sha256: 5b47bd0f49862c279028c4d9fc71c38b35d865369f85109321581d156a468e72
+verification:
+  status: cited

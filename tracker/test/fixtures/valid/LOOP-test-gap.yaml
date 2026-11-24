@@ -1,0 +1,9 @@
+kind: Loophole
+id: LOOP-test-gap
+title: Fictional gap
+loophole_type: constitutional
+exploitation_pattern: Nobody can enforce the fictional clause
+provisions: [PROV-test-clause]
+categories: [CAT-test-category]
+remediations: [REM-test-fix]
+verification: { status: draft }

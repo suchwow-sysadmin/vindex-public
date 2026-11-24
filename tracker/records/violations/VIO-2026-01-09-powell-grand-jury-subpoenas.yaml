@@ -1,0 +1,89 @@
+kind: Violation
+id: VIO-2026-01-09-powell-grand-jury-subpoenas
+title: >-
+  The D.C. U.S. Attorney's Office served grand-jury subpoenas on the Federal Reserve about Chair
+  Powell's testimony and the building renovations; a federal court found the subpoenas' dominant
+  purpose was to pressure him, and quashed them
+date_occurred: "2026-01-09"
+branch: executive
+category: CAT-weaponized-justice
+severity: high
+summary: >-
+  Chair Powell said on January 11, 2026: "On Friday, the Department of Justice served the Federal
+  Reserve with grand jury subpoenas, threatening a criminal indictment related to my testimony before
+  the Senate Banking Committee last June." Chief Judge Boasberg quashed them on March 11, 2026: "There
+  is abundant evidence that the subpoenas’ dominant (if not sole) purpose is to harass and pressure
+  Powell either to yield to the President or to resign and make way for a Fed Chair who will." The
+  Government did not appeal and the U.S. Attorney announced on April 24, 2026 that the investigation
+  was closed, while reserving the right to restart it. The Federal Reserve's inspector general later
+  found no grounds for a criminal referral.
+description: >-
+  What the court records show. Two subpoenas went to the Board of Governors: one for records about
+  the renovations of the Board's buildings, one for records related to Powell's June 2025 Senate
+  testimony. The court: "the Government has offered no evidence whatsoever that Powell committed any
+  crime other than displeasing the President." It called the Government's stated reasons pretexts:
+  "The Court must thus conclude that the asserted justifications for these subpoenas are mere
+  pretexts." On the Government's testimony theory: "Searching for any reason to suspect that Powell
+  might have lied to Congress, the only one the Court can descry is that he testified at a hearing."
+  The court denied reconsideration on April 3, 2026 ("The Government’s fundamental problem is that
+  it has presented no evidence whatsoever of fraud") and on June 11, 2026 refused to vacate its
+  opinion: "Instead of appealing, the Government closed its investigation." The inspector general's
+  September 29, 2026 report: "At no point during our evaluation did we find reasonable grounds to
+  believe that a violation of federal criminal law had occurred requiring a referral to the U.S.
+  Attorney General in accordance with the Inspector General Act." Powell's response (a Federal
+  Reserve record): "This new threat is not about my testimony last June or about the renovation of
+  the Federal Reserve buildings. ... Those are pretexts. The threat of criminal charges is a
+  consequence of the Federal Reserve setting interest rates based on our best assessment of what will
+  serve the public, rather than following the preferences of the President."
+actors:
+  - actor: ACT-jeanine-pirro
+    role: primary
+  - actor: ACT-jerome-h-powell
+    role: target
+defense_claimed: >-
+  From the Government's opposition to the motion to quash, as the court quotes it: the renovation
+  was "far over budget, raising the specter of fraud." From the U.S. Attorney's January 12, 2026 post,
+  as the court quotes it: "The United States Attorney’s Office contacted the Federal Reserve on
+  multiple occasions to discuss cost overruns and the chairman’s congressional testimony, but were
+  ignored, necessitating the use of legal process". On closing the case (April 24, 2026), as the
+  court quotes it: "Note well," she warned, "that I will not hesitate to restart a criminal
+  investigation should the facts warrant doing so."
+provisions:
+  - PROV-frcrmp-17-c-2
+  - PROV-usc-12-242
+decisions:
+  - DEC-2026-03-11-in-re-grand-jury-subpoenas-fed-reserve
+  - DEC-2026-04-03-in-re-grand-jury-subpoenas-reconsideration
+  - DEC-2026-06-11-in-re-grand-jury-subpoenas-vacatur
+legal_status: found_by_court
+finding_source: DEC-2026-03-11-in-re-grand-jury-subpoenas-fed-reserve
+status: resolved
+sources:
+  - SRC-fed-2026-01-11-powell-statement
+  - SRC-courtlistener-dcd-26-mc-12-opinion-2026-03-11
+  - SRC-courtlistener-dcd-26-mc-12-order-2026-04-03
+  - SRC-courtlistener-dcd-26-mc-12-opinion-2026-06-11
+  - SRC-oig-2026-fmic-b-016-report
+  - SRC-lii-frcrmp-17
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. What was found: the district court
+  found the subpoenas were issued for an improper purpose and quashed them under Fed. R. Crim. P.
+  17(c)(2); it did not rule on any constitutional claim, and it said "no case says that federal
+  prosecutors cannot target the head of an independent agency to pressure him to knuckle under or
+  step aside" and held that "a novel improper purpose is improper all the same." legal_status is
+  found_by_court on that finding of improper purpose; downgrade to contested if a stricter reading
+  requires a finding of a constitutional or statutory violation. The court did not find that the
+  President directed the subpoenas; it inferred that "the President’s appointee was responding to
+  his desires (whether real or perceived)", so only the U.S. Attorney is recorded as primary actor.
+  Date: Powell's January 11, 2026 statement (a Sunday) says the subpoenas were served "On Friday",
+  which is January 9, 2026; the court gives the Government's motion to compel as filed January 30,
+  2026. status is resolved because the subpoenas were quashed and the investigation closed, but the
+  court records that the U.S. Attorney would not commit to staying closed ("It depends on what he
+  finds"), and the inspector general report says the U.S. Attorney's Office announced the closure
+  "as the [inspector general] undertakes [his] inquiry". The U.S. Attorney's own X posts (Jan. 12
+  and Apr. 24, 2026) were not fetched; quotes are as the court gives them. A later press report that
+  DOJ said it would not reopen the matter (Oct. 2, 2026) is not from an official source and is not
+  relied on. Powell's own statement characterizes the subpoenas as retaliation; that is his claim,
+  and the court's finding is the one recorded as legal_status. Recorded target: ACT-jerome-h-powell.
+verification:
+  status: draft

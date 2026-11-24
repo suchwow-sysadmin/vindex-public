@@ -1,0 +1,47 @@
+kind: Violation
+id: VIO-2026-09-25-special-message-withholding-past-expiration
+title: September 25, 2026 special message proposing rescissions from 11 accounts while OMB withheld the funds; GAO concluded the ICA does not permit withholding past expiration
+date_occurred: 2026-09-25
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  The President proposed rescissions from 11 appropriation accounts that GAO says expire at
+  the end of FY2026, and OMB reapportioned them to withhold the amounts. GAO concluded the ICA
+  does not permit withholding budget authority through its date of expiration. This is a
+  review of a special message, not a finding that funds were already unlawfully impounded.
+description: >-
+  GAO conclusion (B-338788, 2026-09-29): "GAO has previously concluded that the ICA does not
+  permit the withholding of funds past their date of expiration, even if the period for
+  congressional consideration has not fully elapsed." GAO also said the proposals "do not
+  permit the President to withhold the appropriations beyond the end of fiscal year 2026"
+  (text is interleaved with footnotes in the PDF). GAO did not consider other legal issues the
+  message may raise.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-russ-vought
+    role: primary
+defense_claimed: >-
+  The decision records no justification from the Administration beyond the special message
+  itself, which proposes rescissions under ICA section 1012; GAO says the President “cannot
+  rely on the authority in the ICA to withhold amounts from obligation, while simultaneously
+  disregarding the ICA’s limitations.” The special message was not fetched.
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+legal_status: contested
+status: contested
+sources:
+  - SRC-gao-b-338788
+notes: >-
+  Draft written 2026-11-19 from the fetched, hashed GAO decision. GAO's finding is an
+  official-body finding, not a court ruling; the GAO decision itself says the burden to
+  justify withholdings rests with the executive branch where it so states. Department heads
+  are linked as the officials responsible for the department; GAO attributes the act to the
+  agency and does not name the individual. Legal status is recorded as found_by_official_body
+  on the strength of GAO's stated legal conclusion; whether funds were actually withheld until
+  expiry is not shown in the source. A reviewer should decide if the label fits.
+verification:
+  status: draft

@@ -1,0 +1,17 @@
+kind: Provision
+id: PROV-usc-29-153
+title: NLRB member removal protection
+provision_type: statute
+citation: 29 U.S.C. § 153(a)
+bluebook:
+  title: 29
+  code: U.S.C.
+  sections: 153(a)
+text_excerpt: >-
+  removed by the President, upon notice and hearing, for neglect of duty or malfeasance in office,
+  but for no other cause
+primary_source: SRC-lii-usc-29-153
+notes: >-
+  Excerpt copied from the LII page for 29 U.S.C. 153; not yet run through cite-check.
+verification:
+  status: cited

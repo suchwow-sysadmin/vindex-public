@@ -1,0 +1,53 @@
+kind: Decision
+id: DEC-2025-06-06-usds-v-crew
+case_name: U.S. DOGE Service v. Citizens for Responsibility and Ethics in Washington
+docket_number: 24A1122
+decision_date: 2025-06-06
+docket_type: shadow
+order_type: stay
+reasoning_provided: true
+citation: Order List, 605 U.S. (June 6, 2025) (No. 24A1122; cert. No. 24-1246)
+summary: The Court granted the stay, treated the application as a petition for certiorari and granted it,
+  vacated the D.C. Circuit's denial of mandamus, and remanded. It stayed Judge Cooper's April 15 and May 20,
+  2025 discovery orders pending remand and any certiorari petition. It held that the parts of the April 15
+  order requiring disclosure of "the content of intra-Executive Branch USDS recommendations and whether those
+  recommendations were followed are not appropriately tailored."
+votes:
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-elena-kagan
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+parties:
+  - ACT-us-doge-service
+sources:
+  - SRC-scotus-docket-24a1122
+  - SRC-scotus-docket-25-1103
+notes: 'Vote as stated in the order (SRC-scotus-docket-24a1122, entry of Jun 06 2025): "Justice Sotomayor,
+  Justice Kagan, and Justice Jackson would deny the application." No dissenting opinion was written, and
+  the order does not name the majority, so the six others are not_recorded. The order text was read from
+  the Court''s docket page; the order-list PDF itself was not fetched. Key reasoning sentence: "Any inquiry
+  into whether an entity is an agency for the purposes of the Freedom of Information Act cannot turn on the
+  entity''s ability to persuade." Subsequent history (SRC-scotus-docket-25-1103): the docket lists a D.C.
+  Circuit decision dated 2025-07-14 (No. 25-5130) and rehearing denied 2025-12-18, and the Court granted certiorari
+  in No. 25-1103 on 2026-10-13 (pending; briefs due Dec. 2026 and Jan. 2027). That grant is not a ruling
+  on the merits and has no Decision record because the schema docket_type has no value for a certiorari
+  grant. This record is DEC for the 2025 emergency order only.'
+verification:
+  status: draft

@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-25a443-order
+title: Trump v. Illinois, No. 25A443 (U.S. Dec. 23, 2025), order on application for stay, with
+  concurrence and dissents
+url: https://www.supremecourt.gov/opinions/25pdf/25a443_new_b07d.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: 2025-12-23
+retrieved_on: 2026-11-19
+content_sha256: 30053f20e4215fd1241aaadcfce7a58ceaaa675881d36ac4c32a8d6f871c993e
+verification:
+  status: cited

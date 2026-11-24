@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-doc-119-139
+title: "H.R. Doc. No. 119-139, presidential War Powers Resolution letter: February 28, 2026 strikes in Iran (letter dated Mar. 2, 2026)"
+url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf
+source_type: government_publication
+publisher: U.S. Government Publishing Office
+published_on: 2026-03-02
+retrieved_on: 2026-11-19
+content_sha256: ce70a0dda8bd94c4c1c691c5960e0db1da33acf42b228b805b3c505ee6a5d0d3
+verification:
+  status: cited

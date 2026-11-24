@@ -1,0 +1,16 @@
+kind: Actor
+id: ACT-unidentified-agent-1-ice-minneapolis-2026-01-07
+name: Unidentified agent 1, U.S. Immigration and Customs Enforcement, Minneapolis, 2026-01-07
+actor_type: unidentified
+agency: ACT-us-ice
+incident_date: 2026-01-07
+identified_as: ACT-jonathan-ross
+identified_by: SRC-ddc-26cv1007-amended-complaint-2026-06-18
+sources:
+  - SRC-dhs-x-2026-01-07-ice-minneapolis-statement
+  - SRC-ddc-26cv1007-amended-complaint-2026-06-18
+  - SRC-bca-2026-01-08-ice-shooting-statement
+notes: >-
+  DHS's Jan. 7, 2026 post says "An ICE officer ... fired defensive shots" and that "The alleged perpetrator was hit and is deceased." The State of Minnesota's court filing (ECF No. 17, para. 49) names the ICE agent who shot Renee Good as Jonathan Ross; that filing also says BCA's requests for the names of the involved federal officers were ignored (para. 53). DHS has not been found naming the officer in a fetched official source. Identification here rests only on the court filing.
+verification:
+  status: draft

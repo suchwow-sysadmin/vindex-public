@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-banking-minority-2026-06-17-national-security-for-sale
+title: American National Security For Sale (Senate Banking Committee Democratic minority staff report)
+url: https://www.banking.senate.gov/imo/media/doc/americannationalsecurityforsalebhuaminoritystaffreport.pdf
+source_type: government_publication
+publisher: Senate Committee on Banking, Housing, and Urban Affairs (minority staff)
+published_on: 2026-06-17
+retrieved_on: 2026-11-19
+content_sha256: cbbec9bfb4f509a6265a8ea15fcf1ddbda3f9dfe8ed27b598e5fffeff7a06fce
+verification:
+  status: cited

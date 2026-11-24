@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-18-208
+title: "18 U.S.C. § 208, Acts affecting a personal financial interest"
+url: https://www.law.cornell.edu/uscode/text/18/208
+source_type: primary_law
+publisher: "Legal Information Institute, Cornell Law School"
+retrieved_on: 2026-11-19
+content_sha256: a5a8afe87aa15fb09839f36fef10b3cf7e9e20854b8930dfb42b518285bd3174
+verification:
+  status: cited

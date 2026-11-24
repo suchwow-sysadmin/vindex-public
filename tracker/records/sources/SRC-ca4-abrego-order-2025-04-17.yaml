@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ca4-abrego-order-2025-04-17
+title: Abrego Garcia v. Noem, No. 25-1404 (4th Cir. Apr. 17, 2025), order denying stay and mandamus
+  (Wilkinson, J.)
+url: https://www.ca4.uscourts.gov/opinions/251404.pdf
+source_type: court_opinion
+publisher: U.S. Court of Appeals for the Fourth Circuit
+published_on: 2025-04-17
+retrieved_on: 2026-11-19
+content_sha256: 9863def2fd594efe18315bb687c970fd0b085be6ea8c47597363bd4190595bea
+verification:
+  status: draft

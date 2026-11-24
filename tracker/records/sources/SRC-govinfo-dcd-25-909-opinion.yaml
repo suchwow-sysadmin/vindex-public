@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-govinfo-dcd-25-909-opinion
+title: >-
+  Slaughter v. Trump, No. 25-909 (LLA) (D.D.C. July 17, 2025) (memorandum opinion)
+url: >-
+  https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00909/pdf/USCOURTS-dcd-1_25-cv-00909-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo), U.S. Courts Opinions
+published_on: "2025-07-17"
+retrieved_on: "2026-11-19"
+content_sha256: f73368c9885ad70c51f0e259a38340eb1fed6a508e2cd6858283efc35a2162f5
+verification:
+  status: cited

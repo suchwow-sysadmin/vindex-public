@@ -1,0 +1,27 @@
+kind: Decision
+id: DEC-2025-02-15-dellinger-v-bessent-dc-cir
+court: court_of_appeals
+court_name: United States Court of Appeals for the District of Columbia Circuit
+case_name: Dellinger v. Bessent
+docket_number: "25-5028"
+decision_date: "2025-02-15"
+docket_type: other
+order_type: dismissal
+reasoning_provided: true
+citation: >-
+  Dellinger v. Bessent, No. 25-5028 (D.C. Cir. Feb. 15, 2025) (order; Katsas, J., dissenting)
+summary: >-
+  The panel dismissed the government's appeal of the Feb. 12 TRO: "ORDERED that this appeal be
+  dismissed for lack of jurisdiction, the emergency motion for stay be dismissed as moot, and the
+  alternative request for mandamus relief be denied."
+sources:
+  - SRC-scotus-24a790-appendix
+notes: >-
+  Panel: Katsas, Childs and Pan, Circuit Judges (the order's "BEFORE" line). The order's footnote:
+  "* A statement by Circuit Judge Katsas, dissenting from this order, is attached." The order text
+  was read from the copy in the government's appendix (SRC-scotus-24a790-appendix, pp. 33a-59a), not
+  from the court's own site. A Feb. 12, 2025 D.C. Circuit order in No. 25-5025 (appeal from the
+  administrative stay) and the Feb. 12 D.D.C. TRO are in the same appendix and have no separate
+  records here.
+verification:
+  status: draft

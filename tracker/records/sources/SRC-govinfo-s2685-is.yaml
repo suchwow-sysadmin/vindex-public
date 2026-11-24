@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-govinfo-s2685-is
+title: S. 2685 (119th Cong.), Department of War Restoration Act of 2025, as introduced
+url: https://www.govinfo.gov/content/pkg/BILLS-119s2685is/html/BILLS-119s2685is.htm
+source_type: primary_law
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-09-02
+retrieved_on: 2026-11-19
+content_sha256: 3b424c99014ff8892f245f9f5929610d150b44a42f680baa053f29cd2b1a88d9
+verification:
+  status: cited

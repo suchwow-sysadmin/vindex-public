@@ -1,0 +1,17 @@
+kind: Actor
+id: ACT-todd-blanche
+name: Todd Blanche
+actor_type: person
+offices:
+  - title: Deputy Attorney General
+    body: United States Department of Justice
+    branch: executive
+  - title: Attorney General
+    body: United States Department of Justice
+    branch: executive
+sources:
+  - SRC-whitehouse-cabinet
+  - SRC-doj-2026-01-30-bondi-blanche-letter
+notes: Signed DOJ's Jan. 30, 2026 Epstein letter as "Deputy United States Attorney General" (SRC-doj-2026-01-30-bondi-blanche-letter); listed as Attorney General on SRC-whitehouse-cabinet (retrieved 2026-11-18). Dates of both offices, and when he moved from one to the other, are not stated in either source.
+verification:
+  status: draft

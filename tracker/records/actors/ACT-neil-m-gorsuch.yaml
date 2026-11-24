@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-neil-m-gorsuch
+name: Neil M. Gorsuch
+actor_type: person
+offices:
+  - title: Associate Justice
+    body: Supreme Court of the United States
+    branch: judicial
+    start: 2017-04-10
+sources:
+  - SRC-scotus-current-members
+verification:
+  status: draft

@@ -1,0 +1,10 @@
+kind: Actor
+id: ACT-people-s-republic-of-china
+name: People's Republic of China (government, embassy and state-owned entities)
+actor_type: institution
+sources:
+  - SRC-oversight-dems-2024-01-04-white-house-for-sale
+notes: The Oversight Democratic staff report groups the Chinese embassy, ICBC (state-owned) and
+  Hainan Airlines Holding Company (owned by the Hainan provincial government) under 'China'.
+verification:
+  status: draft

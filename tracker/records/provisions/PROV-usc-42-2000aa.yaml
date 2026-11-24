@@ -1,0 +1,22 @@
+kind: Provision
+id: PROV-usc-42-2000aa
+title: Privacy Protection Act of 1980 (searches and seizures of work product and documentary
+  materials held by the press)
+provision_type: statute
+citation: 42 U.S.C. § 2000aa
+bluebook:
+  title: 42
+  code: U.S.C.
+  sections: 2000aa
+text_excerpt: it shall be unlawful for a government officer or employee, in connection with the
+  investigation or prosecution of a criminal offense, to search for or seize any work product
+  materials possessed by a person reasonably believed to have a purpose to disseminate to the public
+  a newspaper, book, broadcast, or other similar form of public communication
+primary_source: SRC-lii-usc-42-2000aa
+notes: Subsection (a), work product materials. Subsection (b) covers documentary materials, with its
+  own wording. Both carry exceptions (for example probable cause that the person possessing the
+  materials has committed the offense to which they relate). The Act is the statutory floor the E.D.
+  Va. and D. Minn. courts raised in the Natanson and Lemon/Fort warrant matters. No court has held
+  the Act violated in those matters.
+verification:
+  status: cited

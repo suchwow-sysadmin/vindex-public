@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-chris-wright
+name: Chris Wright
+actor_type: person
+offices:
+  - title: Secretary of Energy
+    body: United States Department of Energy
+    branch: executive
+sources:
+  - SRC-whitehouse-cabinet
+notes: start date not stated on SRC-whitehouse-cabinet
+verification:
+  status: draft

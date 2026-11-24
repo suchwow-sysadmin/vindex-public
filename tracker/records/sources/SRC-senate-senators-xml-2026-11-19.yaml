@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-senators-xml-2026-11-19
+title: Senators of the Congress, contact information XML (U.S. Senate)
+url: https://www.senate.gov/general/contact_information/senators_cfm.xml
+source_type: government_publication
+publisher: United States Senate
+published_on: 2026-11-18
+retrieved_on: 2026-11-19
+content_sha256: fb91218c16df6ea2105f85107086e41e0a92dbb48681c4d1f54cb9a12541d792
+verification:
+  status: cited

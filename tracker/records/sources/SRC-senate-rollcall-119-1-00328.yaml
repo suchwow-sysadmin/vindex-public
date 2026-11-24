@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-rollcall-119-1-00328
+title: "U.S. Senate Roll Call Vote 119th Congress, 1st Session, Vote 328: Motion to Discharge S.J.Res. 59, Iran hostilities (June 27, 2025)"
+url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00328.htm
+source_type: government_publication
+publisher: U.S. Senate
+published_on: 2025-06-27
+retrieved_on: 2026-11-19
+content_sha256: f1349acf3271e6f5dacdf406140c6337bde93d6f176bd25d9ace08fe160652c4
+verification:
+  status: cited

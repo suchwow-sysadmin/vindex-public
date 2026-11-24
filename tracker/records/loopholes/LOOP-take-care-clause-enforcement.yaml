@@ -1,0 +1,15 @@
+kind: Loophole
+id: LOOP-take-care-clause-enforcement
+title: Take Care Clause Enforcement
+loophole_type: constitutional
+basis: Art. II, §3
+exploitation_pattern: No mechanism to compel president to faithfully execute laws
+provisions:
+  - PROV-const-art2-s3
+categories:
+  - CAT-separation-of-powers
+fix_difficulty: amendment
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

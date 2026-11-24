@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-whitehouse-2025-10-21-ballroom-legacy-release
+title: "White House Ballroom Continues Proud Presidential Legacy (Oct. 21, 2025)"
+url: "https://www.whitehouse.gov/releases/2025/10/white-house-ballroom-proud-presidential-legacy/"
+source_type: government_publication
+publisher: "The White House"
+published_on: 2025-10-21
+retrieved_on: 2026-11-19
+content_sha256: 4250fb650e86e20333aca680f02a5a1f8b1f0200866b4aeb955fc7c0924a2c5c
+verification:
+  status: cited

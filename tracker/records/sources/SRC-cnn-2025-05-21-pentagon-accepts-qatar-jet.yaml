@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-cnn-2025-05-21-pentagon-accepts-qatar-jet
+title: Pentagon announces it has accepted jet from Qatar that will be used by Trump once it is
+  modified (CNN)
+url: https://www.cnn.com/2025/05/21/politics/pentagon-jet-qatar-trump
+source_type: news
+publisher: CNN
+published_on: 2025-05-21
+retrieved_on: 2026-11-19
+content_sha256: f806cf98a7d402ebb6c0e4be080182cfa925963fd4a9ccad79af155abce7df5d
+verification:
+  status: cited

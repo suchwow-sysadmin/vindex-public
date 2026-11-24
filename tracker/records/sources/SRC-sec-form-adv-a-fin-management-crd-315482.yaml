@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-sec-form-adv-a-fin-management-crd-315482
+title: Form ADV, A Fin Management LLC (d/b/a Affinity Partners), CRD 315482, annual amendment as
+  served by the SEC adviser search
+url: https://reports.adviserinfo.sec.gov/reports/ADV/315482/PDF/315482.pdf
+source_type: government_publication
+publisher: U.S. Securities and Exchange Commission (IAPD)
+retrieved_on: 2026-11-19
+content_sha256: 9f2b1e5a8906fc02b68dddcbec293bbb0bf49ec43651327fc96838ce338b07d2
+verification:
+  status: cited

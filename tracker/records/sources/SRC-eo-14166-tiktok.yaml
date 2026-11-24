@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-eo-14166-tiktok
+title: >-
+  Executive Order 14166 of 2025-01-20: Application of Protecting Americans From Foreign Adversary
+  Controlled Applications Act to TikTok (90 Fed. Reg. 8611)
+url: https://www.federalregister.gov/documents/full_text/text/2025/01/30/2025-02087.txt
+source_type: primary_law
+publisher: >-
+  Office of the Federal Register
+published_on: 2025-01-30
+retrieved_on: 2026-11-19
+content_sha256: 6cf9175b9e07829bf124e908477e37e128e28fe3f67b135c33b0acddbfcc6a9d
+verification:
+  status: draft

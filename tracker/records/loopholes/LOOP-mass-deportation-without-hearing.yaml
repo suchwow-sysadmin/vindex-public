@@ -1,0 +1,12 @@
+kind: Loophole
+id: LOOP-mass-deportation-without-hearing
+title: Mass Deportation Without Hearing
+loophole_type: statutory
+basis: Discovered in ICE operations context
+exploitation_pattern: '"Expedited removal" stretched beyond statutory intent'
+categories:
+  - CAT-due-process
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

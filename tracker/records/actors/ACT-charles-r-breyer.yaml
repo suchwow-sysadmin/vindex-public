@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-charles-r-breyer
+name: Charles R. Breyer
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: United States District Court for the Northern District of California
+    branch: judicial
+sources:
+  - SRC-cand-newsom-2025-09-02-opinion
+notes: Named as a judge in the opinion cited. Listed as a judge on decision records only.
+verification:
+  status: draft

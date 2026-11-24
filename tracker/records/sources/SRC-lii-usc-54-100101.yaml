@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-54-100101
+title: "54 U.S.C. § 100101 (Legal Information Institute)"
+url: "https://www.law.cornell.edu/uscode/text/54/100101"
+source_type: primary_law
+publisher: Cornell Legal Information Institute
+retrieved_on: 2026-11-19
+content_sha256: a2a5ec213b7032d88d07c04f5be1a7964a3a9d5464e6de4cdc999e6eecdb7a29
+verification:
+  status: cited

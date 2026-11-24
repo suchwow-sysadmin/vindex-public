@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-24a790-order
+title: >-
+  Bessent v. Dellinger, No. 24A790 (order and Gorsuch, J., dissenting, Feb. 21, 2025)
+url: https://www.supremecourt.gov/opinions/24pdf/24a790_6i79.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: "2025-02-21"
+retrieved_on: "2026-11-19"
+content_sha256: 0832490af94ff53389f2ddabd945bc79273b9ef31e266f7e4a7f571aa309c755
+verification:
+  status: cited

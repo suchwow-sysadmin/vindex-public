@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-sec-data-submissions-spacex-cik-1181412-2026-11-19
+title: "SEC EDGAR submissions index (JSON) for Space Exploration Technologies Corp, CIK 0001181412, as retrieved 2026-11-19: lists form type, filing date and accession number for DRS, S-1, S-1/A, EFFECT, 424B4 and 8-A12B filings"
+url: https://data.sec.gov/submissions/CIK0001181412.json
+source_type: government_publication
+publisher: U.S. Securities and Exchange Commission
+retrieved_on: 2026-11-19
+content_sha256: 5991d6b8465c0560a0c4fee1c36537d989800acddb560ff8ac3e7088f2890ce0
+verification:
+  status: cited

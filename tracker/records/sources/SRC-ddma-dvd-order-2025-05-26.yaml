@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ddma-dvd-order-2025-05-26
+title: D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. May 26, 2025), Memorandum and Order on motions
+  for reconsideration and stay, ECF No. 135
+url: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-10676/pdf/USCOURTS-mad-1_25-cv-10676-3.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Massachusetts, via GovInfo
+published_on: 2025-05-26
+retrieved_on: 2026-11-19
+content_sha256: 7fcf697e118d00d3c72bdb3d21fdc8a0419ac36877935a26bebf3d3b66297f2f
+verification:
+  status: draft

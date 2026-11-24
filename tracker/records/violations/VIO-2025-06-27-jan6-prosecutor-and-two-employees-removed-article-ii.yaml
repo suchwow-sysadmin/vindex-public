@@ -1,0 +1,44 @@
+kind: Violation
+id: VIO-2025-06-27-jan6-prosecutor-and-two-employees-removed-article-ii
+title: >-
+  DOJ's June-July 2025 removal of a former January 6 prosecutor and two other employees by one-page "Article II"
+  memoranda signed by the Attorney General (alleged in Gordon v. Executive Office of the President)
+date_occurred: "2025-06-27"
+branch: executive
+category: CAT-weaponized-justice
+subcategory: Removal of career DOJ employees, including one who prosecuted January 6 cases
+severity: medium
+summary: >-
+  The complaint alleges that the Attorney General signed memoranda removing an Assistant U.S. Attorney who had prosecuted
+  January 6 cases (June 27, 2025), a supervisory public affairs specialist at the D.C. U.S. Attorney's Office (July 7,
+  2025) and the director of the Departmental Ethics Office (July 11, 2025), each "[p]ursuant to Article II of the United
+  States Constitution and the laws of the United States," with no other stated ground. No ruling was located.
+description: >-
+  The complaint (filed July 24, 2025) quotes the first memorandum in full: "This memorandum provides official notice that
+  you are removed from your position of Assistant United States Attorney, AD-0905-29, United States Attorney's Office —
+  Florida, and from the federal service, effective immediately. Pursuant to Article II of the United States
+  Constitution and the laws of the United States, your employment with the Department of Justice is hereby
+  terminated". The complaint says the AUSA "prosecuted high-profile cases of individuals involved in the January 6, 2021
+  insurrection" while detailed to the Capitol Siege Section from November 2021 to December 2023, and that no cause or
+  process was given to any of the three. These are the plaintiffs' allegations.
+actors:
+  - actor: ACT-pam-bondi
+    role: primary
+defense_claimed: >-
+  The memoranda state only that removal is "[p]ursuant to Article II of the United States Constitution and the laws of
+  the United States." DOJ's litigation position in this case was not fetched.
+provisions:
+  - PROV-usc-5-7513
+legal_status: alleged
+status: contested
+sources:
+  - SRC-courtlistener-ddc-25cv2409-gordon-complaint-2025-07-24
+notes: >-
+  Draft written 2026-11-19. The only source is the plaintiffs' complaint, so every factual statement is an allegation,
+  except the memo text the complaint reproduces. The three plaintiffs are named because they are the parties
+  in the case caption; they are not actors in this tracker. No decision is linked: the S.D.N.Y. ruling in
+  DEC-2026-10-26-comey-v-doj-sdny held that the CSRA bars such removals of AUSAs, but it does not decide these
+  plaintiffs' claims. A motion to dismiss for lack of jurisdiction was pending in Dec. 2025 per search results (not fetched).
+  No ruling in Gordon v. EOP was located. That is a gap.
+verification:
+  status: draft

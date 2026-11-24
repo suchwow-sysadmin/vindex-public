@@ -1,0 +1,7 @@
+kind: Category
+id: CAT-due-process
+title: Due Process
+focus: Deportations without hearings, asset seizures
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed.

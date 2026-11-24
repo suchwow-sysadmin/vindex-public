@@ -1,0 +1,65 @@
+kind: Violation
+id: VIO-2025-06-07-los-angeles-national-guard-federalization-posse-comitatus
+title: National Guard federalized and deployed to Los Angeles in June 2025; a federal court found
+  the Posse Comitatus Act violated and the Ninth Circuit later found the § 12406(3) showing not made
+date_occurred: 2025-06-07
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: "On June 7, 2025 the President invoked 10 U.S.C. § 12406 to order National Guard members
+  into federal service in Los Angeles. On September 2, 2025 the district court wrote: \"In short,
+  Defendants violated the Posse Comitatus Act.\" On October 23, 2026 the Ninth Circuit affirmed a
+  preliminary injunction, writing that Defendants \"have not carried their burden to show that §
+  12406(3) authorized the Guard's federalization and deployment.\" On June 19, 2025 the Ninth
+  Circuit had stayed the TRO, concluding the President \"likely acted within his authority.\" The
+  Posse Comitatus ruling is on a separate appeal not resolved in the sources reviewed."
+description: "The act. Per the Ninth Circuit (June 19, 2025): \"the President on June 7, 2025,
+  invoked 10 U.S.C. § 12406—and only that statute—to order 4,000 members of the National Guard into
+  federal service for 60 days to protect federal personnel performing federal functions and to
+  protect federal property.\" The Secretary of Defense sent a memorandum that evening to effectuate
+  it. Posse Comitatus: the district court found \"Defendants systematically used armed soldiers ...
+  and military vehicles to set up protective perimeters and traffic blockades, engage in crowd
+  control, and otherwise demonstrate a military presence in and around Los Angeles. In short,
+  Defendants violated the Posse Comitatus Act.\" Section 12406(3): the Supreme Court's later order
+  in Trump v. Illinois says the President \"must be 'unable' with the regular military 'to execute
+  the laws of the United States'\" and \"likely must have statutory or constitutional authority to
+  execute the laws with the regular military\"; the Ninth Circuit applied that and held \"Defendants
+  have not made either of the required threshold showings here.\" Where the courts differ: the June
+  19, 2025 panel, before Trump v. Illinois, concluded the President \"likely acted within his
+  authority in federalizing the National Guard under 10 U.S.C. § 12406(3)\"; Judge Bennett dissented
+  from the October 2026 affirmance, citing the appeal's procedural posture, the legal standard for
+  ultra vires claims, and the Tenth Amendment merits."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pete-hegseth
+    role: primary
+defense_claimed: 'As recorded by the Ninth Circuit on June 19, 2025: the order was "to protect
+  federal personnel performing federal functions and to protect federal property." In Trump v.
+  Illinois the Government argued that "regular forces" in § 12406(3) "refers to civilian law
+  enforcement officers, such as those employed by Immigration and Customs Enforcement or the Federal
+  Protective Service."'
+provisions:
+  - PROV-usc-10-12406
+  - PROV-usc-18-1385
+legal_status: found_by_court
+finding_source: DEC-2025-09-02-newsom-v-trump-ndca-posse-comitatus
+status: contested
+sources:
+  - SRC-cand-newsom-2025-09-02-opinion
+  - SRC-ca9-newsom-2025-06-19-order
+  - SRC-ca9-newsom-2026-10-23-opinion
+  - SRC-scotus-25a443-order
+decisions:
+  - DEC-2025-09-02-newsom-v-trump-ndca-posse-comitatus
+  - DEC-2025-06-19-newsom-v-trump-ca9-stay
+  - DEC-2026-10-23-newsom-v-trump-ca9-opinion
+  - DEC-2025-12-23-trump-v-illinois-stay
+notes: "Draft written 2026-11-19. The finding_source is the Posse Comitatus ruling, which is an
+  injunction against Secretary Hegseth and DoD only (the court said it may lack jurisdiction to
+  enjoin the President). The Ninth Circuit ruling is preliminary-injunction posture. Gaps: the June
+  12, 2025 TRO opinion (fetched, not recorded), the Ninth Circuit disposition of the Posse Comitatus
+  appeal, and the Marines' deployment records. Status contested because the sources do not say
+  whether the deployment has ended."
+verification:
+  status: draft

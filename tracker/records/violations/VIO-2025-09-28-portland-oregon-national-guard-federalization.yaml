@@ -1,0 +1,51 @@
+kind: Violation
+id: VIO-2025-09-28-portland-oregon-national-guard-federalization
+title: National Guard federalized and deployed to Portland, Oregon, on September 28, 2025; district
+  court found 10 U.S.C. § 12406 and the Tenth Amendment violated
+date_occurred: 2025-09-28
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: On September 28, 2025 the Secretary of Defense issued a memorandum federalizing and
+  deploying Oregon National Guard members to Portland. On November 7, 2025, after trial, the
+  district court concluded "that Plaintiffs have demonstrated that Defendants violated 10 U.S.C. §
+  12406 and the Tenth Amendment" and permanently enjoined the deployment, while stating it does not
+  rule that the President can never deploy the Guard to Oregon if conditions justify it.
+description: "The act: \"Secretary Hegseth issued this September 28, 2025 Memorandum\" (D. Or. Nov.
+  7, 2025), the same day the State of Oregon and City of Portland sued. Findings: the TRO of October
+  4, 2025 held \"The President's determination was simply untethered to the facts\"; the final
+  opinion held \"the President did not have a lawful basis to federalize the National Guard under 10
+  U.S.C. § 12406\" and found that protester interference \"caused, at most, minimal interference
+  with the federal government's ability to carry out immigration and removal operations.\" The
+  injunction runs against Hegseth, DoD, Noem and DHS but not the President (footnote 24)."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pete-hegseth
+    role: primary
+  - actor: ACT-kristi-noem
+    role: enabling
+defense_claimed: 'The Government invoked § 12406(3) and § 12406(2); the court on Oct. 4 rejected
+  both: for subsection two, "Defendants have not, however, proffered any evidence demonstrating that
+  those episodes of violence were part of an organized attempt to overthrow the government as a
+  whole."'
+provisions:
+  - PROV-usc-10-12406
+legal_status: found_by_court
+finding_source: DEC-2025-11-07-oregon-v-trump-final
+status: contested
+sources:
+  - SRC-dor-oregon-2025-10-04-tro
+  - SRC-dor-oregon-2025-11-07-findings
+  - SRC-scotus-25a443-order
+decisions:
+  - DEC-2025-10-04-oregon-v-trump-tro
+  - DEC-2025-11-07-oregon-v-trump-final
+  - DEC-2025-12-23-trump-v-illinois-stay
+notes: "Draft written 2026-11-19. The Ninth Circuit's rulings on the appeal (Nos. 25-6268, 25-7194)
+  were not fetched: search results indicate a Nov. 19, 2025 administrative stay of the
+  federalization part of the injunction and a Jan. 8, 2026 order vacating that stay after the
+  Government withdrew its stay request and said Oregon Guard members were in transit to Fort Bliss
+  to demobilize. Those facts are not recorded as sourced; they are gaps to fetch."
+verification:
+  status: draft

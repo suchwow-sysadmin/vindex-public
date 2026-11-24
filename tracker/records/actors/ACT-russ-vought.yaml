@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-russ-vought
+name: Russ Vought
+actor_type: person
+offices:
+  - title: Director of the Office of Management and Budget
+    body: Office of Management and Budget
+    branch: executive
+sources:
+  - SRC-whitehouse-cabinet
+notes: start date not stated on SRC-whitehouse-cabinet
+verification:
+  status: draft

@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-54-307104
+title: "54 U.S.C. § 307104 (Legal Information Institute)"
+url: "https://www.law.cornell.edu/uscode/text/54/307104"
+source_type: primary_law
+publisher: Cornell Legal Information Institute
+retrieved_on: 2026-11-19
+content_sha256: 2d951091106977f654a4d18d666c65c6ec01d48fbe0c5f8ce46902635255c9cd
+verification:
+  status: cited

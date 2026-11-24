@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-scotus-docket-26-426
+title: Docket for No. 26-426 (and 26A406), Department of Homeland Security v. D.V.D. (U.S.),
+  including the September 29, 2026 order
+url: https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html
+source_type: court_filing
+publisher: Supreme Court of the United States
+retrieved_on: 2026-11-19
+content_sha256: cad916c2d35d4c74142bdab10a0c8ef148440461a0a39484b32d0a0773bff71b
+verification:
+  status: draft

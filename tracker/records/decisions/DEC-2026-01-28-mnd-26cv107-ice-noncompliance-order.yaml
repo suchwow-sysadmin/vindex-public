@@ -1,0 +1,33 @@
+kind: Decision
+id: DEC-2026-01-28-mnd-26cv107-ice-noncompliance-order
+court: district_court
+court_name: U.S. District Court for the District of Minnesota
+case_name: Juan T.R. v. Noem
+docket_number: 26-cv-0107 (PJS/DLM)
+decision_date: 2026-01-28
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: No. 26-cv-0107 (PJS/DLM), ECF No. 10 (D. Minn. Jan. 28, 2026)
+summary: "Chief Judge Schiltz canceled a contempt show-cause hearing after the petitioner's release
+  but recorded the Government's pattern of noncompliance: \"Attached to this order is an appendix
+  that identifies 96 court orders that ICE has violated in 74 cases.\" \"ICE has likely violated
+  more court orders in January 2026 than some federal agencies have violated in their entire
+  existence.\" \"ICE is not a law unto itself. ICE has every right to challenge the orders of this
+  Court, but, like any litigant, ICE must follow those orders unless and until they are overturned
+  or vacated.\" The court warned that \"future noncompliance with court orders may result in future
+  show-cause orders requiring the personal appearances of Lyons or other government officials.\" The
+  January 26 show-cause order (ECF No. 7) had ordered the Acting ICE Director to appear and \"show
+  cause why he should not be held in contempt for violating the Court's January 14, 2026, order.\""
+judges:
+  - ACT-patrick-j-schiltz
+sources:
+  - SRC-mnd-26cv107-order-2026-01-28
+  - SRC-mnd-26cv107-order-2026-01-26
+notes: The appendix of 96 orders is attached to ECF No. 10 as a separate filing and was not itself
+  reviewed here beyond the order's text. The court says the list "was hurriedly compiled by
+  extraordinarily busy judges" and "Undoubtedly, mistakes were made." The petitioner is identified
+  in the caption by first name and last initial under the district's policy. No contempt finding was
+  made against any official in this order.
+verification:
+  status: draft

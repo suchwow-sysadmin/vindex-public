@@ -1,0 +1,13 @@
+kind: Loophole
+id: LOOP-injunction-enforcement
+title: Injunction Enforcement
+loophole_type: procedural
+basis: Contempt Power
+exploitation_pattern: Courts cannot compel executive compliance in practice
+categories:
+  - CAT-court-defiance
+fix_difficulty: legislation
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

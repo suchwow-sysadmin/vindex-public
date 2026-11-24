@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337805
+title: 'GAO B-337805, Impoundment Control Act of 1974: Review of the President''s Special Message of August 28, 2025 (decision of 2025-09-12)'
+url: https://www.gao.gov/assets/890/881423.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-09-12
+retrieved_on: 2026-11-19
+content_sha256: 6c97915a132a32f9f9f02f4b5b813c6a3c3bba59b8e429b86041c040c1ecffa2
+verification:
+  status: cited

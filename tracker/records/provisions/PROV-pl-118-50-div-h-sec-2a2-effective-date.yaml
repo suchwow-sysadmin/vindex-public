@@ -1,0 +1,20 @@
+kind: Provision
+id: PROV-pl-118-50-div-h-sec-2a2-effective-date
+title: >-
+  Effective date of the prohibition, sec. 2(a)(2)(A)
+provision_type: other
+citation: Pub. L. No. 118-50, div. H, 138 Stat. 955 (2024)
+text_excerpt: >-
+  Subject to paragraph (3), this subsection shall apply-- (A) in the case of an application that
+  satisfies the definition of a foreign adversary controlled application pursuant to subsection
+  (g)(3)(A), beginning on the date that is 270 days after the date of the enactment of this division
+primary_source: SRC-govinfo-plaw-118-50
+notes: >-
+  Uncodified in the Statutes at Large print (noted at 15 U.S.C. 9901 note); provision_type is other
+  for the same reason as PROV-pl-119-38-epstein-files-transparency-act: the validator's statute
+  renderer handles only U.S.C. citations. Sec. 2(g)(3)(A) designates applications operated by
+  ByteDance Ltd. or TikTok (see TikTok v. Garland slip op. at 5). EO 14166 states that the
+  prohibitions "became effective on January 19, 2025"; that date is the executive order's statement,
+  not computed here.
+verification:
+  status: cited

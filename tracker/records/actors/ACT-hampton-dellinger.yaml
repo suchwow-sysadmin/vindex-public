@@ -1,0 +1,16 @@
+kind: Actor
+id: ACT-hampton-dellinger
+name: Hampton Dellinger
+actor_type: person
+offices:
+  - title: Special Counsel
+    body: Office of Special Counsel
+    branch: executive
+sources:
+  - SRC-govinfo-dcd-25-385-opinion
+notes: >-
+  Removal on Feb. 7, 2025 is the subject of VIO-2025-02-07-special-counsel-dellinger-removal.
+  Office-holding record only. Start date not stated in the sources reviewed; the opinion says he was
+  appointed to a five-year term and confirmed by the Senate.
+verification:
+  status: draft

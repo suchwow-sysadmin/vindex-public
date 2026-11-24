@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-cornelia-t-l-pillard
+name: Cornelia T. L. Pillard
+actor_type: person
+offices:
+  - title: Circuit Judge
+    body: U.S. Court of Appeals for the D.C. Circuit
+    branch: judicial
+sources:
+  - SRC-dccir-25-5124-opinion-2025-08-08
+notes: Office as stated in the cited court document. Start date not stated there. Recorded as a
+  judge on court-defiance and due-process rulings, not as an accused official. The document gives
+  the surname only; the full name is from public knowledge and should be checked by a reviewer.
+verification:
+  status: draft

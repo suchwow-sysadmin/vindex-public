@@ -1,0 +1,19 @@
+kind: Decision
+id: DEC-2026-05-04-natanson-edva-objections-overruled
+court: district_court
+court_name: U.S. District Court for the Eastern District of Virginia
+case_name: In the Matter of the Search of the Real Property and Premises of Hannah Natanson
+docket_number: 1:26-sw-00054 (WBP-AJT)
+decision_date: 2026-05-04
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: In re Search of the Real Property & Premises of Hannah Natanson, No. 1:26-sw-00054 (WBP-AJT), ECF No. 122 (E.D. Va. May 4, 2026)
+summary: "Judge Trenga reviewed the government's objections (Doc. No. 74) to the magistrate judge's order de novo. The decretal paragraph: \"it is hereby ORDERED that the Objections of the Government [Doc. No. 74] be, and the same hereby are, OVERRULED and the decision of Judge Porter to proceed as set forth in his Memorandum Opinion and Order is AFFIRMED.\" Judicial review of the seized material, rather than review by a government filter team, therefore went forward."
+judges:
+  - ACT-anthony-j-trenga
+sources:
+  - SRC-edva-26sw54-opinion-2026-05-04
+notes: The PDF's text layer drops most spaces, so only the decretal sentence, which also appears in the CourtListener snippet, is quoted. The opinion discusses the Privacy Protection Act at length (it was not read in full for this record). Status of the judicial review after May 4, 2026 was not checked.
+verification:
+  status: draft

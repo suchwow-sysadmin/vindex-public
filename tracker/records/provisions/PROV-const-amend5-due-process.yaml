@@ -1,0 +1,15 @@
+kind: Provision
+id: PROV-const-amend5-due-process
+title: Due Process Clause (Fifth Amendment)
+provision_type: constitution
+citation: U.S. Const. amend. V
+bluebook:
+  amendment: 5
+text_excerpt: nor be deprived of life, liberty, or property, without due process of law
+primary_source: SRC-nara-bill-of-rights-transcript
+notes: 'Applies to removal proceedings: "It is well established that the Fifth Amendment entitles
+  aliens to due process of law" in the context of removal proceedings (quoting Reno v. Flores), as
+  the Supreme Court restated in Trump v. J.G.G. (Apr. 7, 2025). Excerpt checked against the NARA
+  Bill of Rights transcript, which is the Amendment V text.'
+verification:
+  status: cited

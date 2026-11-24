@@ -1,0 +1,30 @@
+kind: Decision
+id: DEC-2026-10-26-comey-v-doj-sdny
+court: district_court
+court_name: United States District Court for the Southern District of New York
+case_name: Comey v. United States Department of Justice
+docket_number: 25-CV-7625
+decision_date: "2026-10-26"
+docket_type: other
+order_type: judgment
+reasoning_provided: true
+citation: >-
+  Comey v. U.S. Department of Justice, No. 25-CV-7625 (JMF), ECF 96 (S.D.N.Y. Oct. 26, 2026) (opinion and order on cross-motions for judgment on the pleadings)
+summary: >-
+  "Comey's removal was not authorized by any statute; to the contrary, it violated the CSRA." The court
+  granted retroactive reinstatement and backpay (through Dec. 20, 2025) and declarations that defendants
+  "(1) violated the separation of powers (and, relatedly, that their reliance on Article II as a removal authority was invalid), (2) violated the Administrative Procedure Act ('APA'), and (3) violated her Fifth Amendment due process and statutory rights."
+judges:
+  - ACT-jesse-m-furman
+sources:
+  - SRC-nysd-25cv7625-comey-opinion-2026-10-26
+notes: >-
+  The plaintiff, a former Assistant U.S. Attorney, was removed by a July 16, 2025 notice signed by the Director
+  of EOUSA. The court did not decide why she was removed: it "reserves judgment on Comey's First Amendment claim
+  pending supplemental briefing" (show-cause memoranda due Nov. 9, 2026), and for the other claims it assumed
+  the truth of defendants' assertion that the Attorney General directed the removal. It held the removal
+  "indisputably violated the CSRA" and rejected the argument that Article II bars Congress from limiting the
+  removal of AUSAs. Backpay amount, costs and fees were reserved. The ruling may be appealed; subsequent history
+  is a gap.
+verification:
+  status: draft

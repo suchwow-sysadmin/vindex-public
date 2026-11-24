@@ -1,0 +1,43 @@
+kind: Violation
+id: VIO-2025-04-01-ahrq-grant-funds-withheld-after-rif
+title: HHS withheld AHRQ grant funds after a reduction in force, which GAO found violated the Impoundment Control Act
+date_occurred: 2025-04-01
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  After HHS announced a reduction in force at the Agency for Healthcare Research and Quality
+  on April 1, 2025, AHRQ’s obligations and expenditures slowed, leaving $78 million
+  unobligated at the end of FY2025. GAO found HHS violated the ICA.
+description: >-
+  GAO conclusion (B-337872, 2026-10-07): "We find that HHS violated the ICA when the agency,
+  without submitting a special message to Congress, withheld funds from obligation and
+  expenditure following the RIF of AHRQ personnel responsible for grant administration." GAO
+  notes ongoing litigation over the delay in AHRQ grant funds.
+actors:
+  - actor: ACT-robert-f-kennedy-jr
+    role: primary
+defense_claimed: >-
+  HHS told GAO that “even if its actions resulted in a withholding of funds, such a
+  withholding would constitute a programmatic delay as AHRQ was taking necessary steps to
+  implement its grant-making authority in accordance with applicable statutory and regulatory
+  requirements,” and that a large portion of the unobligated balance “was due to a court
+  order.” GAO found this was an impoundment and not a programmatic delay.
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+legal_status: found_by_official_body
+finding_source: SRC-gao-b-337872
+status: contested
+sources:
+  - SRC-gao-b-337872
+notes: >-
+  Draft written 2026-11-19 from the fetched, hashed GAO decision. GAO's finding is an
+  official-body finding, not a court ruling; the GAO decision itself says the burden to
+  justify withholdings rests with the executive branch where it so states. Department heads
+  are linked as the officials responsible for the department; GAO attributes the act to the
+  agency and does not name the individual. The date is the RIF announcement date given in a
+  declaration quoted by GAO.
+verification:
+  status: draft

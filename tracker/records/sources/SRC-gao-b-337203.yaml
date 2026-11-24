@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337203
+title: 'GAO B-337203, Department of Health and Human Services—National Institutes of Health—Application of Impoundment Control Act to Availability of Funds for Grants (decision of 2025-08-05)'
+url: https://www.gao.gov/assets/890/880607.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-08-05
+retrieved_on: 2026-11-19
+content_sha256: 69eadd7cfd8e3f8ee03088d4acaaa13c750c5e30b5e8c976c1f6a44040426989
+verification:
+  status: cited

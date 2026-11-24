@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-5-7342
+title: 5 U.S.C. § 7342, Receipt and disposition of foreign gifts and decorations
+url: https://www.law.cornell.edu/uscode/text/5/7342
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: 2026-11-19
+content_sha256: eebc137eca68968f7c8e2b0dd8c26ae8438aeea44725ce03615f9fb4934bbfcc
+verification:
+  status: cited

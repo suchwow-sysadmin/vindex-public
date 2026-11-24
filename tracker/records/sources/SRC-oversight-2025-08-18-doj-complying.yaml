@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-oversight-2025-08-18-doj-complying
+title: >-
+  Chairman Comer: DOJ Complying with Epstein Records Subpoena
+url: https://oversight.house.gov/release/chairman-comer-doj-complying-with-epstein-records-subpoena/
+source_type: government_publication
+publisher: >-
+  House Committee on Oversight and Government Reform
+published_on: 2025-08-18
+retrieved_on: 2026-11-19
+content_sha256: d7de34b0976eb7f4f42695450ea4513498c0d37b8846cc6a7ad86f8df6819165
+verification:
+  status: draft

@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-sonia-sotomayor
+name: Sonia Sotomayor
+actor_type: person
+offices:
+  - title: Associate Justice
+    body: Supreme Court of the United States
+    branch: judicial
+    start: 2009-08-08
+sources:
+  - SRC-scotus-current-members
+verification:
+  status: draft

@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-scotus-docket-25a11
+title: Supreme Court docket for No. 25A11 (Trump v. Boyle)
+url: https://www.supremecourt.gov/docket/docketfiles/html/public/25a11.html
+source_type: government_publication
+publisher: Supreme Court of the United States
+retrieved_on: "2026-11-19"
+content_sha256: d19b057764fb5a88c6b4de33b2828a53461c4153b2b35a1b41d69194ff93621a
+verification:
+  status: cited

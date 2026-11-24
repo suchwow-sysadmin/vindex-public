@@ -1,0 +1,13 @@
+kind: Provision
+id: PROV-usc-28-546
+title: Vacancies in the office of United States attorney
+provision_type: statute
+citation: 28 U.S.C. § 546
+bluebook:
+  title: 28
+  code: U.S.C.
+  sections: "546"
+text_excerpt: the expiration of 120 days after appointment by the Attorney General under this section
+primary_source: SRC-lii-usc-28-546
+verification:
+  status: cited

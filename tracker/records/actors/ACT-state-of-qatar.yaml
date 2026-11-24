@@ -1,0 +1,12 @@
+kind: Actor
+id: ACT-state-of-qatar
+name: State of Qatar (government and royal family)
+actor_type: institution
+sources:
+  - SRC-abc-2025-07-28-qatar-jet-mou
+notes: Payer of the 747-8 aircraft and, in the first-term payments, of spending identified by
+  country in the Oversight Democratic staff report. The July 2025 memorandum of understanding on the
+  aircraft is reported (ABC News) to have been signed by Qatar's Minister of State for Defense
+  Affairs.
+verification:
+  status: draft

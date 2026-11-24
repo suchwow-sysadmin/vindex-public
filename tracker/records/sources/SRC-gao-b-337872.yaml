@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337872
+title: 'GAO B-337872, Department of Health and Human Services—Agency for Healthcare Research and Quality—Application of Impoundment Control Act to the Availability of Funds for Grants (decision of 2026-10-07)'
+url: https://www.gao.gov/assets/900/890779.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2026-10-07
+retrieved_on: 2026-11-19
+content_sha256: 1922d80e135c33f029cb719e377cfc6944e69d9b9d1ff7d84ec02e8978352cd1
+verification:
+  status: cited

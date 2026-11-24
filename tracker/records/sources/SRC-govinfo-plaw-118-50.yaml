@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-govinfo-plaw-118-50
+title: >-
+  Public Law 118-50, Division H: Protecting Americans from Foreign Adversary Controlled Applications
+  Act, approved Apr. 24, 2024
+url: https://www.govinfo.gov/content/pkg/PLAW-118publ50/html/PLAW-118publ50.htm
+source_type: primary_law
+publisher: >-
+  U.S. Government Publishing Office
+published_on: 2024-04-24
+retrieved_on: 2026-11-20
+content_sha256: a28f94e94257e3cb5b06499a5d98a4bafeea09181d8a62f474a1b4d69322856d
+verification:
+  status: cited

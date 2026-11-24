@@ -1,0 +1,13 @@
+kind: Provision
+id: PROV-const-art2-s1-c7
+title: Domestic Emoluments Clause
+provision_type: constitution
+citation: U.S. Const. art. II, § 1, cl. 7
+bluebook:
+  article: 2
+  section: 1
+  clause: 7
+text_excerpt: he shall not receive within that Period any other Emolument from the United States, or any of them
+primary_source: SRC-nara-constitution-transcript
+verification:
+  status: cited

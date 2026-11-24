@@ -1,0 +1,18 @@
+kind: Payment
+id: PAY-2025-fy2025-va-to-oracle
+payer: ACT-us-va
+payee: ACT-oracle-corporation
+amount: 988404886.34
+currency: USD
+period_start: 2025-01-20
+period_end: 2025-09-30
+purpose: "Federal contract and other award obligations to Oracle entities, Department of Veterans Affairs, 2025-01-20 to 2025-09-30"
+basis: official_disclosure
+sources:
+  - SRC-usaspending-oracle-by-agency-2025-01-20-to-2025-09-30
+  - SRC-usaspending-recipient-oracle-health-government-services
+  - SRC-usaspending-recipient-oracle-america-fkucygrk1eq3
+  - SRC-usaspending-recipient-oracle-america-he98wlubnw88
+notes: "Figure is the net sum of federal action obligations (USAspending transaction level, including modifications and deobligations) with action dates in the period, as of retrieval 2026-11-19. It is obligated money, not cash paid or outlays, and USAspending data can be revised. A contract award is not evidence of wrongdoing, and no source reviewed alleges that this award was improper. Query: POST https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/ with the request body in the cited Source title (recipient names matching ORACLE AMERICA, ORACLE HEALTH GOVERNMENT SERVICES or ORACLE CORPORATION, all award types); the agency row is taken from the response. The recipients are Oracle Health Government Services, Inc. (formerly Cerner Government Services), Oracle America, Inc. (two UEIs) and Oracle Corporation; USAspending's recipient profiles list ORACLE CORP / ORACLE CORPORATION as parent of each (the three recipient-profile Sources). Over the whole period 2025-01-20 to 2026-11-19 a recipient-level query (not saved as a Source) put Oracle Health Government Services at about 3.05 billion USD and the two Oracle America entities at about 124.2 million and 27.9 million USD; the split by agency and year here comes from the cited queries. No fetched source ties this award to any official's act, to the TikTok divestiture role recorded in ACT-oracle-corporation, or to any alleged violation; the link to the existing Oracle record is the company identity only. Other agencies obligated 8092120.29 USD net in the period (Agriculture 6548551.72, HHS 786761.12, DFC 576926.70, FCC 179880.75) and are not recorded separately."
+verification:
+  status: draft

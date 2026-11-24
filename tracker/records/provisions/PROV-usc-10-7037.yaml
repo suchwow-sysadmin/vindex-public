@@ -1,0 +1,24 @@
+kind: Provision
+id: PROV-usc-10-7037
+title: "Army Judge Advocate General: appointment, term, independence"
+provision_type: statute
+citation: 10 U.S.C. § 7037
+bluebook:
+  title: 10
+  code: U.S.C.
+  sections: "7037"
+text_excerpt: >-
+  the ability of the Judge Advocate General to give independent legal advice to the Secretary of
+  the Army or the Chief of Staff of the Army
+primary_source: SRC-ousc-10-7037
+notes: >-
+  Excerpt is from subsection (e)(1), which begins "No officer or employee of the Department of
+  Defense may interfere with". Subsection (a): the President, by and with the advice and consent
+  of the Senate, appoints the Judge Advocate General, "The term of office of the Judge Advocate
+  General and the Deputy Judge Advocate General is four years." Subsection (f) (removal before the
+  end of the term requires the Secretary of Defense to notify the Armed Services Committees within
+  five days, with a statement of the reason) was added by Pub. L. 119-60, Dec. 18, 2025, per the
+  section’s Amendments note, so it did not exist on Feb. 21, 2025. The Amendments note lists no
+  2025 change to subsection (e). The section has no text on removal other than subsection (f).
+verification:
+  status: cited

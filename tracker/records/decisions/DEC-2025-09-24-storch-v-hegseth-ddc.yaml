@@ -1,0 +1,32 @@
+kind: Decision
+id: DEC-2025-09-24-storch-v-hegseth-ddc
+court: district_court
+court_name: United States District Court for the District of Columbia
+case_name: Storch v. Hegseth
+docket_number: 1:25-cv-00415 (ACR)
+decision_date: "2025-09-24"
+docket_type: preliminary_injunction
+order_type: other
+reasoning_provided: true
+citation: Storch v. Hegseth, No. 25-cv-415 (ACR) (D.D.C. Sept. 24, 2025)
+summary: >-
+  The court denied reinstatement and stayed the case, while stating: "President Trump violated the
+  IGA. That much is obvious." It denied the injunction on irreparable harm: "Unable to reinstate
+  Plaintiffs to their positions, the Court DENIES Plaintiffs’ Motion for a Permanent Injunction."
+judges:
+  - ACT-ana-c-reyes
+sources:
+  - SRC-govinfo-dcd-25-415-opinion
+notes: >-
+  Judge Ana C. Reyes. The parties had agreed to treat the motion as one for a permanent injunction;
+  the court also writes "The Court will not decide the merits of Plaintiffs’ claims and whether they
+  are entitled to legal remedies, such as back pay, at this time." and on the likelihood of success,
+  "On the merits, the Court finds it likely—indeed, certain—that Plaintiffs will succeed in arguing
+  that their terminations violate the IGA." So the violation statement is a likelihood finding made
+  in deciding injunctive relief, not a merits judgment. The court did not decide the Article II
+  question: "This issue is worthy of resolution. That said, the parties (through no fault of their
+  own) have not briefed this issue sufficiently for the Court to render a decision." The case was
+  stayed pending Trump v. Slaughter and the court ordered a joint status report within 14 days of
+  that decision. What happened after June 29, 2026 is a gap (no later order fetched).
+verification:
+  status: draft

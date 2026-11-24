@@ -1,0 +1,21 @@
+kind: Actor
+id: ACT-lisa-d-cook
+name: Lisa D. Cook
+actor_type: person
+offices:
+  - title: Member, Board of Governors of the Federal Reserve System
+    body: Board of Governors of the Federal Reserve System
+    branch: executive
+    start: 2022-05-23
+sources:
+  - SRC-fed-bio-cook
+notes: >-
+  Dates from SRC-fed-bio-cook: took office May 23, 2022 to fill an unexpired term; reappointed and
+  sworn in September 13, 2023 for a term ending January 31, 2038. She remains in office under the
+  preliminary injunction left in place by Trump v. Cook (DEC-2026-06-29-trump-v-cook). Recorded as
+  the official whose removal is at issue in VIO-2025-08-25-cook-removal-attempt, not as an accused
+  official. She has not been charged with a crime as far as the fetched court records show; the
+  records state allegations by the FHFA Director and the President, which she denies in the
+  litigation.
+verification:
+  status: draft

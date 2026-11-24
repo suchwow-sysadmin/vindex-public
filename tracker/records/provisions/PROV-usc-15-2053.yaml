@@ -1,0 +1,16 @@
+kind: Provision
+id: PROV-usc-15-2053
+title: CPSC commissioner removal protection
+provision_type: statute
+citation: 15 U.S.C. § 2053(a)
+bluebook:
+  title: 15
+  code: U.S.C.
+  sections: 2053(a)
+text_excerpt: >-
+  removed by the President for neglect of duty or malfeasance in office but for no other cause
+primary_source: SRC-lii-usc-15-2053
+notes: >-
+  Excerpt copied from the LII page for 15 U.S.C. 2053; not yet run through cite-check.
+verification:
+  status: cited

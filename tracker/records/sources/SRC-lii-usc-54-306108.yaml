@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-54-306108
+title: "54 U.S.C. § 306108 (Legal Information Institute)"
+url: "https://www.law.cornell.edu/uscode/text/54/306108"
+source_type: primary_law
+publisher: Cornell Legal Information Institute
+retrieved_on: 2026-11-19
+content_sha256: 19efd7ee30e611b3e7c4afd5fbd4c214de0225766ae822f242ad25ff2a4fa09d
+verification:
+  status: cited

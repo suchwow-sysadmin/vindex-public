@@ -1,0 +1,11 @@
+kind: Actor
+id: ACT-us-ice
+name: U.S. Immigration and Customs Enforcement
+actor_type: institution
+sources:
+  - SRC-mnd-26cv628-opinion-2026-02-02
+  - SRC-dhs-x-2026-01-07-ice-minneapolis-statement
+notes: >-
+  DHS component. The Jan. 7, 2026 DHS post says ICE officers were conducting targeted operations in Minneapolis when an ICE officer fired shots.
+verification:
+  status: draft

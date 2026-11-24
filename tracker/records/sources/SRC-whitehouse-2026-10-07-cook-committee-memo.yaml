@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-whitehouse-2026-10-07-cook-committee-memo
+title: >-
+  Establishment of a Committee of Inquiry to Investigate Allegations of False Statements by Lisa DeNell Cook (Presidential Memorandum, Oct. 7, 2026)
+url: https://www.whitehouse.gov/presidential-actions/2026/10/establishment-of-a-committee-of-inquiry-to-investigate-allegations-of-false-statements-by-lisa-denell-cook/
+source_type: government_publication
+publisher: The White House
+published_on: "2026-10-07"
+retrieved_on: "2026-11-19"
+content_sha256: d01a6911b5d2af258b884c23aee286a2b47854ff098c57293c95f8f2367b7335
+verification:
+  status: cited

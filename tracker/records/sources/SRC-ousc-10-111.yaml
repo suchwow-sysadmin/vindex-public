@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-ousc-10-111
+title: 10 U.S.C. § 111, Executive department (Office of the Law Revision Counsel)
+url: https://uscode.house.gov/us/usc/119-120/t10/s111/
+source_type: primary_law
+publisher: Office of the Law Revision Counsel, U.S. House of Representatives
+retrieved_on: 2026-11-19
+content_sha256: 1f0ad2d28e14e8aed2f586972eaf433e48d99ba41c4b616e7db545952260b06b
+verification:
+  status: cited

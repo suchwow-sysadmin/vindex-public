@@ -1,0 +1,42 @@
+kind: Violation
+id: VIO-2025-02-14-fema-prior-year-efsp-ssp-ngws-withheld
+title: FEMA withheld or delayed prior-year funds for the EFSP, SSP and Next Generation Warning System grants, which GAO found violated the Impoundment Control Act
+date_occurred: 2025-02-14
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  GAO found FEMA impermissibly withheld or delayed the obligation and expenditure of prior-
+  year funds for the Emergency Food and Shelter Program, the Shelter and Services Program and
+  the Next Generation Warning System grants, without following the ICA.
+description: >-
+  GAO conclusion (B-337204.2, 2025-09-29): "FEMA impermissibly withheld or delayed the
+  obligation and expenditure of funds that Congress appropriated for the EFSP, SSP, and NGWS
+  grants without regard for the procedures and constraints set forth in the ICA." GAO said it
+  would update the decision if a court made relevant findings of fact.
+actors:
+  - actor: ACT-kristi-noem
+    role: primary
+defense_claimed: >-
+  DHS gave GAO no position: GAO states “DHS has not yet responded to our request for factual
+  information and legal views.” In litigation FEMA said its review continued “to ensure that
+  the program’s design effectively serves its statutory purpose, program goals, and agency
+  priorities,” and DHS took the position that it was authorized to terminate the grants.
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+legal_status: found_by_official_body
+finding_source: SRC-gao-b-337204-2
+status: contested
+sources:
+  - SRC-gao-b-337204-2
+notes: >-
+  Draft written 2026-11-19 from the fetched, hashed GAO decision. GAO's finding is an
+  official-body finding, not a court ruling; the GAO decision itself says the burden to
+  justify withholdings rests with the executive branch where it so states. Department heads
+  are linked as the officials responsible for the department; GAO attributes the act to the
+  agency and does not name the individual. Companion decision on FY2025 funds:
+  VIO-2025-02-14-fema-fy2025-efsp-ssp-withheld.
+verification:
+  status: draft

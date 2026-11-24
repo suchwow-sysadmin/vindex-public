@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-doj-ag-memo-2025-02-05-restoring-integrity
+title: Memorandum for All Department Employees from the Attorney General, Restoring the Integrity and Credibility of the Department of Justice, Feb. 5, 2025
+url: https://www.justice.gov/ag/media/1388506/dl?inline
+source_type: government_publication
+publisher: U.S. Department of Justice, Office of the Attorney General
+published_on: "2025-02-05"
+retrieved_on: "2026-11-19"
+content_sha256: b355a413c2b92a6528fe58e5711c3bd615d045968455e3de6fe330e330ddf17f
+verification:
+  status: cited

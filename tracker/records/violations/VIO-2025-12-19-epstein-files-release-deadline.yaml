@@ -1,0 +1,72 @@
+kind: Violation
+id: VIO-2025-12-19-epstein-files-release-deadline
+title: DOJ did not complete the Epstein Files Transparency Act release within the Act's 30-day deadline
+date_occurred: 2025-12-19
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: >-
+  The Epstein Files Transparency Act, approved November 19, 2025, required the Attorney General to
+  make the covered records public within 30 days, which is December 19, 2025. On December 19 the
+  Deputy Attorney General told Congress the Department was producing "hundreds of thousands of
+  pages" and that it "must publicly produce responsive documents on a rolling basis." DOJ announced
+  its final production on January 30, 2026, 72 days after enactment and 42 days past the deadline, and called that the
+  Department's compliance with the Act. DOJ's position is that the statute should not be read to
+  require the impossible. Whether the deadline was missed in law is contested; no court has ruled
+  on it in the sources reviewed.
+description: >-
+  Deadline. Act sec. 2(a): "Not later than 30 days after the date of enactment of this Act, the
+  Attorney General shall ... make publicly available ... all unclassified records, documents,
+  communications, and investigative materials in the possession of the Department of Justice."
+  Enactment was November 19, 2025, so day 30 is December 19, 2025. Judge Berman's December 10, 2025
+  order describes the Act as compelling DOJ "to make public by December 19, 2025" the covered
+  files.
+  What happened. December 19, 2025: Blanche's letter to Congress says the Department "is producing
+  hundreds of thousands of pages," that review of some material continues, and that the Department
+  "must publicly produce responsive documents on a rolling basis"; it said the Department
+  anticipated the ongoing review "being completed over the next two weeks" and would inform
+  Congress by the end of 2025. January 30, 2026: DOJ published "over 3 million additional pages"
+  and the Bondi and Blanche letter to Congress states that "Today's production marks the
+  Department's compliance with its production obligations under the Act." Those pages were
+  released about six weeks after the deadline and about 6 million pages were identified as
+  potentially responsive overall (DOJ letter, Jan. 30, 2026), so the December 19 production was a
+  partial one by DOJ's own account.
+  Not established. The share of covered material public on December 19 as a fraction of the
+  total, and whether other covered material remains unreleased after January 30, 2026, are not
+  settled by the sources here. DOJ says its January 30 production completed its obligations;
+  members of Congress disputed that (not fetched as primary sources).
+actors:
+  - actor: ACT-pam-bondi
+    role: primary
+  - actor: ACT-todd-blanche
+    role: primary
+  - actor: ACT-us-doj
+    role: enabling
+defense_claimed: >-
+  From the December 19, 2025 letter: the Department "has worked diligently to meet the Act's
+  deadline," but "the volume of materials to be reviewed" requires rolling production, which "is
+  consistent with well-settled caselaw that statutes should be interpreted to not require the
+  impossible." The letter also cites multiple courts' recent unsealing orders requiring review of
+  thousands of pages, late deliveries from components, new victim information, and an SDNY order
+  adding review layers, plus the need to review every page for redactions. January 30, 2026 letter:
+  more than 500 reviewers worked on the effort and the collection exceeded 6 million pages.
+provisions:
+  - PROV-pl-119-38-epstein-files-transparency-act
+legal_status: contested
+status: contested
+sources:
+  - SRC-govinfo-plaw-119-38
+  - SRC-doj-2025-12-19-blanche-letter
+  - SRC-doj-2026-01-30-bondi-blanche-letter
+  - SRC-doj-pr-26-84-epstein-3-5-million-pages
+  - SRC-courtlistener-epstein-19cr490-docket
+  - SRC-sdny-2025-12-09-maxwell-order
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. Two DOJ letters are cited from copies
+  (Dec. 19 via Just Security; the Jan. 30 letter is from justice.gov). The SDNY orders show the
+  unsealing steps DOJ cites: Maxwell grand jury and discovery order Dec. 9, 2025; Epstein grand
+  jury order Dec. 10, 2025 (docket text only). The Florida grand jury order and the December 19,
+  2025 press materials were not fetched. Day-count: Nov. 19 plus 30 days is Dec. 19; Jan. 30 is
+  72 days after Nov. 19 and 42 days after Dec. 19. This record concerns official conduct only and names no private person.
+verification:
+  status: draft

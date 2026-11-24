@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-rollcall-119-2-00088
+title: "U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 88: Motion to Discharge S.J.Res. 114, Iran hostilities (Apr. 22, 2026)"
+url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00088.htm
+source_type: government_publication
+publisher: U.S. Senate
+published_on: 2026-04-22
+retrieved_on: 2026-11-19
+content_sha256: 1d3704050bb58a3041cdd8c372ac4297171dcf36564938de47de66a969f35e6d
+verification:
+  status: cited

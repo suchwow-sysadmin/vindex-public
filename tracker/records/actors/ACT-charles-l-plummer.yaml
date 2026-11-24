@@ -1,0 +1,16 @@
+kind: Actor
+id: ACT-charles-l-plummer
+name: Charles L. Plummer
+actor_type: person
+offices:
+  - title: "The Judge Advocate General of the Air Force"
+    body: "United States Air Force"
+    branch: executive
+sources:
+  - SRC-af-bio-plummer
+notes: >-
+  Air Force biography current as of March 2025 describes him in the present tense as The Judge
+  Advocate General of the Air Force. No official source fetched states when or how he left the
+  office; the AP report (SRC-ap-2025-02-24-hegseth-jags) says he was fired. Secondary only.
+verification:
+  status: draft

@@ -1,0 +1,14 @@
+kind: Actor
+id: ACT-james-e-boasberg
+name: James E. Boasberg
+actor_type: person
+offices:
+  - title: Chief Judge
+    body: U.S. District Court for the District of Columbia
+    branch: judicial
+sources:
+  - SRC-ddc-jgg-opinion-2025-04-16
+notes: Office as stated in the cited court document. Start date not stated there. Recorded as a
+  judge on court-defiance and due-process rulings, not as an accused official.
+verification:
+  status: draft

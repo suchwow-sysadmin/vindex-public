@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-crew-2026-05-11-complaint-to-dot-oig-duffy-road-trip
+title: Complaint letter from Citizens for Responsibility and Ethics in Washington to the DOT Office of Inspector General re Secretary Duffy's participation in "The Great American Road Trip" (May 11, 2026) (an allegation, not a finding)
+url: https://www.citizensforethics.org/wp-content/uploads/2026/05/DOT-IG-Complaint-re_-Secretary-Duffys-America-250-Road-Trip.pdf
+source_type: legal_analysis
+publisher: Citizens for Responsibility and Ethics in Washington (CREW)
+published_on: 2026-05-11
+retrieved_on: 2026-11-22
+content_sha256: be61baa41edc6ffaa54530a61420f8b9b1b8dc680a20fd428736bba4cb323663
+verification:
+  status: cited
+  notes: Advocacy organization's complaint. Its contents are allegations.

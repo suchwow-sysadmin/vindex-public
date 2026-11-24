@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-10-12406
+title: "National Guard in Federal service: call"
+provision_type: statute
+citation: 10 U.S.C. § 12406
+bluebook:
+  title: 10
+  code: U.S.C.
+  sections: "12406"
+text_excerpt: the President is unable with the regular forces to execute the laws of the United States
+primary_source: SRC-ousc-10-12406
+notes: Excerpt is condition (3) of the statute. Conditions (1) and (2) are invasion and rebellion.
+verification:
+  status: cited

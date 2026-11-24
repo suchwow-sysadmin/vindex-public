@@ -1,0 +1,44 @@
+kind: Violation
+id: VIO-2025-01-20-doe-renew-americas-schools-fy2025-delay
+title: DOE delayed obligating FY2025 Renew America’s Schools funds for policy review; GAO found a violation for FY2025 funds only
+date_occurred: 2025-01-20
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  PARTIAL FINDING. GAO found DOE violated the ICA by delaying obligation of FY2025 Renew
+  America’s Schools funds for policy reasons. GAO found DOE’s handling of FY2022 through
+  FY2024 funds did not violate the ICA.
+description: >-
+  GAO conclusion (B-337208, 2025-07-31): "We conclude that DOE violated the ICA with respect
+  to the obligation of FY 2025 Schools Program funds when it delayed the obligation of those
+  funds for policy reasons." No violation part, GAO: "We conclude that DOE’s actions with
+  respect to the obligation and expenditure of FY 2022 through FY 2024 Schools Program funds
+  did not violate the ICA because those amounts are almost fully obligated, and the low
+  expenditure rate is the result of a permissible programmatic delay."
+actors:
+  - actor: ACT-chris-wright
+    role: primary
+defense_claimed: >-
+  DOE stated the reason for the delay was to review “application documents . . . to ensure
+  they are in alignment with the Administration’s priorities and policies,” and DOE “stated
+  that delays in the obligation and expenditure of Schools Program funds constitute
+  programmatic delays.” GAO rejected that for FY2025 funds.
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+legal_status: found_by_official_body
+finding_source: SRC-gao-b-337208
+status: contested
+sources:
+  - SRC-gao-b-337208
+notes: >-
+  Draft written 2026-11-19 from the fetched, hashed GAO decision. GAO's finding is an
+  official-body finding, not a court ruling; the GAO decision itself says the burden to
+  justify withholdings rests with the executive branch where it so states. Department heads
+  are linked as the officials responsible for the department; GAO attributes the act to the
+  agency and does not name the individual. The date is that of the DOE memorandum ordering a
+  review; the FY2025 delay followed.
+verification:
+  status: draft

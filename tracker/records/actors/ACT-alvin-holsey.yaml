@@ -1,0 +1,19 @@
+kind: Actor
+id: ACT-alvin-holsey
+name: Alvin Holsey
+actor_type: person
+offices:
+  - title: "Commander, U.S. Southern Command"
+    body: "U.S. Southern Command"
+    branch: executive
+    start: 2024-11-07
+    end: 2025-12-12
+sources:
+  - SRC-southcom-2025-12-12-pettus-assumes-command
+  - SRC-southcom-2025-12-01-relinquishment-release
+notes: >-
+  Start date is the SOUTHCOM release statement that he assumed command on Nov. 7, 2024 (the
+  release misspells the name as Hosley once). End date is the Dec. 12, 2025 relinquishment of
+  command. The releases describe a retirement after more than 37 years of service.
+verification:
+  status: draft

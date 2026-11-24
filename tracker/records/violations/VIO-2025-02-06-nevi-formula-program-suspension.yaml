@@ -1,0 +1,45 @@
+kind: Violation
+id: VIO-2025-02-06-nevi-formula-program-suspension
+title: FHWA memorandum suspended state EV charging (NEVI) plans and blocked new obligations, which GAO found an unauthorized deferral under the Impoundment Control Act
+date_occurred: 2025-02-06
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  On February 6, 2025 the Federal Highway Administration cancelled guidance for the National
+  Electric Vehicle Infrastructure (NEVI) Formula Program, suspended all submitted state plans,
+  and barred new obligations. GAO found the resulting withholding from expenditure was a
+  deferral under the ICA that DOT was not authorized to make, and separately found that DOT
+  violated the recording statute.
+description: >-
+  GAO conclusion (B-337137, 2025-05-22): "DOT is not authorized under the ICA to withhold
+  these funds from expenditure." GAO also found: "We conclude that DOT violated the recording
+  statute, in each of FYs 2022 through 2025" (31 U.S.C. 1501). The ICA conclusion rests on the
+  ICA fourth disclaimer and on the memorandum being a deferral "and not a programmatic delay."
+actors:
+  - actor: ACT-sean-duffy
+    role: primary
+defense_claimed: >-
+  DOT asserted that the “temporary delay in the ability to obligate new NEVI Formula Program
+  funds resulting from the issuance of new program guidance does not constitute a withholding
+  that falls within the scope of [the ICA]” because the delay is programmatic, and said the
+  new guidance and plans were needed “to address the underutilization of [NEVI Formula
+  Program] funding and implement the program at the funding level Congress intended.” (as
+  quoted in GAO B-337137). GAO rejected the programmatic-delay characterization.
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+legal_status: found_by_official_body
+finding_source: SRC-gao-b-337137
+status: contested
+sources:
+  - SRC-gao-b-337137
+notes: >-
+  Draft written 2026-11-19 from the fetched, hashed GAO decision. GAO's finding is an
+  official-body finding, not a court ruling; the GAO decision itself says the burden to
+  justify withholdings rests with the executive branch where it so states. Department heads
+  are linked as the officials responsible for the department; GAO attributes the act to the
+  agency and does not name the individual.
+verification:
+  status: draft

@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ddc-jgg-opinion-2026-02-12
+title: J.G.G. v. Trump, No. 1:25-cv-00766 (D.D.C. Feb. 12, 2026), Memorandum Opinion and order on
+  facilitating return, ECF No. 247
+url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00766/pdf/USCOURTS-dcd-1_25-cv-00766-4.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Columbia, via GovInfo
+published_on: 2026-02-12
+retrieved_on: 2026-11-19
+content_sha256: 5ead78b399ed9fa073bb9c879c401ec1f9b4072a3818ca3ac025352122b934ea
+verification:
+  status: draft

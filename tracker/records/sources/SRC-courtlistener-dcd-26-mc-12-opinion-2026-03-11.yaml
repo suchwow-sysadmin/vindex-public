@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-courtlistener-dcd-26-mc-12-opinion-2026-03-11
+title: >-
+  In re Grand Jury Subpoenas & Board of Governors of the Federal Reserve System v. United States, No. 26-mc-12 (D.D.C. Mar. 11, 2026) (memorandum opinion, ECF 23, unsealed Mar. 13, 2026)
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288962/gov.uscourts.dcd.288962.23.0_3.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Columbia, via CourtListener
+published_on: "2026-03-11"
+retrieved_on: "2026-11-19"
+content_sha256: dff84d1a18a3c2b7184b47d6895527777e2ddf983b0c0b6d5423e74690d980ba
+verification:
+  status: cited

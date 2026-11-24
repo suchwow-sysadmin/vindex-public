@@ -1,0 +1,9 @@
+kind: "Actor"
+id: "ACT-trust-for-the-national-mall"
+name: "Trust for the National Mall"
+actor_type: "institution"
+sources:
+  - "SRC-courtlistener-trump-v-youtube-178-settlement-notice"
+notes: "Described in the cited court filing as \"a 501(c)(3) tax-exempt entity dedicated to restoring, preserving, and elevating the National Mall\". Named there as the recipient of $22,000,000 \"to support the construction of the White House State Ballroom\". A private nonprofit, not a government body; listed because it is the named payee."
+verification:
+  status: "draft"

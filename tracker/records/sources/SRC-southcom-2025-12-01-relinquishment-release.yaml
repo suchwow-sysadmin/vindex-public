@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-southcom-2025-12-01-relinquishment-release
+title: "SOUTHCOM to host relinquishment-of-command Dec. 12 (press release, Dec. 1, 2025)"
+url: https://www.southcom.mil/News/PressReleases/Article/4345336/southcom-to-host-relinquishment-of-command-dec-12/
+source_type: government_publication
+publisher: "U.S. Southern Command (retrieved through a browser)"
+published_on: 2025-12-01
+retrieved_on: 2026-11-19
+content_sha256: 214f2f7b8bf4be4e5835bb920ec6c99567578a8d20668885bdbb5f400c846e0c
+verification:
+  status: cited

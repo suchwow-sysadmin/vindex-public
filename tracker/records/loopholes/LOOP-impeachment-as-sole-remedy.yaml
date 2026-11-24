@@ -1,0 +1,15 @@
+kind: Loophole
+id: LOOP-impeachment-as-sole-remedy
+title: Impeachment as Sole Remedy
+loophole_type: constitutional
+basis: Art. II, §4
+exploitation_pattern: Political process inadequate for real-time accountability
+provisions:
+  - PROV-const-art2-s4
+categories:
+  - CAT-separation-of-powers
+fix_difficulty: amendment
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

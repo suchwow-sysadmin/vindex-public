@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-cfa-letter-2026-02-27-east-wing-ballroom
+title: "Commission of Fine Arts letter to Joshua Fisher, CFA 19/FEB/26-1 (Feb. 27, 2026)"
+url: "https://www.cfa.gov/records-research/project-search/cfa-19-feb-26-1"
+source_type: government_publication
+publisher: "U.S. Commission of Fine Arts"
+published_on: 2026-02-27
+retrieved_on: 2026-11-19
+content_sha256: 84d2c270a04c625cb6c9c51616a350830877a998988832debbc424b3c200b7bd
+verification:
+  status: cited

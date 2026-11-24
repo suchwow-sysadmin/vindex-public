@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-jd-vance
+name: JD Vance
+actor_type: person
+offices:
+  - title: Vice President of the United States
+    body: United States
+    branch: executive
+sources:
+  - SRC-whitehouse-jd-vance
+notes: start date not stated on SRC-whitehouse-jd-vance
+verification:
+  status: draft

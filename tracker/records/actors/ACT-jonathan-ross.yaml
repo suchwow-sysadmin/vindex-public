@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-jonathan-ross
+name: Jonathan Ross
+actor_type: person
+offices:
+  - title: ICE agent (as described in the cited filings)
+    body: U.S. Immigration and Customs Enforcement
+    branch: executive
+sources:
+  - SRC-ddc-26cv1007-amended-complaint-2026-06-18
+  - SRC-mnd-26cv4231-ganger-complaint-2026-10-01
+notes: >-
+  Named in a court filing by the State of Minnesota, the Hennepin County Attorney and the BCA Superintendent (ECF No. 17, para. 49): "ICE Agent Jonathan Ross shot and killed 37-year-old U.S. citizen Renee Good." Also named as a defendant in a private civil complaint (Ganger v. Ross), which describes him as "a Deportation Officer or comparable officer of U.S. Immigration and Customs Enforcement." These are allegations in pleadings. No charging decision, court finding or official-body finding about his conduct was found in the sources reviewed. Named because court filings name him; no personal detail beyond that is recorded.
+verification:
+  status: draft

@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-dar-global
+name: Dar Global Holdings for Real Estate LLC
+actor_type: company
+sources:
+  - SRC-oge-278e-trump-annual-2025
+  - SRC-sfrc-minority-2026-10-whose-interests
+notes: Licensee named on OGE Form 278e for the Doha project. The Senate Foreign Relations minority
+  report says the April 2025 Doha announcement was made with Dar Global and Qatari Diar, 'a real
+  estate company owned by Qatar's sovereign wealth fund'. No fetched source shows who owns Dar
+  Global or that Qatari Diar paid the fee.
+verification:
+  status: draft

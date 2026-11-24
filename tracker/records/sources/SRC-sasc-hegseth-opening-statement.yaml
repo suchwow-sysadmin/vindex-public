@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-sasc-hegseth-opening-statement
+title: Pete Hegseth, Opening Statement, Secretary of Defense Nomination Hearing, Senate Armed
+  Services Committee (Jan. 14, 2025)
+url: https://www.armed-services.senate.gov/imo/media/doc/hegseth_opening_statement.pdf
+source_type: testimony
+publisher: U.S. Senate Committee on Armed Services
+published_on: 2025-01-14
+retrieved_on: 2026-11-19
+content_sha256: c1ba0c3fa389be087d2adc585363860b95acbef727b84b1cbc0c09dc17070c5e
+verification:
+  status: cited

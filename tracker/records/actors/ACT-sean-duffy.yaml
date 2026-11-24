@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-sean-duffy
+name: Sean Duffy
+actor_type: person
+offices:
+  - title: Secretary of Transportation
+    body: United States Department of Transportation
+    branch: executive
+sources:
+  - SRC-whitehouse-cabinet
+notes: start date not stated on SRC-whitehouse-cabinet
+verification:
+  status: draft

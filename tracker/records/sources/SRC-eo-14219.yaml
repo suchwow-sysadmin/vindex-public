@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-eo-14219
+title: 'Executive Order 14219 of 2025-02-19: Ensuring Lawful Governance and Implementing the President''s "Department of Government Efficiency" Deregulatory Initiative'
+url: https://www.federalregister.gov/documents/full_text/text/2025/02/25/2025-03138.txt
+source_type: primary_law
+publisher: Office of the Federal Register
+published_on: 2025-02-25
+retrieved_on: 2026-11-19
+content_sha256: 7a4f57fbe3688ae2c85baff54b3d24e5c90c1c42a95ecdd3b7c67a4dea38a5e8
+verification:
+  status: cited

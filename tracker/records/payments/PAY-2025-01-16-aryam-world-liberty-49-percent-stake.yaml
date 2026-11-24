@@ -1,0 +1,25 @@
+kind: Payment
+id: PAY-2025-01-16-aryam-world-liberty-49-percent-stake
+payer: ACT-aryam-investment-1
+payee: ACT-world-liberty-financial
+amount: 500000000
+currency: USD
+amount_note: "'half-billion dollar deal' per the Senate Banking minority staff report. The same
+  report says Trump family entities 'reportedly received at least $187 million dollars up front' and
+  the Witkoff family 'at least $31 million'. OGE Form 278e (calendar 2025) shows DT Marks Defi LLC
+  'Net proceeds from Equity Sale in WLF Holdco LLC' of $65,625,000 without naming the buyer."
+date: 2025-01-16
+purpose: Purchase of a 49% stake in World Liberty Financial
+basis: reported
+sources:
+  - SRC-senate-banking-minority-2026-06-17-national-security-for-sale
+  - SRC-oge-278e-trump-annual-2025
+notes: "Date: the staff report says the deal was done 'four days before the President's
+  inauguration' (Jan. 20, 2025), so the date is derived, and it falls before Trump held office. The
+  staff report's own wording is 'reportedly'; its underlying source is a Wall Street Journal story
+  (2026-01-31) that was not fetched. The payer is described as 'associated with' the UAE National
+  Security Advisor; no fetched source shows the payer is a foreign State. No violation record is
+  made from this payment: the deal predates office and the payer's status is unestablished. Timing
+  of the upfront payments relative to Jan. 20, 2025 is not in the sources."
+verification:
+  status: draft

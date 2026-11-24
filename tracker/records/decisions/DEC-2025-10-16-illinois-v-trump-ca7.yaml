@@ -1,0 +1,29 @@
+kind: Decision
+id: DEC-2025-10-16-illinois-v-trump-ca7
+court: court_of_appeals
+court_name: United States Court of Appeals for the Seventh Circuit
+case_name: State of Illinois v. Trump
+docket_number: 25-2798
+decision_date: 2025-10-16
+docket_type: other
+order_type: stay
+reasoning_provided: true
+citation: Illinois v. Trump, No. 25-2798 (7th Cir. Oct. 16, 2025) (per curiam)
+summary: "The panel denied most of the Government's stay request: \"Because we conclude that the
+  district court's factual findings at this preliminary stage were not clearly erroneous, and that
+  the facts do not justify the President's actions in Illinois under § 12406, even giving
+  substantial deference to his assertions, we deny the administration's motion for a stay pending
+  appeal except to the extent we continue our stay of the portion of the order enjoining the
+  federalization of the Guard.\""
+judges:
+  - ACT-ilana-diamond-rovner
+  - ACT-david-f-hamilton
+  - ACT-amy-j-st-eve
+sources:
+  - SRC-ca7-illinois-2025-10-16-opinion
+notes: "Preliminary posture. The Supreme Court reviewed this ruling: see
+  DEC-2025-12-23-trump-v-illinois-stay. The district court's TRO (N.D. Ill., Judge April M. Perry,
+  No. 1:25-cv-12174) is described by the Seventh Circuit; the TRO opinion itself was not retrieved
+  as readable text (gap)."
+verification:
+  status: draft

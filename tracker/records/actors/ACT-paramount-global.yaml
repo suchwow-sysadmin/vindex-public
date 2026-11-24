@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-paramount-global
+name: Paramount Global
+actor_type: company
+sources:
+  - SRC-ndtx-2-24-cv-236-notice-of-settlement
+  - SRC-fcc-25-43-paramount-skydance-order
+notes: >-
+  Company actor, not an official. Defendant, with CBS Broadcasting Inc. and CBS Interactive Inc., in
+  Trump v. Paramount Global, No. 2:24-cv-00236-Z (N.D. Tex.), and the entity whose control the FCC
+  order of July 24, 2025 transferred. Company records after the transaction (SEC filings) name the
+  successor parent Paramount Skydance Corporation, renamed Skydance Corporation on Oct. 6, 2026.
+  That successor has no separate Actor record here.
+verification:
+  status: draft

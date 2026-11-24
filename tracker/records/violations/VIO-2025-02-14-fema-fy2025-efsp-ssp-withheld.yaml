@@ -1,0 +1,47 @@
+kind: Violation
+id: VIO-2025-02-14-fema-fy2025-efsp-ssp-withheld
+title: FEMA withheld or delayed FY2025 funds for the Emergency Food and Shelter and Shelter and Services Programs; GAO found a violation for those two programs only
+date_occurred: 2025-02-14
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  PARTIAL FINDING. GAO found FEMA violated the ICA for current-year funds of the Emergency
+  Food and Shelter Program (EFSP) and Shelter and Services Program (SSP). For ten other
+  programs GAO found no ICA violation at that time.
+description: >-
+  GAO conclusion (B-337204.1, 2025-09-15): "FEMA violated the ICA when it withheld or delayed
+  the obligation of current year funds appropriated for the EFSP and SSP." No violation was
+  found for: State Homeland Security Grant Program, Urban Area Security Initiative, Nonprofit
+  Security Grant Program, Public Transportation Security Assistance Programs, Port Security
+  Grant Program, Assistance to Firefighter Grants, Staffing for Adequate Fire and Emergency
+  Response Grants, Emergency Management Performance Grant Program, Regional Catastrophic
+  Preparedness Grant Program, and Flood Hazard Mapping and Risk Analysis. GAO: "We therefore
+  find no ICA violation with respect to these funds at this time."
+actors:
+  - actor: ACT-kristi-noem
+    role: primary
+defense_claimed: >-
+  DHS gave GAO no position: GAO states “DHS has not responded to GAO’s requests for
+  information regarding the potential impoundment of appropriated funds.” GAO quotes FEMA’s
+  February 14, 2025 guidance that SSP and EFSP-H grants were “on hold” pending “additional
+  guidance from Secretary Noem,” and FEMA’s March 31, 2025 view that the DHS Secretary “may
+  exercise discretion to fund programs or return funds to the Treasury.”
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+legal_status: found_by_official_body
+finding_source: SRC-gao-b-337204-1
+status: contested
+sources:
+  - SRC-gao-b-337204-1
+notes: >-
+  Draft written 2026-11-19 from the fetched, hashed GAO decision. GAO's finding is an
+  official-body finding, not a court ruling; the GAO decision itself says the burden to
+  justify withholdings rests with the executive branch where it so states. Department heads
+  are linked as the officials responsible for the department; GAO attributes the act to the
+  agency and does not name the individual. Companion decision on prior-year funds:
+  VIO-2025-02-14-fema-prior-year-efsp-ssp-ngws-withheld.
+verification:
+  status: draft

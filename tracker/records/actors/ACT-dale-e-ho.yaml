@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-dale-e-ho
+name: Dale E. Ho
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: United States District Court for the Southern District of New York
+    branch: judicial
+sources:
+  - SRC-nysd-24cr556-adams-rule48-opinion-2025-04-02
+notes: Signed the Apr. 2, 2025 Rule 48(a) opinion in United States v. Adams. Listed as a judge on decision records only.
+verification:
+  status: draft

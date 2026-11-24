@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-oig-2026-fmic-b-016-report
+title: >-
+  Federal Reserve: Evaluation of the Eccles-1951 Renovation Project Management and Construction Costs, Evaluation Report 2026-FMIC-B-016 (Sept. 29, 2026)
+url: https://oig.federalreserve.gov/reports/board-eccles-1951-renovation-construction-costs-sep2026.pdf
+source_type: government_publication
+publisher: Office of Inspector General, Board of Governors of the Federal Reserve System and Consumer Financial Protection Bureau
+published_on: "2026-09-29"
+retrieved_on: "2026-11-19"
+content_sha256: 091be540ed6f07d03073c67ea80989f0c74b8f5f6e6f507da41bab6e1255fb00
+verification:
+  status: cited

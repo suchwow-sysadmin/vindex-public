@@ -1,0 +1,18 @@
+kind: Provision
+id: PROV-ig-act-1978
+title: Inspector General Act of 1978
+provision_type: statute
+citation: 5 U.S.C. §§ 401–424
+bluebook:
+  title: 5
+  code: U.S.C.
+  sections: "401"
+  sections_to: "424"
+text_excerpt: there is established an Office of Inspector General
+primary_source: SRC-lii-usc-5-402
+notes: PRD-VINDEX cites the Act by name only. Originally Pub. L. 95-452 (Oct. 12, 1978), set out in
+  the Appendix to title 5. Repealed and restated as 5 U.S.C. ch. 4 (§§ 401-424) by
+  Pub. L. 117-286, Dec. 27, 2022, 136 Stat. 4207 (confirmed on LII chapter 4 page, whose section
+  list runs § 401 to § 424). The excerpt is from § 402(a)(1).
+verification:
+  status: cited

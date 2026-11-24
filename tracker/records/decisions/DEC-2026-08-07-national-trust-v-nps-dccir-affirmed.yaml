@@ -1,0 +1,26 @@
+kind: "Decision"
+id: "DEC-2026-08-07-national-trust-v-nps-dccir-affirmed"
+court: "court_of_appeals"
+court_name: "U.S. Court of Appeals for the D.C. Circuit"
+case_name: "National Trust for Historic Preservation in the United States v. National Park Service"
+docket_number: "26-5123 (consolidated with 26-5134)"
+decision_date: "2026-08-07"
+docket_type: "preliminary_injunction"
+order_type: "other"
+reasoning_provided: true
+citation: "No. 26-5123 (D.C. Cir. Aug. 7, 2026) (opinion of Millett and Garcia, JJ.; Rao, J., dissenting)"
+summary: "The panel affirmed the modified preliminary injunction. Holding as written: And they very likely lack statutory authority to construct the ballroom given (i) Congress’s full constitutional control over federal property and the funding of its maintenance and development, (ii) the absence of any express or implied authorization for the ballroom construction, and (iii) express statutory limitations that the ballroom construction violates. On funds: Put simply, funds donated to the Park Service by third parties under 54 U.S.C. § 101101 are not funds “appropriated under” Section 105(d) by Congress. Disposition: For the foregoing reasons, we affirm the district court’s judgment issuing the modified preliminary injunction. The court stayed its ruling fourteen days to allow a Supreme Court application."
+judges:
+  - "ACT-patricia-a-millett"
+  - "ACT-neomi-rao"
+  - "ACT-bradley-n-garcia"
+dissents:
+  - author: "ACT-neomi-rao"
+    key_quotes:
+      - "The district court issued an extraordinary injunction halting all construction of the ballroom. This was a blatant abuse of discretion."
+      - "The ballroom is also likely within the President’s authority to make improvements to the Executive Residence at the White House."
+sources:
+  - "SRC-dccir-26-5123-opinion-2026-08-07"
+notes: "Majority: Millett and Garcia; dissent: Rao. Preliminary-injunction posture, not a final judgment. The majority also records that The Park Service chose, without any explanation, not to publish either its Environmental Assessment or its Finding of No Significant Impact. The dissent says the project \"is funded primarily with private donations to the NPS gift fund\" and argues those gift funds qualify as an appropriation. The Supreme Court stayed the injunction on Aug. 31, 2026 (DEC-2026-08-31-nps-v-national-trust-scotus)."
+verification:
+  status: "draft"

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-warner-floor-2025-11-20-fbi-cyber
+title: Sen. Mark Warner, press release on Senate floor speech, Political Purge of FBI, Collapse of U.S. Cyber Defenses (Nov. 20, 2025)
+url: https://www.warner.senate.gov/newsroom/press-releases/on-senate-floor-warner-sounds-alarm-on-political-purge-of-fbi-collapse-of-u-s-cyber-defenses-under-trump
+source_type: government_publication
+publisher: Office of Sen. Mark R. Warner
+published_on: "2025-11-20"
+retrieved_on: "2026-11-19"
+content_sha256: 5d6249a88a09d715b983933cf73518875502d4a31651bae8a614024633c80ac2
+verification:
+  status: cited

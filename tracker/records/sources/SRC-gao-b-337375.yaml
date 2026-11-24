@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337375
+title: 'GAO B-337375, Institute of Museum and Library Services—Applicability of the Impoundment Control Act to Reduction of Agency Functions (decision of 2025-06-16)'
+url: https://www.gao.gov/assets/880/878908.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-06-16
+retrieved_on: 2026-11-19
+content_sha256: 370e139b9015111876e4f0c3a1aa27e926e3500a0a9edd0ec2c147f70f2a03c0
+verification:
+  status: cited

@@ -1,0 +1,10 @@
+kind: "Actor"
+id: "ACT-office-of-the-executive-residence"
+name: "Office of the Executive Residence at the White House"
+actor_type: "institution"
+sources:
+  - "SRC-ddc-25cv4316-opinion-2026-02-26"
+  - "SRC-ncpc-staff-report-8733-2026-03-05"
+notes: "Applicant to NCPC (\"Executive Residence at the White House\") and, per defendants quoted in the district court opinion, the office under whose leadership construction is \"now proceeding\". Named defendant in National Trust v. NPS. The district court held at the preliminary stage that it is not an agency under the APA (Feb. 26, 2026) and later treated its actions as potentially ultra vires (Mar. 31, 2026)."
+verification:
+  status: "draft"

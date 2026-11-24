@@ -1,0 +1,15 @@
+kind: Loophole
+id: LOOP-pardon-power-scope
+title: Pardon Power Scope
+loophole_type: constitutional
+basis: Art. II, §2, cl. 1
+exploitation_pattern: No exception for self-dealing or co-conspirators
+provisions:
+  - PROV-const-art2-s2-c1
+categories:
+  - CAT-separation-of-powers
+fix_difficulty: amendment
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

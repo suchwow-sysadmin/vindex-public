@@ -1,0 +1,13 @@
+kind: Category
+id: CAT-unidentified-agents
+title: Ghost Agents / Unidentified Federal Agents
+focus: Federal agents using force or making arrests without identifying themselves or being identified afterward
+description: >-
+  Each unidentified agent in an incident gets an Actor record with actor_type unidentified (a "ghost"),
+  tied to their agency and the incident date, and built only from what official sources say. When a
+  charging document, court filing, or official investigation names the agent, the ghost record points
+  to that person's record (identified_as) and to the source that named them (identified_by).
+  Identification comes only from official sources, never from photos, video, facial recognition, or tips.
+verification:
+  status: draft
+  notes: Created 2026-11-19 at the maintainer's direction.

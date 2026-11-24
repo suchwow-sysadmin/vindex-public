@@ -1,0 +1,34 @@
+kind: Decision
+id: DEC-2025-08-13-global-health-council-v-trump-dccir
+court: court_of_appeals
+court_name: U.S. Court of Appeals for the D.C. Circuit
+case_name: Global Health Council v. Trump
+docket_number: 25-5097 (consolidated with 25-5098)
+decision_date: 2025-08-13
+docket_type: preliminary_injunction
+order_type: vacatur
+reasoning_provided: true
+citation: No. 25-5097 (D.C. Cir. Aug. 13, 2025) (opinion of Henderson, J.; Pan, J., dissenting)
+summary: >-
+  A divided panel vacated the part of the district court's preliminary injunction involving
+  impoundment of foreign-aid funds. Its holding: "the grantees lack a cause of action to press their
+  claims"; "APA review is precluded by the Impoundment Control Act (ICA)"; and "Instead, the
+  Comptroller General may bring suit as authorized by the ICA. Accordingly, we vacate the part of the
+  district court's preliminary injunction involving impoundment."
+judges:
+  - ACT-karen-lecraft-henderson
+  - ACT-gregory-g-katsas
+  - ACT-florence-y-pan
+sources:
+  - SRC-dccir-2025-08-13-global-health-council-opinion
+notes: >-
+  This is the original Aug. 13, 2025 opinion, which is what was fetched. Judge Henderson wrote for the
+  court; Judge Pan dissented. The district court's Sept. 3, 2025 opinion (SRC-ddc-2025-09-03-avac-global-health-opinion)
+  reports that on Aug. 28, 2025 the panel issued an amended opinion that narrowed the APA holding ("we
+  need not and do not decide whether the ICA precludes suits under the APA to enforce appropriations
+  acts") and that the en banc court denied rehearing the same day. The amended opinion was not fetched,
+  so the holdings above must not be read as the final text. Whether Judge Katsas joined the majority is
+  inferred from the caption ("Opinion for the Court filed by Circuit Judge HENDERSON. Dissenting opinion
+  by Circuit Judge PAN."); he is listed as a panel member only.
+verification:
+  status: draft

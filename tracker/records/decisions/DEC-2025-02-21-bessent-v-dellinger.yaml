@@ -1,0 +1,61 @@
+kind: Decision
+id: DEC-2025-02-21-bessent-v-dellinger
+case_name: Bessent v. Dellinger
+docket_number: 24A790
+decision_date: "2025-02-21"
+docket_type: shadow
+order_type: other
+reasoning_provided: true
+citation: >-
+  Bessent v. Dellinger, No. 24A790, 604 U.S. ___ (Feb. 21, 2025) (order; Gorsuch, J., dissenting
+  from the order holding the application in abeyance)
+summary: >-
+  The Court did not rule on the application to vacate the TRO: "the application to vacate the order
+  of the United States District Court for the District of Columbia presented to THE CHIEF JUSTICE
+  and by him referred to the Court is held in abeyance until February 26, when the TRO is set to
+  expire."
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-elena-kagan
+    vote: not_recorded
+  - justice: ACT-neil-m-gorsuch
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+    noted_dissent: true
+dissents:
+  - author: ACT-neil-m-gorsuch
+    joined_by:
+      - ACT-samuel-a-alito
+    key_quotes:
+      - >-
+        Respectfully, I believe that it has and that each additional day where the order stands only
+        serves to confirm the point.
+sources:
+  - SRC-scotus-24a790-order
+  - SRC-scotus-docket-24a790
+notes: >-
+  Votes as the order states them: "JUSTICE SOTOMAYOR and JUSTICE JACKSON would deny the
+  application." and "JUSTICE GORSUCH, with whom JUSTICE ALITO joins, dissenting from the order
+  holding the application in abeyance." Sotomayor and Jackson are recorded as dissent because the
+  order says they would have denied the application rather than hold it; the order does not call
+  that a dissent. The order does not state the other five votes. Gorsuch's dissent concludes:
+  "Accordingly, I would vacate the district court’s order and remand with instructions to consider
+  the “boundaries of traditional equitable relief.”" No Humphrey's Executor ruling.
+verification:
+  status: draft

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-sfrc-minority-2026-10-whose-interests
+title: "Senate Foreign Relations Committee minority report, October 2026 (Part III: U.S. Foreign
+  Policy or Private Enrichment?)"
+url: https://www.foreign.senate.gov/imo/media/doc/sfrc_waste_report_-_whose_interests_-_october_2026.pdf
+source_type: government_publication
+publisher: U.S. Senate Committee on Foreign Relations (minority)
+retrieved_on: 2026-11-19
+content_sha256: 5453c337bd5c44b4ec50c70006f0d8bba29752796a305384fa8dc843e65517c0
+verification:
+  status: cited

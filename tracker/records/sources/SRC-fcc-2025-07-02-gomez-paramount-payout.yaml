@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-fcc-2025-07-02-gomez-paramount-payout
+title: >-
+  Commissioner Gomez on Paramount Payout, FCC press statement (July 2, 2025)
+url: https://docs.fcc.gov/public/attachments/DOC-412662A1.pdf
+source_type: government_publication
+publisher: >-
+  Federal Communications Commission
+published_on: 2025-07-02
+retrieved_on: 2026-11-19
+content_sha256: 70d72577950cc078246d3b058740f0b4f38967dcc990e4cb46269f0413ecbd8c
+verification:
+  status: draft

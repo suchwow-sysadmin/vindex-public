@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-dems-2026-06-07-wpr-letter-to-trump
+title: "Letter from Senators Schiff, Kaine, Schumer, Reed and others to President Trump disputing the May 1, 2026 War Powers notification and requesting release of any OLC opinion (June 7, 2026)"
+url: https://www.kaine.senate.gov/imo/media/doc/wpr_letter_to_trump.pdf
+source_type: government_publication
+publisher: Office of Senator Tim Kaine
+published_on: 2026-06-07
+retrieved_on: 2026-11-19
+content_sha256: 0949e20807eaecc6fe47ad0c0e40dd1d0aaeb7a9f13e0f06ac9dc161a3cadbd8
+verification:
+  status: cited

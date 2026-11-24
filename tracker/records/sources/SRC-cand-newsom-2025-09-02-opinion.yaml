@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-cand-newsom-2025-09-02-opinion
+title: Newsom v. Trump, No. 3:25-cv-04870-CRB (N.D. Cal. Sept. 2, 2025), Opinion Granting Injunctive
+  Relief (Posse Comitatus Act)
+url: https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_25-cv-04870/pdf/USCOURTS-cand-3_25-cv-04870-3.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-09-02
+retrieved_on: 2026-11-19
+content_sha256: 9ca2b0d11eaef0f84cebaa362032b33d0f26b52eb1c0038d89ff52dc3057e2b9
+verification:
+  status: cited

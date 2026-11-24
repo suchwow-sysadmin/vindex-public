@@ -1,0 +1,25 @@
+kind: Decision
+id: DEC-2025-10-04-oregon-v-trump-tro
+court: district_court
+court_name: United States District Court for the District of Oregon
+case_name: State of Oregon v. Trump
+docket_number: 3:25-cv-01756-IM
+decision_date: 2025-10-04
+docket_type: tro
+order_type: injunction
+reasoning_provided: true
+citation: Oregon v. Trump, No. 3:25-cv-01756-IM, ECF 56 (D. Or. Oct. 4, 2025)
+summary: "The court granted a TRO against the Sept. 28, 2025 Memorandum federalizing and deploying
+  the Oregon National Guard to Portland: \"this Court GRANTS Plaintiffs' Motion for Temporary
+  Restraining Order, ECF 6, and temporarily enjoins Defendants' September 28, 2025, Memorandum
+  ordering the federalization and deployment of Oregon National Guard service members to Portland.\"
+  On § 12406(3): \"The President's determination was simply untethered to the facts.\""
+judges:
+  - ACT-karin-j-immergut
+sources:
+  - SRC-dor-oregon-2025-10-04-tro
+notes: "A second TRO followed on Oct. 5, 2025 (govinfo -1, fetched, not recorded separately). Gap:
+  the Ninth Circuit's rulings on the Oregon appeal (Nos. 25-6268, 25-7194) appear in search results
+  (Nov. 19, 2025 administrative stay; Jan. 8, 2026 order) but were not fetched."
+verification:
+  status: draft

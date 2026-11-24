@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-44-ch31
+title: Federal Records Act
+provision_type: statute
+citation: 44 U.S.C. ch. 31
+bluebook:
+  title: 44
+  code: U.S.C.
+  chapter: "31"
+text_excerpt: make and preserve records containing adequate and proper documentation
+primary_source: SRC-lii-usc-44-3101
+notes: Excerpt is from § 3101, the first section of the cited chapter.
+verification:
+  status: cited

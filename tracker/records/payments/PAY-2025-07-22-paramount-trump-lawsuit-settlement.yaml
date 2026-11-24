@@ -1,0 +1,38 @@
+kind: Payment
+id: PAY-2025-07-22-paramount-trump-lawsuit-settlement
+payer: ACT-paramount-global
+payee: ACT-donald-j-trump
+amount_undisclosed: true
+amount_note: >-
+  Sources conflict and the court filings state no amount: $16 million (Senators Markey and Lujan
+  letter of July 10, 2025) versus $36 million (their press release of July 24, 2025). See notes.
+purpose: >-
+  Settlement of Trump v. Paramount Global, No. 2:24-cv-00236-Z (N.D. Tex.), dismissed with prejudice
+  by stipulation filed July 22, 2025
+basis: reported
+sources:
+  - SRC-ndtx-2-24-cv-236-notice-of-settlement
+  - SRC-ndtx-2-24-cv-236-stipulation-of-dismissal
+  - SRC-ndtx-2-24-cv-236-notice-closing-case
+  - SRC-markey-lujan-2025-07-10-letter-to-trusty
+  - SRC-markey-lujan-2025-07-24-press-release
+notes: >-
+  What the official record establishes. N.D. Tex. docket, No. 2:24-cv-00236-Z: a Joint Notice of
+  Settlement filed July 2, 2025 (ECF 69) says "The Parties have agreed to a settlement of this
+  matter" and that they were preparing a Compromise Settlement Agreement and Release; a Joint
+  Stipulation of Dismissal With Prejudice filed July 22, 2025 (ECF 70); and a Notice dated July 25,
+  2025 (ECF 71) directing the Clerk to close the case. None of the three states an amount, a payee,
+  or a payer. What is not established. The amount: the only figures in the sources fetched conflict.
+  A July 10, 2025 letter from Senators Markey and Lujan says Paramount agreed "to settle for $16
+  million" (citing a New York Times report). The same senators' July 24, 2025 press release says
+  "Paramount settled with Trump for $36 million on Tuesday." The court filings support neither
+  figure, so amount_undisclosed is set and no amount is entered. The recipient: the filings do not
+  say who receives the money. The plaintiff of record is Donald J. Trump (with Representative Ronny
+  Jackson as co-plaintiff); the payee here is the plaintiff of record, not a finding about who is
+  paid. The settlement agreement itself was not located. Press reports and public statements about
+  the amount and recipients exist but were not used as a basis. Paramount Global's SEC filings
+  reviewed (Form 10-Q filed July 31, 2025; Forms 8-K filed May 15, July 25 and Aug. 7, 2025) do not
+  mention the lawsuit or a settlement. Basis is reported because the existence of a payment and its
+  amount rest on reporting and senators' statements, not on a disclosure or a record of the payment.
+verification:
+  status: draft

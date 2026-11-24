@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-rollcall-119-2-0170
+title: "U.S. House of Representatives Roll Call 170, 119th Congress, 2nd Session: H.Con.Res. 75, Iran hostilities (May 14, 2026)"
+url: https://clerk.house.gov/Votes/2026170
+source_type: government_publication
+publisher: Office of the Clerk, U.S. House of Representatives
+published_on: 2026-05-14
+retrieved_on: 2026-11-19
+content_sha256: e65e6236d1371403df6d02bb5d1b22bdbccefe5c9616757d66048088b1891d41
+verification:
+  status: cited

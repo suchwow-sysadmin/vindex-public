@@ -1,0 +1,57 @@
+kind: Decision
+id: DEC-2025-05-16-aarp-v-trump
+case_name: A.A.R.P. v. Trump
+docket_number: 24A1007
+decision_date: 2025-05-16
+docket_type: shadow
+order_type: injunction
+reasoning_provided: true
+citation: 605 U.S. 91 (2025) (per curiam) (No. 24A1007)
+summary: "The Court granted an injunction pending further proceedings, treated the application as a
+  petition for certiorari and granted it, vacated the Fifth Circuit's judgment, and remanded. On the
+  notice the detainees received: \"Under these circumstances, notice roughly 24 hours before
+  removal, devoid of information about how to exercise due process rights to contest that removal,
+  surely does not pass muster.\" The Court limited its holding: \"we decide today only that the
+  detainees are entitled to more notice than was given on April 18.\" Operative words: \"The
+  Government is enjoined from removing the named plaintiffs or putative class members in this action
+  under the AEA pending order by the Fifth Circuit and disposition of the petition for a writ of
+  certiorari, if such writ is timely sought.\" and \"The Government may remove the named plaintiffs
+  or putative class members under other lawful authorities.\""
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: dissent
+  - justice: ACT-samuel-a-alito
+    vote: dissent
+    wrote_opinion: true
+  - justice: ACT-sonia-sotomayor
+    vote: not_recorded
+  - justice: ACT-elena-kagan
+    vote: not_recorded
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: concur
+    wrote_opinion: true
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: not_recorded
+dissents:
+  - author: ACT-samuel-a-alito
+    joined_by:
+      - ACT-clarence-thomas
+    key_quotes:
+      - I cannot join the decision of the Court. First and most important, we lack jurisdiction and
+        therefore have no authority to issue any relief.
+sources:
+  - SRC-scotus-24a1007-opinion-2025-05-16
+  - SRC-scotus-docket-24a1007
+notes: "Votes as the opinions state them: Kavanaugh \"concurring\" (\"I understand and agree with
+  the Court's decision to grant a temporary injunction\"); Alito \"with whom JUSTICE THOMAS joins,
+  dissenting.\" The per curiam does not list who joined it, so the other six are not_recorded. The
+  Court says it did not address \"the underlying merits of the parties' claims regarding the
+  legality of removals under the AEA.\""
+verification:
+  status: draft

@@ -1,0 +1,63 @@
+kind: Violation
+id: VIO-2025-04-18-aarp-24-hour-removal-notice
+title: Alien Enemies Act detainees in the Northern District of Texas got about 24 hours' notice with
+  no information on how to contest removal
+date_occurred: 2025-04-18
+branch: executive
+category: CAT-due-process
+severity: high
+summary: "On April 17 and 18, 2025, on the detainees' account (which the Government did not contest
+  before the Supreme Court), putative class members held in the Northern District of Texas were
+  served notices of removal under the Alien Enemies Act. On May 16, 2025 the Supreme Court said:
+  \"notice roughly 24 hours before removal, devoid of information about how to exercise due process
+  rights to contest that removal, surely does not pass muster,\" and enjoined removals. It decided
+  \"only that the detainees are entitled to more notice than was given on April 18.\""
+description: "Supreme Court (May 16, 2025, per curiam): \"The Government does not contest before
+  this Court the applicants' description of the notice afforded to AEA detainees in the Northern
+  District of Texas, nor the assertion that the Government was poised to carry out removals
+  imminently.\" \"Under these circumstances, notice roughly 24 hours before removal, devoid of
+  information about how to exercise due process rights to contest that removal, surely does not pass
+  muster.\" The Court had on April 19 directed the Government \"not to remove any member of the
+  putative class of detainees from the United States until further order of this Court\" (Thomas and
+  Alito dissenting), after the Government, in the district court, \"represented that, in its view,
+  removal of putative class members as soon as the next day 'would be consistent with' its due
+  process obligations, and it 'reserve[d] the right' to take such action.\" Not established: that
+  any removal occurred under those notices; the Court records that the named applicants had not
+  received formal notice."
+actors:
+  - actor: ACT-kristi-noem
+    role: primary
+defense_claimed: As the per curiam recounts, the Government told the district court that removal "as
+  soon as the next day" "would be consistent with" its due process obligations, and it "has agreed
+  to forgo removing the named petitioners pursuant to the AEA while their habeas proceedings are
+  pending." The dissent (Alito, joined by Thomas) argued the Court lacked jurisdiction and that
+  class relief was unavailable. The Court rejected the proposition "that a class-action defendant
+  may defeat class treatment ... by promising as a matter of grace to treat named plaintiffs
+  differently."
+provisions:
+  - PROV-const-amend5-due-process
+  - PROV-usc-50-21-24
+loopholes:
+  - LOOP-mass-deportation-without-hearing
+decisions:
+  - DEC-2025-04-07-trump-v-jgg
+  - DEC-2025-04-19-aarp-v-trump-interim-order
+  - DEC-2025-05-16-aarp-v-trump
+legal_status: found_by_court
+finding_source: DEC-2025-05-16-aarp-v-trump
+status: resolved
+sources:
+  - SRC-scotus-24a1007-opinion-2025-05-16
+  - SRC-scotus-docket-24a1007
+  - SRC-scotus-24a1007-alito-dissent-2025-04-19
+  - SRC-scotus-24a931-opinion
+notes: The Court's finding is about the notice, not about any completed removal, and is explicitly
+  limited to "more notice than was given on April 18." It is an interim ruling on an application for
+  an injunction; the Court did not decide the AEA's lawfulness and remanded to the Fifth Circuit to
+  decide what notice is due. status is resolved because the Court enjoined removals; whether the
+  Government has since changed its notice practice is not in the sources reviewed. Noem is listed as
+  DHS Secretary and a named respondent; the Court attributes the notice to "the Government." Draft
+  written 2026-11-19 from fetched, hashed sources only. This record concerns official conduct only
+  and names no private person.
+verification:
+  status: draft

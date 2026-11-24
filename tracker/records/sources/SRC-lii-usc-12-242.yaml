@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-lii-usc-12-242
+title: >-
+  12 U.S.C. 242 (Federal Reserve Board: appointment, terms, removal for cause)
+url: https://www.law.cornell.edu/uscode/text/12/242
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-19"
+content_sha256: 3bce1ea5e0772eef534386d114bb624919465ab349148b216a07f5071b56a2ae
+verification:
+  status: cited

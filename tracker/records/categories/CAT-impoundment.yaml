@@ -1,0 +1,7 @@
+kind: Category
+id: CAT-impoundment
+title: Impoundment
+focus: Refusing to spend appropriated funds
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed.

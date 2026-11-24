@@ -1,0 +1,31 @@
+kind: Decision
+id: DEC-2025-05-21-dvd-ddma-violation-finding
+court: district_court
+court_name: U.S. District Court for the District of Massachusetts
+case_name: D.V.D. v. U.S. Department of Homeland Security
+docket_number: 1:25-cv-10676-BEM
+decision_date: 2025-05-21
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: No. 1:25-cv-10676-BEM, ECF No. 118 (D. Mass. May 21, 2025)
+summary: "Memorandum recording an oral finding of noncompliance: \"At today's hearing, the Court
+  found that Defendants violated the Preliminary Injunction entered in this case by failing to
+  provide six non-citizen class members a 'meaningful opportunity' to assert claims for protection
+  under the Convention Against Torture before initiating removal to a third country.\" On the facts:
+  \"Giving every credit to Defendants' account, the non-citizens at issue had fewer than 24 hours'
+  notice, and zero business hours' notice, before being put on a plane and sent to a country as to
+  which the U.S. Department of State issues the following warning: 'Do not travel to South Sudan due
+  to crime, kidnapping, and armed conflict.'\" The Government's position: \"Defendants maintain that
+  ambiguity in the phrase 'meaningful opportunity' precipitated this controversy.\" The court
+  answered: \"this is not one of those hard cases.\""
+judges:
+  - ACT-brian-e-murphy
+sources:
+  - SRC-ddma-dvd-memo-2025-05-21
+notes: This is a finding that the injunction was violated, not a contempt adjudication. The separate
+  May 21 "order on remedy" (ECF No. 119) was not fetched; the Supreme Court describes it in
+  DEC-2025-07-03-dhs-v-dvd-clarification and held it unenforceable once the injunction was stayed.
+  The Supreme Court's July 3 recital repeats the finding of violation without disturbing it.
+verification:
+  status: draft

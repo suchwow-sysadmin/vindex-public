@@ -1,0 +1,59 @@
+kind: Violation
+id: VIO-2026-06-09-iran-post-ceasefire-strikes
+title: Trump ordered precision strikes on Iran on June 9, 2026, during the ceasefire, after an
+  Apache was forced down
+date_occurred: 2026-06-09
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: On June 9, 2026, U.S. forces struck targets in Iran at President Donald Trump's direction,
+  which his June 12 report says responded to Iran forcing a U.S. Army AH-64 Apache to crash land on
+  June 8 during the ceasefire. The report cites Article II. No new authorization for force is
+  identified in the sources reviewed. Whether this is a new action or a continuation of the
+  hostilities that began February 28 is disputed.
+description: "The President's June 12, 2026 report says: 'On June 8, 2026, despite these good-faith
+  diplomatic efforts and the ongoing ceasefire, Iran engaged a United States Army AH-64 Apache
+  helicopter, forcing its crash landing. In response, at my direction, on June 9, 2026, United
+  States Armed Forces commenced precision strikes against numerous targets within Iran including
+  ballistic missile sites, maritime mining capabilities, air defenses, and command and control
+  capabilities.' The House Document caption cites 50 U.S.C. 1543(c), the supplemental-reports
+  provision, not 1543(a)(3); the sources reviewed do not say whether the administration treats this
+  report as starting a new 60-day period. The May 1 letter had said the February 28 hostilities
+  'have terminated'; the senators' June 7 letter says they 'never terminated.' Congress after this
+  date: Senate rejected S.J.Res. 172 discharge (June 16, 47 to 48), agreed H.Con.Res. 86 (June 23,
+  50 to 48), and later votes listed in VIO-2026-02-28-iran-operation-epic-fury. These resolutions
+  concern hostilities with Iran in general; none names this action, so they are context, not
+  findings about it."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+defense_claimed: '"I directed this military action consistent with my responsibility to protect
+  Americans and United States interests both at home and abroad and in furtherance of United States
+  national security and foreign policy interests. I acted pursuant to my constitutional authority as
+  Commander in Chief and as Chief Executive to conduct United States foreign relations." The strikes
+  "were limited, measured, planned, and executed in a manner designed to minimize civilian
+  casualties." (H.R. Doc. 119-162, June 12, 2026.)'
+provisions:
+  - PROV-const-art1-s8-c11
+  - PROV-const-art2-s2-c1
+  - PROV-usc-50-1541-1548
+legal_status: contested
+status: contested
+sources:
+  - SRC-house-doc-119-162
+  - SRC-whitehouse-2026-05-01-wpr-letter-iran-hostilities-terminated
+  - SRC-senate-dems-2026-06-07-wpr-letter-to-trump
+  - SRC-senate-rollcall-119-2-00174
+  - SRC-senate-rollcall-119-2-00184
+  - SRC-senate-rollcall-119-2-00192
+  - SRC-senate-rollcall-119-2-00207
+  - SRC-senate-rollcall-119-2-00216
+  - SRC-senate-rollcall-119-2-00244
+  - SRC-senate-rollcall-119-2-00269
+  - SRC-house-rollcall-119-2-0282
+  - SRC-house-rollcall-119-2-0307
+notes: "Drafted 2026-11-19. Same open items as VIO-2026-02-28-iran-operation-epic-fury: no OLC
+  opinion located, no court ruling, no consultation records. The Apache incident is stated only in
+  the President's report; no independent official source was fetched for it."
+verification:
+  status: draft

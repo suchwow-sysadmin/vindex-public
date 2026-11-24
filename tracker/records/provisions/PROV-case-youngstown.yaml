@@ -1,0 +1,17 @@
+kind: Provision
+id: PROV-case-youngstown
+title: Presidential seizure limits
+provision_type: case
+citation: Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952)
+bluebook:
+  case_name: Youngstown Sheet & Tube Co. v. Sawyer
+  volume: 343
+  reporter: U.S.
+  page: 579
+  year: 1952
+text_excerpt: must stem either from an act of Congress or from the Constitution itself
+primary_source: SRC-lii-us-343-579
+notes: Seeded from the original shadow-docket planning document, Appendix A. Not yet
+  reviewed.
+verification:
+  status: cited

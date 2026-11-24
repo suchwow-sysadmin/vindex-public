@@ -1,0 +1,20 @@
+kind: Actor
+id: ACT-keith-sonderling
+name: Keith Sonderling
+actor_type: person
+offices:
+  - title: Deputy Secretary of Labor
+    body: United States Department of Labor
+    branch: executive
+  - title: Acting Director
+    body: Institute of Museum and Library Services
+    branch: executive
+  - title: Secretary of Labor
+    body: United States Department of Labor
+    branch: executive
+sources:
+  - SRC-whitehouse-cabinet
+  - SRC-gao-b-337375
+notes: GAO B-337375 says "Deputy Secretary of Labor Keith E. Sonderling was sworn in as Acting Director of IMLS" in 2025. Listed as Secretary of Labor on SRC-whitehouse-cabinet (retrieved 2026-11-18). Start and end dates of each office are not stated in these sources.
+verification:
+  status: draft

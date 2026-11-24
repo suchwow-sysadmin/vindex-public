@@ -1,0 +1,51 @@
+kind: Decision
+id: DEC-2025-06-06-ssa-v-afscme
+case_name: Social Security Administration v. American Federation of State, County, and Municipal Employees
+docket_number: 24A1063
+decision_date: 2025-06-06
+docket_type: shadow
+order_type: stay
+reasoning_provided: true
+citation: 605 U.S. ___ (2025) (No. 24A1063)
+summary: The Court stayed the District of Maryland's April 17, 2025 preliminary injunction that barred SSA
+  from giving DOGE affiliates access to SSA records, pending the Fourth Circuit appeal and any certiorari
+  petition. The order says "SSA may proceed to afford members of the SSA DOGE Team access to the agency
+  records in question in order for those members to do their work."
+votes:
+  - justice: ACT-elena-kagan
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+    wrote_opinion: true
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+dissents:
+  - author: ACT-ketanji-brown-jackson
+    joined_by:
+      - ACT-sonia-sotomayor
+    key_quotes:
+      - "I would proceed without fear or favor to require DOGE and the Government to do what all other litigants must do to secure a stay from this Court: comply with lower court orders constraining their behavior unless and until they establish that irreparable harm will result such that equity requires a different course."
+sources:
+  - SRC-scotus-24a1063-order
+  - SRC-scotus-docket-24a1063
+notes: 'Vote as stated in the order itself: "JUSTICE KAGAN would deny the application. JUSTICE JACKSON, with
+  whom JUSTICE SOTOMAYOR joins, dissenting from the grant of application for stay." The order does not name
+  or count the justices in the majority, so the six others are not_recorded; a 6-3 tally appears in press
+  and SCOTUSblog, not in the order. Kagan noted dissent without opinion. The order is unsigned. Docket
+  number is 24A1063 (not 24A1079). The underlying injunction was a preliminary ruling and the stay is not a
+  merits decision. The dissent quote is from the Jackson opinion in SRC-scotus-24a1063-order.'
+verification:
+  status: draft

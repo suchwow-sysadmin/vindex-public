@@ -1,0 +1,35 @@
+kind: Payment
+id: PAY-2025-05-21-qatar-747-8-to-department-of-war
+payer: ACT-state-of-qatar
+payee: ACT-us-department-of-war
+amount_undisclosed: true
+amount_note: No official value found. S. Res. 244 recites 'the estimated value of the plane is
+  $400,000,000' and the Senate Foreign Relations minority report says 'valued at approximately $400
+  million'. Both are estimates, not an appraisal by the recipient. The roughly $400 million figures
+  in Air Force testimony reported by Rep. Courtney's fact sheet are retrofit costs, not the
+  aircraft's value.
+date: 2025-05-21
+purpose: Gift of a Boeing 747-8 former Qatari head-of-state aircraft, accepted for conversion into
+  the VC-25B Bridge presidential aircraft
+basis: reported
+sources:
+  - SRC-sfrc-minority-2026-10-whose-interests
+  - SRC-courtney-2026-09-14-bridge-aircraft-fact-sheet
+  - SRC-crec-2025-05-21-s-res-244
+  - SRC-cnn-2025-05-21-pentagon-accepts-qatar-jet
+  - SRC-abc-2025-07-28-qatar-jet-mou
+  - SRC-abc-2026-08-06-qatar-jet-no-final-decision
+notes: "The recipient of record is the Department, not the President. Official first-party records
+  (the Pentagon's May 21, 2025 statement, the July 2025 memorandum of understanding, Air Force
+  releases of 2026-05-01 and 2026-06-19) were not obtained: war.gov, defense.gov and af.mil returned
+  HTTP 403 to scripted download, and the MOU is not public (ABC News reviewed it). Basis is
+  'reported' because the acceptance is documented here only by congressional documents and press.
+  Acceptance date: Rep. Courtney's fact sheet says 'May 21, 2025: Defense Secretary Pete Hegseth
+  formally accepted the aircraft on behalf of the US Air Force.' The MOU is reported (ABC,
+  2025-07-28) as signed in July 2025 and as stating 'The donation is unconditional'. Planned onward
+  transfer to the Donald J. Trump Presidential Library Foundation is reported by ABC sources only; a
+  White House official said on 2026-08-06 'No final decision has been made yet' on the aircraft's
+  future. Aircraft entered presidential service 2026-07-01 per the Senate Foreign Relations minority
+  report."
+verification:
+  status: draft

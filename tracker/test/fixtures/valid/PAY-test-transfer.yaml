@@ -1,0 +1,15 @@
+kind: Payment
+id: PAY-test-transfer
+payer: ACT-test-office
+payee: ACT-test-justice
+via:
+  - ACT-test-office
+amount: 1000000
+currency: USD
+date: 2026-01-05
+purpose: Fictional licence fee used to test the schema
+basis: official_disclosure
+sources:
+  - SRC-test-order
+verification:
+  status: draft

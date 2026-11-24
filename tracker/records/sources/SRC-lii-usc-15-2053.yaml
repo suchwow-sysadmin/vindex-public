@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-lii-usc-15-2053
+title: >-
+  15 U.S.C. 2053 (Consumer Product Safety Commission, structure and removal)
+url: https://www.law.cornell.edu/uscode/text/15/2053
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-20"
+content_sha256: c340341d5ea56d7cc518868cbcaca00795784bdc5fc2459d8482c71acbcc7d57
+verification:
+  status: cited

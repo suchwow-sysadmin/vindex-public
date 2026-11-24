@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-dccir-2025-08-13-global-health-council-opinion
+title: 'Global Health Council v. Trump, No. 25-5097 (D.C. Cir. Aug. 13, 2025), panel opinion with Pan dissent (original version, later amended Aug. 28, 2025)'
+url: https://media.cadc.uscourts.gov/opinions/docs/2025/08/25-5097-2129854.pdf
+source_type: court_opinion
+publisher: U.S. Court of Appeals for the D.C. Circuit
+published_on: 2025-08-13
+retrieved_on: 2026-11-19
+content_sha256: 425895c0a464ac0287a90cd843ef8cbaaf14c6cc8e50d49f779992301a75a255
+verification:
+  status: cited

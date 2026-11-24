@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ddmd-abrego-opinion-2025-12-11
+title: Abrego Garcia v. Noem, No. 8:25-cv-02780-PX (D. Md. Dec. 11, 2025), Memorandum Opinion
+  granting habeas petition, ECF No. 110
+url: https://www.govinfo.gov/content/pkg/USCOURTS-mdd-8_25-cv-02780/pdf/USCOURTS-mdd-8_25-cv-02780-0.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Maryland, via GovInfo
+published_on: 2025-12-11
+retrieved_on: 2026-11-19
+content_sha256: 27fa44afe58ff5f9e05d2d54ae590a1567457b2a6ae3bda56529ac63034f7e35
+verification:
+  status: draft

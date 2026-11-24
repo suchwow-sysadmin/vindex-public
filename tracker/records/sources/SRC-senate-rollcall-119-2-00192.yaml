@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-senate-rollcall-119-2-00192
+title: "U.S. Senate Roll Call Vote 119th Congress, 2nd Session, Vote 192: Motion to Proceed to S.J.Res. 185, Iran hostilities (June 24, 2026)"
+url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00192.htm
+source_type: government_publication
+publisher: U.S. Senate
+published_on: 2026-06-24
+retrieved_on: 2026-11-19
+content_sha256: 5e9d4aded380d0b3b1ce7b810c84c47d4a7eed5299dd7ecc6c1951985c5382c3
+verification:
+  status: cited

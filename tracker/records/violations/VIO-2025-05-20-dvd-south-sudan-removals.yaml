@@ -1,0 +1,67 @@
+kind: Violation
+id: VIO-2025-05-20-dvd-south-sudan-removals
+title: Class members were sent toward South Sudan without a meaningful chance to raise a torture
+  claim, violating the D. Mass. injunction
+date_occurred: 2025-05-20
+date_discovered: 2025-05-21
+branch: executive
+category: CAT-court-defiance
+severity: high
+summary: On May 21, 2025 Judge Murphy found "that Defendants violated the Preliminary Injunction
+  entered in this case by failing to provide six non-citizen class members a 'meaningful
+  opportunity' to assert claims for protection under the Convention Against Torture before
+  initiating removal to a third country." The Supreme Court stayed that injunction on June 23, 2025
+  and on July 3 held the district court's remedial order unenforceable. The finding that the
+  injunction was violated was not vacated in the sources reviewed.
+description: "Finding (D. Mass., May 21, 2025): \"Giving every credit to Defendants' account, the
+  non-citizens at issue had fewer than 24 hours' notice, and zero business hours' notice, before
+  being put on a plane and sent to a country as to which the U.S. Department of State issues the
+  following warning: 'Do not travel to South Sudan due to crime, kidnapping, and armed conflict.'\"
+  May 26: \"By racing to get six class members onto a plane to unstable South Sudan, clearly in
+  breach of the law and this Court's order, Defendants gave this Court no choice but to find that
+  they were in violation of the Preliminary Injunction.\" The court did not order the individuals
+  returned; it \"accepted Defendants' own suggestion that they be allowed to keep the individuals
+  out of the country and finish their process abroad.\" Supreme Court, July 3: \"Our June 23 order
+  stayed the April 18 preliminary injunction in full. The May 21 remedial order cannot now be used
+  to enforce an injunction that our stay rendered unenforceable,\" and it recited without disturbing
+  it that \"The District Court later found that the Government had violated that injunction.\" The
+  court called the injunction's wording \"meaningful opportunity\" clear enough that \"this is not
+  one of those hard cases.\""
+actors:
+  - actor: ACT-kristi-noem
+    role: primary
+defense_claimed: "From the district court's memorandum: \"Defendants maintain that ambiguity in the
+  phrase 'meaningful opportunity' precipitated this controversy.\" Defendants moved for
+  reconsideration and a stay, which the court denied on May 26. Per Justice Sotomayor's July 3
+  dissent, the Government's motion in the Supreme Court accused the district court of
+  \"unprecedented defiance.\""
+provisions:
+  - PROV-const-amend5-due-process
+loopholes:
+  - LOOP-court-order-defiance-cycle
+  - LOOP-injunction-enforcement
+decisions:
+  - DEC-2025-04-18-dvd-ddma-preliminary-injunction
+  - DEC-2025-05-21-dvd-ddma-violation-finding
+  - DEC-2025-05-26-dvd-ddma-reconsideration-denied
+  - DEC-2025-06-23-dhs-v-dvd
+  - DEC-2025-07-03-dhs-v-dvd-clarification
+legal_status: found_by_court
+finding_source: DEC-2025-05-21-dvd-ddma-violation-finding
+status: contested
+sources:
+  - SRC-ddma-dvd-memo-2025-05-21
+  - SRC-ddma-dvd-order-2025-05-26
+  - SRC-scotus-24a1153-order-2025-06-23
+  - SRC-scotus-24a1153-order-2025-07-03
+notes: "The finding was made orally at the May 21 hearing and recorded in the memorandum; it is a
+  finding of violation of the injunction, not a contempt holding. Effect since: the Supreme Court
+  stayed the injunction (June 23) and held the remedial order unenforceable (July 3), and the
+  district court later issued a final judgment (Feb. 25, 2026) that the Supreme Court has itself
+  stayed (Sept. 29, 2026). The court counts six class members; Justice Sotomayor's July 3 dissent
+  refers to eight, a difference these sources do not explain. date_occurred is May 20 because the
+  May 21 memorandum refers to \"yesterday's events.\" Noem is the DHS Secretary and named defendant;
+  the court attributes the act to \"Defendants.\" Draft written 2026-11-19 from fetched, hashed
+  sources only. This record concerns official conduct only and names no private person."
+verification:
+  status: draft

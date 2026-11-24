@@ -1,0 +1,69 @@
+kind: Violation
+id: VIO-2025-07-24-habba-acting-us-attorney-fvra
+title: >-
+  The Attorney General's July 24, 2025 steps to keep Alina Habba in charge of the New Jersey U.S.
+  Attorney's Office were held not to comply with the Vacancies Act
+date_occurred: "2025-07-24"
+branch: executive
+category: CAT-recess-appointments
+severity: high
+summary: >-
+  On July 24, 2025 the President withdrew Habba's nomination, Habba resigned as interim U.S.
+  Attorney, and the Attorney General made her a "Special Attorney" and designated her First
+  Assistant, so that the government could treat her as Acting U.S. Attorney under the Federal
+  Vacancies Reform Act. The Third Circuit held on Dec. 1, 2025: "As it stands, Habba alone is
+  exercising all the powers of a U.S. Attorney, making her an Acting U.S. Attorney whose appointment
+  is not FVRA-compliant."
+description: >-
+  The Third Circuit describes the steps: "on July 24, the Trump administration took several steps:
+  (1) the President withdrew Habba’s nomination for U.S. Attorney; (2) Habba resigned as Interim
+  U.S. Attorney;" It held three things: "Habba is not the Acting U.S. Attorney for the District of
+  New Jersey by virtue of her appointment as First Assistant U.S. Attorney because only the first
+  assistant in place at the time the vacancy arises automatically assumes the functions and duties
+  of the office under the FVRA." "Additionally, because Habba was nominated for the vacant U.S.
+  Attorney position, the FVRA’s nomination bar prevents her from assuming the role of Acting U.S.
+  Attorney." and "Finally, the Attorney General’s delegation of all the powers of a U.S. Attorney to
+  Habba is prohibited by the FVRA’s exclusivity provision." The district court had reached the same
+  conclusion on Aug. 21, 2025: "Faced with the question of whether Ms. Habba is lawfully performing
+  the functions and duties of the office of the United States Attorney for the District of New
+  Jersey, I conclude that she is not." and found she had exercised the office "without lawful
+  authority since July 1, 2025."
+actors:
+  - actor: ACT-pam-bondi
+    role: primary
+  - actor: ACT-alina-habba
+    role: primary
+  - actor: ACT-donald-j-trump
+    role: enabling
+defense_claimed: >-
+  As described by the Third Circuit, not from the government's own brief (not fetched): "the
+  Government contends that Habba is the Acting U.S. Attorney for the District of New Jersey." Per
+  the court, the government recognizes that on its reading "the FVRA’s exclusivity provision creates
+  “only a minimal constraint”", and it argues that the court's reading "would undermine the
+  operation of the federal government."
+provisions:
+  - PROV-usc-5-3345-3349
+  - PROV-const-art2-s2-c2
+loopholes:
+  - LOOP-fvra-acting-officials
+decisions:
+  - DEC-2025-08-21-us-v-giraud-dnj
+  - DEC-2025-12-01-us-v-giraud-3d-cir
+legal_status: found_by_court
+finding_source: DEC-2025-12-01-us-v-giraud-3d-cir
+status: contested
+sources:
+  - SRC-govinfo-ca3-25-2635-opinion
+  - SRC-govinfo-njd-24-cr-768-opinion
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. The finding is that Habba's service as
+  Acting U.S. Attorney did not comply with the FVRA; it was made in rulings on motions to disqualify
+  her from two criminal prosecutions; the district court denied dismissal of the indictments and the Third Circuit affirmed the disqualification order. The Third
+  Circuit affirmed disqualification; it did not decide whether some narrower delegation of powers to
+  a first assistant would be permitted ("we do not decide that today"). The district court had
+  stayed its decision pending appeal. status is contested because later events (rehearing,
+  certiorari, whether Habba left the post) were not fetched and are gaps. No GAO decision is
+  recorded: gao.gov returned HTTP 403 to a scripted request and was not used. Other courts have
+  addressed other acting U.S. Attorneys; none was fetched, so none is recorded.
+verification:
+  status: draft

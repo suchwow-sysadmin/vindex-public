@@ -1,0 +1,19 @@
+kind: "Decision"
+id: "DEC-2026-03-31-national-trust-v-nps-ddc-pi-granted"
+court: "district_court"
+court_name: "U.S. District Court for the District of Columbia"
+case_name: "National Trust for Historic Preservation in the United States v. National Park Service"
+docket_number: "1:25-cv-04316-RJL"
+decision_date: "2026-03-31"
+docket_type: "preliminary_injunction"
+order_type: "injunction"
+reasoning_provided: true
+citation: "No. 1:25-cv-04316 (D.D.C. Mar. 31, 2026), Dkt. 60 (memorandum opinion of Leon, J.)"
+summary: "I have concluded that the National Trust is likely to succeed on the merits because no statute comes close to giving the President the authority he claims to have. As such, I must therefore GRANT the National Trust's Motion for a Preliminary Injunction, and the ballroom construction project must stop until Congress authorizes its completion. The order excepted actions strictly necessary for the safety and security of the White House and the President."
+judges:
+  - "ACT-richard-j-leon"
+sources:
+  - "SRC-ddc-25cv4316-opinion-2026-03-31"
+notes: "A preliminary ruling on likelihood of success, not a final merits judgment. The opinion states the ballroom \"is now projected to cost around $400 million\" and that, per the parties' filings, CFA approved the design on Feb. 27, 2026 (the CFA letter is dated Feb. 27; its meeting was Feb. 19) and NCPC was scheduled to vote on Apr. 2, 2026. The injunction was stayed 14 days at defendants' request, later extended; see DEC-2026-04-11-national-trust-v-nps-dccir-remand and DEC-2026-08-31-nps-v-national-trust-scotus."
+verification:
+  status: "draft"

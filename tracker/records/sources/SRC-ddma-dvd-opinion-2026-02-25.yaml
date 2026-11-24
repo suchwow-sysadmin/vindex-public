@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ddma-dvd-opinion-2026-02-25
+title: D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. Feb. 25, 2026), Memorandum and Order on motion
+  to dismiss and partial summary judgment, ECF No. 241
+url: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-10676/pdf/USCOURTS-mad-1_25-cv-10676-5.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Massachusetts, via GovInfo
+published_on: 2026-02-25
+retrieved_on: 2026-11-19
+content_sha256: d2e89df701b28d45cfc8efb703e2d2c682b84510dbb8c740ba34946488c4b396
+verification:
+  status: draft

@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-fr-2026-17533-report-under-pl-119-38
+title: >-
+  Report Under Public Law 119-38, 91 Fed. Reg. 55356 (Aug. 27, 2026), FR Doc. 2026-17533
+url: https://www.federalregister.gov/documents/full_text/text/2026/08/27/2026-17533.txt
+source_type: government_publication
+publisher: >-
+  Office of the Federal Register
+published_on: 2026-08-27
+retrieved_on: 2026-11-19
+content_sha256: ccc503b9e67f20276883d8fcd0dc8812719eb1fbd0a1e701537ea445ac4a4cfb
+verification:
+  status: draft

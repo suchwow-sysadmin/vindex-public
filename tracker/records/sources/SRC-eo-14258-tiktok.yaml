@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-eo-14258-tiktok
+title: >-
+  Executive Order 14258 of 2025-04-04: Extending the TikTok Enforcement Delay (90 Fed. Reg. 15209)
+url: https://www.federalregister.gov/documents/full_text/text/2025/04/09/2025-06162.txt
+source_type: primary_law
+publisher: >-
+  Office of the Federal Register
+published_on: 2025-04-09
+retrieved_on: 2026-11-19
+content_sha256: 5e6e0a716f57d0e2b93fe51888302451380992bf318140bec893ef8bfd5317f7
+verification:
+  status: draft

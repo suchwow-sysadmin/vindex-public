@@ -1,0 +1,49 @@
+kind: Decision
+id: DEC-2025-03-05-state-v-avac
+case_name: Department of State v. AIDS Vaccine Advocacy Coalition
+docket_number: 24A831
+decision_date: 2025-03-05
+docket_type: shadow
+order_type: other
+reasoning_provided: true
+citation: Dep't of State v. AIDS Vaccine Advoc. Coal., 145 S. Ct. 753 (2025) (mem.)
+summary: >-
+  The Court denied the Government's application to vacate a district court order directing payment for
+  foreign-aid work already completed, and vacated the Chief Justice's administrative stay. The order says
+  the application "does not challenge the Government's obligation to follow" the February 13 temporary
+  restraining order, and that the district court should clarify what the Government must do to comply.
+votes:
+  - justice: ACT-samuel-a-alito
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-clarence-thomas
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-neil-m-gorsuch
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-brett-m-kavanaugh
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-sonia-sotomayor
+    vote: not_recorded
+  - justice: ACT-elena-kagan
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: not_recorded
+sources:
+  - SRC-scotus-docket-24a831
+notes: >-
+  Rests on the Court's docket entry of Mar 05 2025 (SRC-scotus-docket-24a831). Exact sentences: "The
+  application is denied." and "Justice Alito, joined by Justice Thomas, Justice Gorsuch, and Justice
+  Kavanaugh dissent." The order does not name the five Justices in the majority, so they are
+  not_recorded. The dissent itself (a detached opinion) was not fetched, so no dissent text is recorded.
+  This order concerns enforcement of a temporary restraining order over paused foreign-aid payments; it
+  does not decide any Impoundment Control Act question. Citation 145 S. Ct. 753 is taken from the D.C.
+  Circuit opinion (SRC-dccir-2025-08-13-global-health-council-opinion), not from the Court's own page.
+verification:
+  status: draft

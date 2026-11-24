@@ -1,0 +1,62 @@
+kind: Violation
+id: VIO-2025-01-27-nlrb-member-wilcox-removal
+title: >-
+  An NLRB member was removed on January 27, 2025 without the notice, hearing or cause the statute
+  requires
+date_occurred: "2025-01-27"
+branch: executive
+category: CAT-separation-of-powers
+severity: medium
+summary: >-
+  The NLRB statute allows removal of a member only "upon notice and hearing, for neglect of duty or
+  malfeasance in office, but for no other cause" (29 U.S.C. 153(a)). The district court recorded
+  that the President "terminated plaintiff from her position on the Board via an email sent shortly
+  before 11:00 PM, by the Deputy Director of the White House Presidential Personnel Office." The
+  district court ruled the removal unlawful and void; the D.C. Circuit reversed on Dec. 5, 2025; the
+  Supreme Court stayed the district court's order in the meantime and did not decide the merits. The
+  Supreme Court said of the statute: "The President is prohibited by statute from removing these
+  officers except for cause, and no qualifying cause was given."
+description: >-
+  The district court held: "Humphrey’s Executor and its progeny control the outcome of this case and
+  require that plaintiff be permitted to continue her role as Board member of the NLRB and her
+  termination declared unlawful and void." The en banc D.C. Circuit declined to stay that judgment
+  on Apr. 7, 2025. The Supreme Court stayed it on May 22, 2025: "The stay reflects our judgment that
+  the Government is likely to show that both the NLRB and MSPB exercise considerable executive
+  power." On Dec. 5, 2025 the D.C. Circuit panel reversed: "The district courts upheld the
+  constitutionality of statutory removal protections for members of these boards. We reverse." The
+  Supreme Court's June 29, 2026 decision in Trump v. Slaughter overruled Humphrey's Executor to the
+  extent anything was left of it; that case concerned the FTC, not the NLRB.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-gwynne-wilcox
+    role: target
+defense_claimed: >-
+  From the government's application to the Supreme Court: "The NLRB and MSPB do wield substantial
+  executive power in implementing and enforcing federal labor and civil-service laws."
+provisions:
+  - PROV-usc-29-153
+  - PROV-case-humphreys-executor
+decisions:
+  - DEC-2025-03-06-wilcox-v-trump-ddc
+  - DEC-2025-04-07-wilcox-harris-dc-cir-en-banc
+  - DEC-2025-05-22-trump-v-wilcox
+  - DEC-2025-12-05-harris-v-bessent-dc-cir
+legal_status: contested
+status: contested
+sources:
+  - SRC-govinfo-dcd-25-334-opinion
+  - SRC-scotus-24a966-application
+  - SRC-scotus-24a966-order
+  - SRC-cadc-25-5037-opinion
+  - SRC-lii-usc-29-153
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. Current state: the district court's
+  finding of unlawfulness was reversed by the D.C. Circuit (Dec. 5, 2025), so no authority currently
+  finds a violation; the Supreme Court stay did not rule on the merits. The record does not say
+  whether rehearing or certiorari followed the D.C. Circuit decision, or how Trump v. Slaughter
+  affected the Wilcox case: gaps. The removal email sender is described only as the "Deputy
+  Director" of the Presidential Personnel Office in the Wilcox opinion, so no actor beyond the
+  President is linked. Recorded as an office-holder in ACT-gwynne-wilcox.
+verification:
+  status: draft

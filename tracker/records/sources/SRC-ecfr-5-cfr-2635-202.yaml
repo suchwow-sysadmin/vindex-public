@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-ecfr-5-cfr-2635-202
+title: 5 C.F.R. § 2635.202, eCFR API full-text XML, version dated 2026-11-12
+url: https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-5.xml?part=2635&section=2635.202
+source_type: primary_law
+publisher: Office of the Federal Register / eCFR
+retrieved_on: 2026-11-22
+content_sha256: 12aab57ebb989a5e206c127cb1a65e767bc4cc5d025894b40a51803250be4dec
+verification:
+  status: cited

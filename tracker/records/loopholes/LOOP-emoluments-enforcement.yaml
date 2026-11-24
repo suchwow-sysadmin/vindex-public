@@ -1,0 +1,16 @@
+kind: Loophole
+id: LOOP-emoluments-enforcement
+title: Emoluments Enforcement
+loophole_type: constitutional
+basis: Art. I, §9, cl. 8
+exploitation_pattern: No enforcement mechanism; courts deny standing
+provisions:
+  - PROV-const-art1-s9-c8
+  - PROV-const-art2-s1-c7
+categories:
+  - CAT-emoluments
+fix_difficulty: amendment
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

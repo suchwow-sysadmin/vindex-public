@@ -1,0 +1,17 @@
+kind: Provision
+id: PROV-usc-15-41
+title: FTC commissioner removal protection
+provision_type: statute
+citation: 15 U.S.C. § 41
+bluebook:
+  title: 15
+  code: U.S.C.
+  sections: "41"
+text_excerpt: >-
+  removed by the President for inefficiency, neglect of duty, or malfeasance in office
+primary_source: SRC-lii-usc-15-41
+notes: >-
+  Excerpt copied from the LII page for 15 U.S.C. 41; not yet run through cite-check. Held contrary
+  to the separation of powers in Trump v. Slaughter (see DEC-2026-06-29-trump-v-slaughter).
+verification:
+  status: cited

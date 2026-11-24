@@ -1,0 +1,19 @@
+kind: Decision
+id: DEC-2026-02-24-natanson-edva-magistrate-return-of-property
+court: district_court
+court_name: U.S. District Court for the Eastern District of Virginia
+case_name: In the Matter of the Search of the Real Property and Premises of Hannah Natanson
+docket_number: 1:26-sw-00054 (WBP)
+decision_date: 2026-02-24
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: In re Search of the Real Property & Premises of Hannah Natanson, No. 1:26-sw-00054 (WBP), ECF No. 62 (E.D. Va. Feb. 24, 2026)
+summary: "Magistrate Judge Porter granted the Washington Post's and Ms. Natanson's motion to intervene and granted in part and denied in part their Rule 41(g) motion for return of property. The court: \"The Court finds that seizing the totality of a reporter’s electronic work product, including tools essential to ongoing newsgathering, constitutes a restraint on the exercise of First Amendment rights.\" On the Privacy Protection Act: \"But the government’s failure to identify the PPA as applicable to a request for a search warrant on a member of the press—and to analyze it in its warrant application—is another matter. This omission has seriously undermined the Court’s confidence in the government’s disclosures in this proceeding.\" On the investigation: \"The government has an ongoing criminal investigation and has established probable cause to believe Movants possess evidence needed to prosecute it.\" Order: \"3. The portion of the search warrant authorizing the government to open, access, review, or otherwise examine any of Movants’ seized data is RESCINDED.\" The court reserved return of the devices and ordered its own independent judicial review of the seized materials."
+judges:
+  - ACT-william-b-porter
+sources:
+  - SRC-edva-26sw54-opinion-2026-02-24
+notes: 'The opinion does not hold that the search was unlawful. It upheld probable cause, denied return of the information the warrant authorized, and left the devices question open. Judge Porter also states his own gap: "the Court acknowledges that it did not independently identify the PPA when reviewing the warrant application." The opinion closes: "The Court’s genuine hope is that this search was conducted—as the government contends—to gather evidence of a crime in a single case, not to collect information about confidential sources from a reporter who has published articles critical of the administration."'
+verification:
+  status: draft

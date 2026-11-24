@@ -1,0 +1,15 @@
+kind: Loophole
+id: LOOP-hatch-act-enforcement
+title: Hatch Act Enforcement
+loophole_type: statutory
+basis: 5 U.S.C. §§7321-7326
+exploitation_pattern: OSC lacks teeth; violations unpunished
+provisions:
+  - PROV-usc-5-7321-7326
+categories:
+  - CAT-separation-of-powers
+fix_difficulty: legislation
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

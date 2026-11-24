@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-5-7513
+title: 5 U.S.C. § 7513, Cause and procedure
+url: https://www.law.cornell.edu/uscode/text/5/7513
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-20"
+content_sha256: 1e44c50c6bc113bb22adbb97776430b11774c9b43fa2a8a316b5d8247012f260
+verification:
+  status: cited

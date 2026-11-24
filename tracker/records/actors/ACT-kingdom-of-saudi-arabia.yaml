@@ -1,0 +1,10 @@
+kind: Actor
+id: ACT-kingdom-of-saudi-arabia
+name: Kingdom of Saudi Arabia (government and royal family)
+actor_type: institution
+sources:
+  - SRC-oversight-dems-2024-01-04-white-house-for-sale
+notes: Grouped as one payer because the Oversight Democratic staff report groups its identified
+  spending (Saudi government and royal family) by country.
+verification:
+  status: draft

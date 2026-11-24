@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-5-1211
+title: 5 U.S.C. 1211 (Special Counsel, appointment and removal)
+url: https://www.law.cornell.edu/uscode/text/5/1211
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-20"
+content_sha256: 535b8f8a5a0d6576c127ef370ef32a59adcbc3d22187e35d5bb3131506774d8f
+verification:
+  status: cited

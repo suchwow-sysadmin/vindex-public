@@ -1,0 +1,29 @@
+kind: Decision
+id: DEC-2025-12-11-abrego-garcia-ddmd-habeas
+court: district_court
+court_name: U.S. District Court for the District of Maryland
+case_name: Abrego Garcia v. Noem
+docket_number: 8:25-cv-02780-PX
+decision_date: 2025-12-11
+docket_type: final_judgment
+order_type: judgment
+reasoning_provided: true
+citation: No. 8:25-cv-02780-PX, ECF No. 110 (D. Md. Dec. 11, 2025)
+summary: "Judge Xinis granted a habeas petition and ordered immediate release from ICE custody:
+  \"Since Abrego Garcia's return from wrongful detention in El Salvador, he has been re-detained,
+  again without lawful authority.\" \"For this reason, the Court will GRANT Abrego Garcia's Petition
+  for immediate release from ICE custody.\" Of the earlier case: \"In the ensuing weeks, Respondents
+  refused to facilitate Abrego Garcia's release or his return.\" Holding: \"Because Abrego Garcia
+  has been held in ICE detention to effectuate third-country removal absent a lawful removal order,
+  his requested relief is proper.\" The opinion also says the 2019 immigration judge's order \"did
+  not command Abrego Garcia's removal to El Salvador or anywhere else.\""
+judges:
+  - ACT-paula-xinis
+sources:
+  - SRC-ddmd-abrego-opinion-2025-12-11
+notes: The statement that Respondents "refused to facilitate" is in the opinion's background
+  section, supported by a footnote citing a White House post and other materials; it is the court's
+  characterization, not a contempt ruling. The opinion says Respondents paroled him to the United
+  States on June 6, 2025 after a Middle District of Tennessee indictment.
+verification:
+  status: draft

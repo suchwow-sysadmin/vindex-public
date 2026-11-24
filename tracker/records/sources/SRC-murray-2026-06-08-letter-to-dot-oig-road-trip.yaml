@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-murray-2026-06-08-letter-to-dot-oig-road-trip
+title: Letter from Sens. Murray, Warren, Blumenthal, Hirono, Duckworth and Luján to the DOT Office of Inspector General requesting an investigation of "The Great American Road Trip" (June 8, 2026)
+url: https://www.murray.senate.gov/wp-content/uploads/2026/06/Letter-to-DOT-OIG-re-Great-American-Road-Trip.pdf
+source_type: government_publication
+publisher: Office of Sen. Patty Murray
+published_on: 2026-06-08
+retrieved_on: 2026-11-22
+content_sha256: c311fac7dc32026857e90f488015ae5b2129dd1004fea42146c6ea4b514ffddc
+verification:
+  status: cited

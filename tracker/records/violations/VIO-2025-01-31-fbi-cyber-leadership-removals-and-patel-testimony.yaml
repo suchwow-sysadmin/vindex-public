@@ -1,0 +1,83 @@
+kind: Violation
+id: VIO-2025-01-31-fbi-cyber-leadership-removals-and-patel-testimony
+title: >-
+  Alleged removal of FBI cyber leadership and reassignment of cyber agents since January 2025, and the Director's refusal at
+  the Sept. 16, 2025 Senate hearing to name who replaced them
+date_occurred: "2025-01-31"
+branch: executive
+category: CAT-weaponized-justice
+subcategory: >-
+  Removals of FBI officials (cyber leadership) alleged by senators; no official FBI or DOJ record of the removals,
+  and no source states a motive; recorded under the category's removals scope
+severity: medium
+summary: >-
+  Senators state that the FBI's Criminal, Cyber, Response, and Services Branch executive assistant director was among six EADs removed on Jan. 31,
+  2025, that the head of the Cyber Division also left, that cyber division cuts would halve its personnel, and that cyber
+  agents were reassigned to immigration work. Asked at the Sept. 16, 2025 Senate Judiciary hearing for the names of their replacements,
+  Director Patel answered "supremely qualified individuals have them" and, asked who, "you are not getting them."
+description: >-
+  What official records state. (1) Senate Judiciary Democrats' Feb. 4, 2025 letter: "On January 31, Acting Deputy Attorney General Emil
+  Bove removed all six FBI Executive Assistant Directors (EADs), including the EADs who oversee the National Security
+  Branch, the Intelligence Branch, and the Criminal, Cyber, Response, and Services Branch". (2) Sept. 16, 2025 hearing, Sen.
+  Durbin, as captioned: "my office received information indicating that cuts to the cyber division at the bureau
+  [would] cut personnel by half"; Sen. Hirono's question, as captioned: "since president trump's inauguration the executive
+  assistant director in charge of the criminal and cyber branch and the head of the fbi cyber division have both left the fbi.
+  what are the names of the people who replaced them in those positions?" Answer: "the cyber branch is one of the most
+  impressive of the fbi. 409 arrests this year, a 42% increase from the same time last year." Hirono: "i want to know who has those
+  positions since the people who were originally there are no longer there." Patel: "supremely qualified individuals have
+  them." Hirono: "who are they." Patel: "you are not getting them." Hirono: "special agents who investigate cybercrime were also reassigned for
+  immigration enforcement, have those expert investigators returned to their duties?" Patel: "all agents remain on their primary duties while surging to allocate resources
+  for interagency operations through the homeland security task forces across the country." Hirono: "are you planning any
+  additional personnel cuts to the cyber division in the future?" Patel: "the only people that will be terminated the fbi are those who violate
+  their oath of office and failed to meet the high standards of the fbi." In the preceding exchange about the National
+  Security and Intelligence branches, Hirono asked "who replaced them in those positions?" and Patel said "i'm not going to give you any names so you can
+  attack them." (3) Sept. 15, 2025 letter from five senators to the Attorney General and the Director: "There are reported gaps in staffing at cybersecurity units both within and outside the Bureau"
+  and agents "were reassigned from their duties to assist in the President's immigration crackdown." (4) Sen. Warner's Nov. 20,
+  2025 press release says thousands of FBI agents and senior leaders "have been forced out for political reasons, including the heads
+  of the Bureau's counterterrorism, intelligence, cyber, and critical incident response units." (5) An April 21, 2026 House
+  hearing statement by Ari Redbord says: "As discussed in a Senate hearing last year, budget cuts to the FBI's cyber division were expected to reduce
+  personnel by half." These are statements by members of Congress and a hearing witness, not FBI or DOJ findings or records.
+actors:
+  - actor: ACT-kash-patel
+    role: primary
+  - actor: ACT-emil-bove
+    role: primary
+defense_claimed: >-
+  The Director's own words, as captioned on the C-SPAN broadcast of the hearing (uncorrected closed captions): "the cyber branch is one of the most
+  impressive of the fbi. 409 arrests this year, a 42% increase from the same time last year." and, on whether the division
+  is understaffed, "any discussion that they are not operating better than before the leadership of the branch is implemented these changes necessary to attack the cyber and ransomware
+  infrastructure operators." On the identity of the new leaders: "supremely qualified individuals have them" and "you are not getting
+  them." On agents' assignments: "all agents remain on their primary duties while surging to allocate resources for interagency operations".
+  His written statement says: "Cyber threats are increasing everyday within an already crowded field of nation-state and criminal actors, which remains one of the FBI's biggest
+  concerns."
+legal_status: alleged
+status: contested
+sources:
+  - SRC-ia-cspan-patel-senate-judiciary-2025-09-16
+  - SRC-senate-judiciary-patel-statement-2025-09-16
+  - SRC-senate-judiciary-hearing-page-2025-09-16
+  - SRC-senate-judiciary-durbin-letter-2025-02-04
+  - SRC-blumenthal-letter-2025-09-15-patel-bondi-staffing
+  - SRC-warner-floor-2025-11-20-fbi-cyber
+  - SRC-house-homeland-2026-04-21-bsecip-statements
+notes: >-
+  Draft written 2026-11-19. THE HEARING TEXT IS NOT AN OFFICIAL TRANSCRIPT (caption text is quoted as captured, lowercase, with the on-screen timestamps omitted). It is the uncorrected closed captioning of
+  C-SPAN's broadcast, captured by the Internet Archive, so wording, punctuation and speaker turns may be imperfect; the
+  committee's official video is at the hearing page (SRC-senate-judiciary-hearing-page-2025-09-16) and no govinfo
+  hearing print was located. One outlet (CyberScoop, press, not recorded) reported the "so you can attack them"
+  line in the cyber context; in the captions that line answers the earlier question about the National Security and
+  Intelligence executive assistant directors. The record shows what was asked and answered; it does not show whether the
+  positions were filled, and nothing here is inferred about that. WHO LED THE CYBER DIVISION: no official FBI or DOJ record that could be fetched states it. The FBI
+  "Leadership and Structure" page (https://www.fbi.gov/about/leadership-and-structure) was seen in a search excerpt listing "Cyber
+  Division – Brett Leatherman" under Assistant Directors, but fbi.gov returned HTTP 403 to scripted requests, so it is recorded as a gap
+  for browser retrieval; press reports from June 2025 (not recorded) say Bryan Vorndran left the division head post in spring 2025 and Leatherman was
+  named in June 2025, so the interval and any acting head are not established. FBI Cyber Division
+  press and video pages on fbi.gov were also blocked. The Patel Nov. 10, 2026 op-ed on fbi.gov (new "Cyber Branch") was blocked. No
+  inspector-general or GAO report on FBI cyber staffing was located. No subpoena or other legal obligation to answer is shown in the
+  hearing records fetched, so the refusal is not recorded as unlawful; it is an oversight-refusal gap. Whether a written
+  question for the record or a later letter asked the same thing was not found. Roles: Patel is listed as the Director who
+  answered and leads the bureau; Bove as the official who, per the senators, removed the EADs on Jan. 31. Sen. Hirono
+  (ACT-mazie-k-hirono) asked the questions and is not an actor in the alleged conduct. A Sept. 2026 Judiciary Committee oversight hearing with
+  Director Patel was not checked for a repeat of the question.
+verification:
+  status: draft

@@ -1,0 +1,54 @@
+kind: Decision
+id: DEC-2025-04-19-aarp-v-trump-interim-order
+case_name: A.A.R.P. v. Trump
+docket_number: 24A1007
+decision_date: 2025-04-19
+docket_type: shadow
+order_type: injunction
+reasoning_provided: false
+citation: 604 U.S. ___ (2025) (No. 24A1007) (order of Apr. 19, 2025)
+summary: "Order entered while the application was pending in the Fifth Circuit. Full text on the
+  docket: \"There is before the Court an application on behalf of a putative class of detainees
+  seeking an injunction against their removal under the Alien Enemies Act. The matter is currently
+  pending before the Fifth Circuit. Upon action by the Fifth Circuit, the Solicitor General is
+  invited to file a response to the application before this Court as soon as possible. The
+  Government is directed not to remove any member of the putative class of detainees from the United
+  States until further order of this Court. See 28 U. S. C. §1651(a). Justice Thomas and Justice
+  Alito dissent from the Court's order.\""
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-samuel-a-alito
+    vote: dissent
+    wrote_opinion: true
+  - justice: ACT-sonia-sotomayor
+    vote: not_recorded
+  - justice: ACT-elena-kagan
+    vote: not_recorded
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: not_recorded
+dissents:
+  - author: ACT-samuel-a-alito
+    joined_by:
+      - ACT-clarence-thomas
+    key_quotes:
+      - Shortly after midnight yesterday, the Court hastily and prematurely granted unprecedented
+        emergency relief.
+sources:
+  - SRC-scotus-docket-24a1007
+  - SRC-scotus-24a1007-alito-dissent-2025-04-19
+notes: "The order text is taken from the Supreme Court docket entry for Apr. 19, 2025; the order
+  itself was not fetched as a separate PDF. It cites only 28 U.S.C. § 1651(a) and gives no other
+  reasoning. Vote as the order states it: Thomas and Alito dissent; the other seven are
+  not_recorded."
+verification:
+  status: draft

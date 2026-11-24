@@ -1,0 +1,58 @@
+kind: Violation
+id: VIO-2025-02-10-mspb-member-harris-removal
+title: An MSPB member was removed on February 10, 2025 with no stated cause
+date_occurred: "2025-02-10"
+branch: executive
+category: CAT-separation-of-powers
+severity: medium
+summary: >-
+  MSPB members can be removed only "for inefficiency, neglect of duty, or malfeasance in office" (5
+  U.S.C. 1202(d)). The district court wrote: "On February 10, 2025, President Donald J. Trump
+  informed Harris that her position on the MSPB was “terminated, effective immediately” but provided
+  no reason for Harris’s termination." The district court ruled the removal unlawful; the D.C.
+  Circuit reversed on Dec. 5, 2025; the Supreme Court stayed the district court's order and did not
+  decide the merits.
+description: >-
+  The district court granted summary judgment and a permanent injunction: "The Court grants that
+  motion, along with declaratory judgment and a permanent injunction." and wrote "and the
+  President’s attempt to terminate Harris was unlawful." The Supreme Court's May 22, 2025 stay says:
+  "The President is prohibited by statute from removing these officers except for cause, and no
+  qualifying cause was given." The dissent in that case describes the firings as made "concededly
+  without cause" (the dissent's description). The D.C. Circuit panel reversed on Dec. 5, 2025: "The
+  district courts upheld the constitutionality of statutory removal protections for members of these
+  boards. We reverse."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-cathy-harris
+    role: target
+defense_claimed: >-
+  From the government's application to the Supreme Court: "Here, soon after taking office, President
+  Trump removed respondents from the National Labor Relations Board (NLRB) and the Merit Systems
+  Protection Board (MSPB)." and "The NLRB and MSPB do wield substantial executive power in
+  implementing and enforcing federal labor and civil-service laws."
+provisions:
+  - PROV-usc-5-1202
+  - PROV-case-humphreys-executor
+decisions:
+  - DEC-2025-03-04-harris-v-bessent-ddc
+  - DEC-2025-04-07-wilcox-harris-dc-cir-en-banc
+  - DEC-2025-05-22-trump-v-wilcox
+  - DEC-2025-12-05-harris-v-bessent-dc-cir
+legal_status: contested
+status: contested
+sources:
+  - SRC-govinfo-dcd-25-412-opinion
+  - SRC-scotus-24a966-application
+  - SRC-scotus-24a966-order
+  - SRC-cadc-25-5037-opinion
+  - SRC-lii-usc-5-1202
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. Same history and gaps as
+  VIO-2025-01-27-nlrb-member-wilcox-removal: the district court's finding was reversed on appeal, so
+  legal_status is contested; the Supreme Court stay did not decide the merits. The district-court
+  order names Deputy Director Trent Morse and Director Sergio Gor among the enjoined defendants, but
+  the opinion excerpt used here does not say who sent the removal notice, so only the President is
+  linked as an actor. Recorded as an office-holder in ACT-cathy-harris.
+verification:
+  status: draft

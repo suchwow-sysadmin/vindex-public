@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-fcc-2025-07-24-skydance-press-release
+title: >-
+  FCC news release: FCC Approves Skydance's Acquisition of Paramount CBS, with statement of Chairman
+  Carr (July 24, 2025)
+url: https://docs.fcc.gov/public/attachments/DOC-413229A1.txt
+source_type: government_publication
+publisher: >-
+  Federal Communications Commission
+published_on: 2025-07-24
+retrieved_on: 2026-11-19
+content_sha256: 2cb0903a5069f7402df81b28589769eac0870bc441e80538d2a0f109f0f2b9bd
+verification:
+  status: draft

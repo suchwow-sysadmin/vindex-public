@@ -1,0 +1,25 @@
+kind: Loophole
+id: LOOP-for-cause-removal-undefined
+title: "\"For Cause\" Removal Left Undefined"
+loophole_type: statutory
+origin: omission
+basis: 12 U.S.C. § 242 and similar for-cause removal statutes
+exploitation_pattern: >-
+  Statutes that let the President remove an official only "for cause" rarely say what cause is or what
+  process comes first, so a President can declare cause, remove the official at once, and leave the courts
+  to sort it out afterward. In Trump v. Cook the Supreme Court kept a Federal Reserve Governor in office
+  because she was given no process, while leaving the meaning of cause open. It warned that without such
+  constraints "any perceived or alleged misstep (past or present) could provide a ready pretext for a
+  Governor’s removal," and added: "Nothing could be more corrosive of the independence that Congress
+  sought to preserve."
+provisions:
+  - PROV-usc-12-242
+categories:
+  - CAT-separation-of-powers
+first_exploited: 2025-08-25
+fix_difficulty: legislation
+sources:
+  - SRC-scotus-25a312-opinion
+verification:
+  status: draft
+  notes: Created 2026-11-19 on the Fed branch's recommendation. Type, origin and fix difficulty are VINDEX's reading.

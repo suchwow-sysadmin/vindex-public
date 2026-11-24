@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-scotus-docket-25a269
+title: 'Docket for No. 25A269, Department of State v. AIDS Vaccine Advocacy Coalition (Supreme Court of the United States)'
+url: https://www.supremecourt.gov/docket/docketfiles/html/public/25a269.html
+source_type: court_filing
+publisher: Supreme Court of the United States
+published_on: 2025-09-26
+retrieved_on: 2026-11-19
+content_sha256: 7d4e12d471398caa9669eb5e39afa7f9dbbf532ab0e7263fe107e8bd29e5ce60
+verification:
+  status: cited

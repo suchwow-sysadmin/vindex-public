@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-ousc-10-152
+title: "10 U.S.C. § 152, Chairman: appointment; grade and rank (Office of the Law Revision Counsel)"
+url: https://uscode.house.gov/us/usc/119-120/t10/s152/
+source_type: primary_law
+publisher: "Office of the Law Revision Counsel, U.S. House of Representatives"
+retrieved_on: 2026-11-19
+content_sha256: f31984a08040c60897be2b910fc7b8f2308ab23b6e717297be41211603191905
+verification:
+  status: cited

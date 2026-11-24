@@ -1,0 +1,10 @@
+kind: Actor
+id: ACT-state-of-kuwait
+name: State of Kuwait (government)
+actor_type: institution
+sources:
+  - SRC-oversight-dems-2024-01-04-white-house-for-sale
+notes: Grouped as one payer because the Oversight Democratic staff report groups its identified
+  spending by country.
+verification:
+  status: draft

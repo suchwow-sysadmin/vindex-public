@@ -1,0 +1,36 @@
+kind: Decision
+id: DEC-2025-09-09-cook-v-trump-ddc
+court: district_court
+court_name: U.S. District Court for the District of Columbia
+case_name: Cook v. Trump
+docket_number: 25-cv-2903
+decision_date: "2025-09-09"
+docket_type: preliminary_injunction
+order_type: injunction
+reasoning_provided: true
+citation: >-
+  Cook v. Trump, No. 25-cv-2903 (D.D.C. Sept. 9, 2025) (Cobb, J.) (memorandum opinion, ECF 27),
+  2025 WL 2607761
+summary: >-
+  "at this preliminary stage, the Court finds that Cook has made a strong showing that her purported
+  removal was done in violation of the Federal Reserve Act’s “for cause” provision." On the meaning
+  of the statute: "“For cause” thus does not contemplate removing an individual purely for conduct
+  that occurred before they began in office." On due process: "the Court finds that the removal
+  also likely violated Cook’s procedural rights under the Fifth Amendment’s Due Process Clause."
+  Relief: "the Court will grant relief in her favor, in the form of a preliminary injunction
+  requiring Defendants Powell and the Board of Governors of the Federal Reserve to allow Cook to
+  remain a member of the Board during the pendency of this litigation."
+judges:
+  - ACT-jia-m-cobb
+sources:
+  - SRC-govinfo-dcd-25-2903-opinion
+  - SRC-courtlistener-dcd-25-2903-ecf-1-4-removal-letter
+notes: >-
+  A preliminary-injunction ruling on a motion first filed as a request for a temporary restraining
+  order; the court wrote that "the Court will construe Plaintiff’s motion for a temporary
+  restraining order as a motion for a preliminary injunction". Its findings are likelihood findings, not a final
+  judgment. The court said the case "involves the first purported “for cause” removal of a Board
+  Governor in the Federal Reserve’s 111-year history". The 2025 WL citation is as given in the D.C.
+  Circuit order (SRC-dccir-25-5326-order); the opinion itself was read from GovInfo.
+verification:
+  status: draft

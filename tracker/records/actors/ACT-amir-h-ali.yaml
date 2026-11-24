@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-amir-h-ali
+name: Amir H. Ali
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: U.S. District Court for the District of Columbia
+    branch: judicial
+sources:
+  - SRC-ddc-2025-09-03-avac-global-health-opinion
+notes: Office as stated in the cited opinion. Start date not stated there. Recorded as a judge on an impoundment ruling, not as an accused official.
+verification:
+  status: draft

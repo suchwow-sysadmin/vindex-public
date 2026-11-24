@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-us-343-579
+title: Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952)
+url: https://www.law.cornell.edu/supremecourt/text/343/579
+source_type: court_opinion
+publisher: Legal Information Institute, Cornell Law School
+verification:
+  status: cited
+retrieved_on: 2026-11-15
+content_sha256: ea2c8a13d6e07763d805e09217a7890abc2b94447d88ed4472ac409f4827df9e

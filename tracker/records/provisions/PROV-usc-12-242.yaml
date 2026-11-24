@@ -1,0 +1,29 @@
+kind: Provision
+id: PROV-usc-12-242
+title: Federal Reserve Board members removable only for cause
+provision_type: statute
+citation: 12 U.S.C. § 242
+bluebook:
+  title: 12
+  code: U.S.C.
+  sections: "242"
+text_excerpt: >-
+  each member shall hold office for a term of fourteen years from the expiration of the term of his
+  predecessor, unless sooner removed for cause by the President
+primary_source: SRC-lii-usc-12-242
+notes: >-
+  Excerpt copied from the LII page for 12 U.S.C. 242. What the Supreme Court said about the Federal
+  Reserve in Trump v. Slaughter (SRC-scotus-25-332-opinion, slip op. at 27-28, in
+  DEC-2026-06-29-trump-v-slaughter): "one example we have given of an entity that may have such a
+  unique role is the Federal Reserve, to the extent that it follows in the distinct historical
+  tradition of the First and Second Banks of the United States—both of which influenced monetary
+  policy and neither of which were subject to plenary Presidential control." and "Our prior cases do
+  not necessarily implicate the constitutionality of such arrangements. Our opinion today should
+  not be read to do so either." What the Court said about this section in Trump v. Cook
+  (SRC-scotus-25a312-opinion): "Like the directors of its three predecessors, however, the Federal
+  Reserve’s Governors do not serve at the President’s pleasure"; "any definition of “cause” in this
+  context must reflect the Federal Reserve’s unique historical status and role"; and "the
+  Government has not shown that it is likely to prevail on the various legal arguments advanced in
+  its stay application." That ruling was on an application for a stay, not a final judgment.
+verification:
+  status: cited

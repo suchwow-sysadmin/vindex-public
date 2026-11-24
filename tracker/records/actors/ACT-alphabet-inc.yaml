@@ -1,0 +1,9 @@
+kind: "Actor"
+id: "ACT-alphabet-inc"
+name: "Alphabet Inc."
+actor_type: "company"
+sources:
+  - "SRC-courtlistener-trump-v-youtube-178-settlement-notice"
+notes: "Named in the cited filing as the company that \"shall transfer\" $24,500,000 under the settlement; YouTube, LLC is described there as an indirect subsidiary."
+verification:
+  status: "draft"

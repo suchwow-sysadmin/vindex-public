@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-nara-constitution-transcript
+title: "The Constitution of the United States: A Transcription"
+url: https://www.archives.gov/founding-docs/constitution-transcript
+source_type: primary_law
+publisher: U.S. National Archives and Records Administration
+verification:
+  status: cited
+retrieved_on: 2026-11-20
+content_sha256: 5a8388b99002c9371555adca48a483bbd8977e876b1b5abe827d56287e712639

@@ -1,0 +1,11 @@
+kind: Actor
+id: ACT-us-cbp
+name: U.S. Customs and Border Protection
+actor_type: institution
+sources:
+  - SRC-mnd-26cv628-opinion-2026-02-02
+  - SRC-hassan-2026-02-19-letter-to-dhs-oig
+notes: >-
+  DHS component. A Senate letter describes the Jan. 24, 2026 shooters as a Border Patrol agent and a CBP officer.
+verification:
+  status: draft

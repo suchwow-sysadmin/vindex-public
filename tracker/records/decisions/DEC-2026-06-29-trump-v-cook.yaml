@@ -1,0 +1,90 @@
+kind: Decision
+id: DEC-2026-06-29-trump-v-cook
+case_name: Trump v. Cook
+docket_number: 25A312
+decision_date: "2026-06-29"
+docket_type: other
+order_type: stay
+reasoning_provided: true
+citation: >-
+  Trump v. Cook, 609 U.S. ___ (June 29, 2026) (Roberts, C.J.; Kavanaugh, J., and Jackson, J.,
+  concurring; Thomas, J., Alito, J. (joined by Gorsuch, J.), and Barrett, J., dissenting)
+summary: >-
+  Application for a stay denied, 5-4, after oral argument on January 21, 2026. "Held: The
+  Government’s application is denied." The Court: "In our view, the Government has not shown that it
+  is likely to prevail on the various legal arguments advanced in its stay application." On the
+  narrow ground it chose: "No matter the precise definition of cause, or the scope of our review of
+  any such determination, the President failed to afford Cook the procedural protections to which
+  she was entitled by statute." On what the statute protects: "Nothing could be more corrosive of
+  the independence that Congress sought to preserve." On the Federal Reserve's constitutional
+  position: "In our view, the Federal Reserve maintains the “balance struck by the founding
+  generation” under “modern circumstances.”" What it did not decide: "To be clear, the ultimate
+  question of whether the President can remove Cook for cause will depend in part on the
+  underlying facts." Footnote 8: "we read the injunction to forbid the implementation of “the
+  President’s letter of August 25” in which he purported to fire Cook—but not to forbid the
+  President from trying again, if he chooses to do so."
+votes:
+  - justice: ACT-john-g-roberts
+    vote: majority
+    wrote_opinion: true
+  - justice: ACT-clarence-thomas
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-samuel-a-alito
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-sonia-sotomayor
+    vote: majority
+  - justice: ACT-elena-kagan
+    vote: majority
+  - justice: ACT-neil-m-gorsuch
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-brett-m-kavanaugh
+    vote: majority
+    wrote_opinion: true
+  - justice: ACT-amy-coney-barrett
+    vote: dissent
+    wrote_opinion: true
+    noted_dissent: true
+  - justice: ACT-ketanji-brown-jackson
+    vote: majority
+    wrote_opinion: true
+dissents:
+  - author: ACT-clarence-thomas
+    key_quotes:
+      - >-
+        The President of the United States seeks relief from a court order that restores a principal
+        executive officer to her position after the President removed her.
+  - author: ACT-samuel-a-alito
+    joined_by:
+      - ACT-neil-m-gorsuch
+    key_quotes:
+      - This case presents many thorny legal questions.
+  - author: ACT-amy-coney-barrett
+    key_quotes:
+      - >-
+        The Court chooses to answer a series of difficult merits questions, most of which were not
+        addressed by the D. C. Circuit below or almost any other court before today.
+sources:
+  - SRC-scotus-25a312-opinion
+  - SRC-scotus-25a312-docket
+notes: >-
+  Votes as the docket states them: "Roberts, C. J., delivered the opinion of the Court, in which
+  Sotomayor, Kagan, Kavanaugh, and Jackson, JJ., joined. Kavanaugh and Jackson, JJ., filed
+  concurring opinions. Thomas, J., filed a dissenting opinion. Alito, J., filed a dissenting
+  opinion, in which Gorsuch, J., joined. Barrett, J., filed a dissenting opinion." Kavanaugh and
+  Jackson are recorded as majority with wrote_opinion because each joined the opinion and also
+  filed a concurrence. Kavanaugh, concurring: "I would not risk destabilizing the U.S. economy
+  just so that we can further mull over an issue that, in various permutations, we have been
+  thinking about for many years", and "today’s interim ruling does not decide whether the President
+  may lawfully remove Governor Cook for cause." The same day, in Trump v. Slaughter
+  (DEC-2026-06-29-trump-v-slaughter), the Court held the FTC removal protection unconstitutional
+  while saying its opinion "should not be read" to decide the constitutionality of the Federal
+  Reserve's arrangements. This is an interim-docket ruling on a stay application; the case went back
+  to the lower courts. docket_type is "other" because the ruling is neither a shadow-docket order
+  without argument nor a merits judgment.
+verification:
+  status: draft

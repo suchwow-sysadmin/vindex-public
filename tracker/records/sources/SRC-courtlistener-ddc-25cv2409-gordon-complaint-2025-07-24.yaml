@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-courtlistener-ddc-25cv2409-gordon-complaint-2025-07-24
+title: >-
+  Complaint, Gordon v. Executive Office of the President, No. 1:25-cv-02409 (D.D.C. July 24, 2025) (ECF 1)
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.1.0.pdf
+source_type: court_filing
+publisher: U.S. District Court, D.D.C. (RECAP archive, storage.courtlistener.com); filed by the plaintiffs
+published_on: "2025-07-24"
+retrieved_on: "2026-11-19"
+content_sha256: 273b2c9d1f3e7c5707c74cd5528a30917f58f075498d6f0e477954a12c6f2615
+verification:
+  status: cited

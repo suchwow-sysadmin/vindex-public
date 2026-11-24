@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-john-g-roberts
+name: John G. Roberts, Jr.
+actor_type: person
+offices:
+  - title: Chief Justice of the United States
+    body: Supreme Court of the United States
+    branch: judicial
+    start: 2005-09-29
+sources:
+  - SRC-scotus-current-members
+verification:
+  status: draft

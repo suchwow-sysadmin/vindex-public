@@ -1,0 +1,54 @@
+kind: Violation
+id: VIO-2017-01-20-first-term-foreign-spending-at-trump-properties
+title: Foreign-government spending at Trump-owned properties during the first term, never put to
+  Congress for consent (Oversight Democratic staff finding)
+date_occurred: 2017-01-20
+date_discovered: 2024-01-04
+branch: executive
+category: CAT-emoluments
+severity: high
+summary: House Oversight Democratic staff reviewed a subset of records from Trump's accounting firm
+  Mazars and concluded that Trump-owned properties received at least $7.8 million from at least 20
+  countries while he was President, and that he never sought Congress's consent. It is a
+  minority-staff conclusion. No court or official body has found a violation in the sources
+  reviewed.
+description: "The staff report (January 4, 2024) says: 'President Trump's businesses received, at a
+  minimum, $7.8 million in foreign payments from at least 20 countries during his presidency.' Its
+  largest identified totals are China $5,572,548, Saudi Arabia $615,422, Qatar $465,744 and Kuwait
+  $303,372, recorded as separate Payments. It says President Trump 'never sought or received
+  Congress's approval to keep these foreign payments'. The totals are floors drawn from a subset of
+  records, and some are estimated from sample-year charges. Not established. That the payers count
+  as a 'foreign State' for each line (the report counts embassies, state-owned enterprises and a
+  provincially owned airline group), that spending at a hotel or condominium in an ordinary market
+  transaction is an emolument (the report says it is), and that Trump knew of each payment. The
+  report is by the minority party's staff after the majority released Mazars from further
+  production."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+defense_claimed: The report quotes a Trump Organization pamphlet issued months into the term
+  describing a 'voluntary directive to donate all profits from foreign governments' patronage at our
+  hotels and similar businesses during President Trump's presidential term to the U.S. Treasury'.
+  The report also notes that Trump 'merely pledged that The Trump Organization would enter into no
+  new foreign deals' and kept ownership of his businesses. The report rejects the donation policy
+  because it covered 'profits', not revenue.
+provisions:
+  - PROV-const-art1-s9-c8
+loopholes:
+  - LOOP-emoluments-enforcement
+payments:
+  - PAY-2017-2021-china-spending-at-trump-properties
+  - PAY-2017-2021-saudi-arabia-spending-at-trump-properties
+  - PAY-2017-2021-qatar-spending-at-trump-properties
+  - PAY-2017-2021-kuwait-spending-at-trump-properties
+legal_status: alleged
+status: resolved
+sources:
+  - SRC-oversight-dems-2024-01-04-white-house-for-sale
+notes: Draft written 2026-11-19 from one fetched, hashed source, a minority-staff report. The
+  first-term emoluments lawsuits (District of Columbia and Maryland v. Trump; CREW v. Trump) were
+  not sourced and their outcomes are not stated here. Status 'resolved' means the term ended on
+  2021-01-20, not that any payment was returned or consented to. The Trump Organization's
+  Treasury-donation pamphlet is cited only through the staff report.
+verification:
+  status: draft

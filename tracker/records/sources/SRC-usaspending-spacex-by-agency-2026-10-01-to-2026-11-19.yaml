@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-usaspending-spacex-by-agency-2026-10-01-to-2026-11-19
+title: "USAspending API POST search/spending_by_category/awarding_agency, request body {\"filters\":{\"recipient_search_text\":[\"SPACE EXPLORATION TECHNOLOGIES\"],\"time_period\":[{\"start_date\":\"2026-10-01\",\"end_date\":\"2026-11-19\"}]},\"limit\":50,\"page\":1} (transaction-level obligations to recipients matching SPACE EXPLORATION TECHNOLOGIES, 2026-10-01 to 2026-11-19)"
+url: https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/
+source_type: government_publication
+publisher: "U.S. Department of the Treasury, USAspending.gov API"
+retrieved_on: 2026-11-19
+content_sha256: 62e6dfc8c5a756e32d506c57d7d23c0051295a58963421e209506524fe4a871f
+verification:
+  status: cited

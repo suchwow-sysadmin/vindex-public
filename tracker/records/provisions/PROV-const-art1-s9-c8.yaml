@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-const-art1-s9-c8
+title: Foreign Emoluments Clause
+provision_type: constitution
+citation: U.S. Const. art. I, § 9, cl. 8
+bluebook:
+  article: 1
+  section: 9
+  clause: 8
+text_excerpt: accept of any present, Emolument, Office, or Title, of any kind whatever, from any
+  King, Prince, or foreign State
+primary_source: SRC-nara-constitution-transcript
+verification:
+  status: cited

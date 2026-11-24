@@ -1,0 +1,13 @@
+kind: Provision
+id: PROV-usc-18-202
+title: Special Government Employee definition
+provision_type: statute
+citation: 18 U.S.C. § 202
+bluebook:
+  title: 18
+  code: U.S.C.
+  sections: "202"
+text_excerpt: special Government employee
+primary_source: SRC-lii-usc-18-202
+verification:
+  status: cited

@@ -1,0 +1,23 @@
+kind: Payment
+id: PAY-2017-2021-kuwait-spending-at-trump-properties
+payer: ACT-state-of-kuwait
+payee: ACT-trump-organization
+amount: 303372
+currency: USD
+amount_note: Minimum identified by the staff, 'based on the subset of documents the Committee
+  received from Mazars' plus public records; for Trump Tower and Trump World Tower items the report
+  estimates the term total from sample-year charges (report footnote 23).
+period_start: 2017-01-20
+period_end: 2021-01-20
+purpose: Spending by the foreign government, its embassy and related entities at Trump-owned
+  properties during the first term
+basis: reported
+sources:
+  - SRC-oversight-dems-2024-01-04-white-house-for-sale
+notes: "Source is a Democratic-staff analysis of subpoenaed Mazars records, not a disclosure by
+  Trump and not a committee majority finding. The report's table row reads: 'Kuwait $303,372'. The
+  report's headline: 'President Trump's businesses received, at a minimum, $7.8 million in foreign
+  payments from at least 20 countries during his presidency.' Properties listed: Trump World Tower,
+  Trump International Hotel (Washington, D.C.)."
+verification:
+  status: draft

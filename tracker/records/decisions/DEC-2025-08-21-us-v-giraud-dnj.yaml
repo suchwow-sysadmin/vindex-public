@@ -1,0 +1,33 @@
+kind: Decision
+id: DEC-2025-08-21-us-v-giraud-dnj
+court: district_court
+court_name: >-
+  United States District Court for the District of New Jersey (Chief Judge Brann of the Middle
+  District of Pennsylvania sitting by designation)
+case_name: United States v. Giraud; United States v. Pina
+docket_number: 1:24-CR-00768; 2:25-CR-00436
+decision_date: "2025-08-21"
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: >-
+  United States v. Giraud, 2025 WL 2416737 (D.N.J. Aug. 21, 2025) (WL number as cited in the Third
+  Circuit opinion)
+summary: >-
+  "Faced with the question of whether Ms. Habba is lawfully performing the functions and duties of
+  the office of the United States Attorney for the District of New Jersey, I conclude that she is
+  not."
+judges:
+  - ACT-matthew-w-brann
+sources:
+  - SRC-govinfo-njd-24-cr-768-opinion
+  - SRC-govinfo-ca3-25-2635-opinion
+notes: >-
+  Chief Judge Brann, sitting by designation. The court disqualified Habba from the prosecutions but
+  denied dismissal of the indictments: "I disqualify Ms. Habba from engaging in the prosecutions of
+  the Girauds and Mr. Pina, and from supervising the same." It also stayed its decision pending
+  appeal (final paragraph). Affirmed by the Third Circuit on Dec. 1, 2025
+  (DEC-2025-12-01-us-v-giraud-3d-cir). The Aug. 21 order (Document 145) was not hashed; the opinion
+  is the cited source.
+verification:
+  status: draft

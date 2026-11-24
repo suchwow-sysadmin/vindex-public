@@ -1,0 +1,44 @@
+kind: Violation
+id: VIO-2026-01-24-border-patrol-shooting-of-alex-pretti-minneapolis
+title: Federal officers fatally shot Alex Pretti, a U.S. citizen, in Minneapolis; DHS and White House officials called him a "domestic terrorist"
+date_occurred: 2026-01-24
+branch: executive
+category: CAT-unidentified-agents
+severity: critical
+summary: >-
+  On January 24, 2026, during Operation Metro Surge, two federal officers shot and killed Alex Pretti, a U.S. citizen, on a Minneapolis street. DHS said on its official X account that he "approached US Border Patrol officers with a 9 mm semi-automatic handgun" and that the situation "looks like a situation where an individual wanted to do maximum damage and massacre law enforcement." Deputy White House Chief of Staff Stephen Miller called him a "domestic terrorist" who "tried to assassinate federal law enforcement." A federal judge called such statements "snap judgments informed by speculation and motivated by political partisanship." The identities of the two officers have not been given to Minnesota investigators. No court or official body has found whether the shooting was lawful.
+description: >-
+  The event. The State of Minnesota's court filing (ECF No. 17, D.D.C., para. 72) alleges "federal immigration agents shot and killed U.S. citizen Alex Jeffrey Pretti on a public street in Minneapolis" and that "two masked officers shot and killed him." It states he "worked as an intensive care unit nurse in the Minneapolis Veterans Administration Health Care system." No official source reviewed states that he served in the military; the brief's premise that he was a veteran is not supported by the official sources fetched. A Senate letter describes the shooters as "a Border Patrol Agent and a Customs and Border Protection Officer."
+  What DHS said (official account, Jan. 24, 2026; SRC-dhs-x-2026-01-24-border-patrol-minneapolis-statement). "At 9:05 AM CT, as DHS law enforcement officers were conducting a targeted operation in Minneapolis against an illegal alien wanted for violent assault, an individual approached US Border Patrol officers with a 9 mm semi-automatic handgun, seen here." "The officers attempted to disarm the suspect but the armed suspect violently resisted." "Fearing for his life and the lives and safety of fellow officers, an agent fired defensive shots." "The suspect also had 2 magazines and no ID—this looks like a situation where an individual wanted to do maximum damage and massacre law enforcement."
+  What other officials said, in the court's words (SRC-mnd-26cv628-opinion-2026-02-02; the court quotes exhibits not reviewed here). "Stephen Miller, White House Deputy Chief of Staff for Policy and Homeland Security Advisor, described Mr. Pretti in a January 24 X post as a "domestic terrorist [who] tried to assassinate federal law enforcement."" "Kristi Noem, Secretary of Homeland Security, was reported to have said essentially the same thing." The court: "These statements are troubling. They reflect, not a genuine interest in learning the truth, but snap judgments informed by speculation and motivated by political partisanship." Per Plaintiffs' view recorded by the court, the statements show officials "decided the day Mr. Pretti was killed that the federal officers who shot him did nothing wrong"; the court did not adopt that view as a finding and held the link to evidence destruction too remote.
+  As quoted in a Senate letter (SRC-hassan-2026-02-19-letter-to-dhs-oig; original posts and video not fetched). Miller: "A domestic terrorist tried to assassinate federal law enforcement and this is your response?" Secretary Noem at a Jan. 24 press conference: "this individual who came with weapons and ammunition to stop a law enforcement operation of federal law enforcement officers committed an act of domestic terrorism. That's the facts."
+  The official record. The State's filing alleges a federal agent serving as incident commander told the BCA "he had been ordered not to allow the BCA onto the scene" (paras. 73-74) and that the HSI Assistant Special Agent in Charge told the BCA "HSI was leading the use of deadly force investigation and the FBI would be assisting" (para. 75). BCA Feb. 6, 2026: its Force Investigations Unit "began an independent investigation that has been ongoing to this day," collecting witness statements, physical evidence and video. BCA Feb. 16, 2026: "The FBI formally notified the Minnesota Bureau of Criminal Apprehension (BCA) on Feb. 13 that it will not provide the BCA with access to any information or evidence that it has collected in the Jan. 24 shooting death of Alex Pretti." HCAO, July 13, 2026: Minnesota authorities "have obtained hard drives of previously withheld evidence in the killings of Renee Good and Alex Pretti." A Hennepin County Attorney analysis was described as ongoing and no charging decision was found in the sources reviewed. Press reports say DOJ opened a civil rights investigation on Jan. 30, 2026; no official DOJ source was fetched for it.
+actors:
+  - actor: ACT-unidentified-agent-1-us-border-patrol-minneapolis-2026-01-24
+    role: primary
+  - actor: ACT-unidentified-agent-2-us-cbp-minneapolis-2026-01-24
+    role: primary
+  - actor: ACT-us-border-patrol
+    role: enabling
+  - actor: ACT-us-cbp
+    role: enabling
+defense_claimed: >-
+  DHS, Jan. 24, 2026: "an individual approached US Border Patrol officers with a 9 mm semi-automatic handgun, seen here. The officers attempted to disarm the suspect but the armed suspect violently resisted." "Fearing for his life and the lives and safety of fellow officers, an agent fired defensive shots." A DHS spokesperson later told a news outlet, per that outlet: "These statements were made based on information received on the ground from CBP." (press, not fetched; secondary only).
+provisions:
+  - PROV-const-amend4-unreasonable-seizures
+decisions:
+  - DEC-2026-02-02-mnd-26cv628-bca-v-noem-tro-dissolved
+legal_status: contested
+status: resolved
+sources:
+  - SRC-dhs-x-2026-01-24-border-patrol-minneapolis-statement
+  - SRC-mnd-26cv628-opinion-2026-02-02
+  - SRC-ddc-26cv1007-amended-complaint-2026-06-18
+  - SRC-bca-2026-02-06-pretti-investigation-update
+  - SRC-bca-2026-02-16-pretti-evans-statement
+  - SRC-hcao-2026-07-13-evidence-sharing
+  - SRC-hassan-2026-02-19-letter-to-dhs-oig
+notes: >-
+  Draft written 2026-11-19. The shooting, the DHS statement and the evidence-access dispute rest on fetched, hashed official sources. Noem's and Miller's original posts and the press-conference video were not retrievable; their words appear only as the court or the Senate letter quotes them. The statement "massacre law enforcement" is in DHS's own post; press reports attribute the same words to Gregory Bovino, which is not an official source and is not relied on here. Naming of the two officers appears in press reports only; per the project rule they are not identified. Status "resolved" refers to the shooting; investigations are open. The decedent is a private person with no Actor record; the DHS spokesperson sentence in defense_claimed comes from a press article (ABC News, Aug. 25, 2026) and is secondary support only.
+verification:
+  status: draft

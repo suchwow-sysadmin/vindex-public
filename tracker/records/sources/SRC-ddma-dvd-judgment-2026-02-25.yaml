@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ddma-dvd-judgment-2026-02-25
+title: D.V.D. v. DHS, No. 1:25-cv-10676-BEM (D. Mass. Feb. 25, 2026), Order and judgment, ECF No. 242
+url: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-10676/pdf/USCOURTS-mad-1_25-cv-10676-6.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Massachusetts, via GovInfo
+published_on: 2026-02-25
+retrieved_on: 2026-11-19
+content_sha256: 91b2d3568f8b829a8e310f43802c86bf0dc0603b741d8f9165958031d9b89b2d
+verification:
+  status: draft

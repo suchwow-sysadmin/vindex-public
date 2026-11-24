@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gleason-decl-2026-01-07
+title: "Declaration of Amy Gleason, New Mexico v. Musk, No. 1:25-cv-429 (D.D.C.), ECF 117-1"
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.277463/gov.uscourts.dcd.277463.117.1.pdf
+source_type: court_filing
+publisher: U.S. District Court for the District of Columbia (copy via CourtListener RECAP)
+published_on: 2026-01-07
+retrieved_on: 2026-11-19
+content_sha256: 6e384bc9d8ea5e37cf204226297ecab1a98a0390462fa2894eca4ce30e2c35b5
+verification:
+  status: cited

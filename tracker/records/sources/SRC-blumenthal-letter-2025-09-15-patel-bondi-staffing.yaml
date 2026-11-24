@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-blumenthal-letter-2025-09-15-patel-bondi-staffing
+title: Senators Blumenthal, Whitehouse, Hirono, Booker and Coons, letter to AG Bondi and Director Patel on staff cuts and reassignments (Sept. 15, 2025), as posted by Sen. Blumenthal
+url: https://www.blumenthal.senate.gov/newsroom/press/release/as-the-trump-administration-slashes-law-enforcement-funding-and-fires-national-security-agents-senators-write-patel-bondi-about-the-impact-on-public-safety
+source_type: government_publication
+publisher: Office of Sen. Richard Blumenthal
+published_on: "2025-09-15"
+retrieved_on: "2026-11-19"
+content_sha256: 54f95c431fcb014efd40abcce585f0488393f281be9795697d7a3bc6f53acf7e
+verification:
+  status: cited

@@ -1,0 +1,17 @@
+kind: Provision
+id: PROV-const-amend4-unreasonable-seizures
+title: Unreasonable Searches and Seizures Clause (Fourth Amendment)
+provision_type: constitution
+citation: U.S. Const. amend. IV
+bluebook:
+  amendment: 4
+text_excerpt: The right of the people to be secure in their persons, houses, papers, and effects,
+  against unreasonable searches and seizures, shall not be violated
+primary_source: SRC-nara-bill-of-rights-transcript
+notes: >-
+  Excerpt checked against the NARA Bill of Rights transcript on 2026-11-19 (text present on the
+  page). Cited here for use of deadly force as a seizure; the Fourth Amendment excessive-force claim
+  is pleaded in the private complaint in Ganger v. Ross (para. 361 et seq.). No court has ruled on
+  whether the Jan. 7 or Jan. 24, 2026 shootings violated it.
+verification:
+  status: cited

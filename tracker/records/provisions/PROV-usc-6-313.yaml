@@ -1,0 +1,18 @@
+kind: Provision
+id: PROV-usc-6-313
+title: Federal Emergency Management Agency (Administrator qualifications)
+provision_type: statute
+citation: 6 U.S.C. § 313
+bluebook:
+  title: 6
+  code: U.S.C.
+  sections: "313"
+text_excerpt: a demonstrated ability in and knowledge of emergency management and homeland security;
+  and (B) not less than 5 years of executive leadership and management experience in the public or
+  private sector
+primary_source: SRC-ousc-6-313
+notes: 'Subsection (c)(2): "The Administrator shall be appointed from among individuals who have"
+  those two qualifications. Subsection (c)(1): appointed by the President with the advice and
+  consent of the Senate.'
+verification:
+  status: cited

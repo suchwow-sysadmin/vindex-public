@@ -1,0 +1,16 @@
+kind: Actor
+id: ACT-jeffrey-r-howard
+name: Jeffrey R. Howard
+actor_type: person
+offices:
+  - title: Circuit Judge
+    body: U.S. Court of Appeals for the First Circuit
+    branch: judicial
+sources:
+  - SRC-ca1-dvd-opinion-2026-09-18
+notes: Office as stated in the cited court document. Start date not stated there. Recorded as a
+  judge on court-defiance and due-process rulings, not as an accused official. The document gives
+  the surname only; the full name is from public knowledge and should be checked by a reviewer. The
+  opinion lists him as a Circuit Judge; whether he sits in senior status is not stated there.
+verification:
+  status: draft

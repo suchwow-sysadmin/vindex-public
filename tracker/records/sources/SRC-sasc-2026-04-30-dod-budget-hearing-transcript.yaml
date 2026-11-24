@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-sasc-2026-04-30-dod-budget-hearing-transcript
+title: "Senate Armed Services Committee, full transcript, hearing on the Department of Defense budget request for FY2027 (Apr. 30, 2026)"
+url: https://www.armed-services.senate.gov/download/04-30-2026_transcript-full
+source_type: testimony
+publisher: U.S. Senate Committee on Armed Services
+published_on: 2026-04-30
+retrieved_on: 2026-11-19
+content_sha256: e591a2131d29f4cda0ec1dc40d62118143c364841cedfd5173be232f020172ae
+verification:
+  status: cited

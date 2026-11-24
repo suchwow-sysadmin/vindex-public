@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-doj-2026-01-30-bondi-blanche-letter
+title: >-
+  Letter from Attorney General Bondi and Deputy Attorney General Blanche to Congress (Jan. 30, 2026), Production of Department Materials
+url: https://www.justice.gov/letter-to-congress.pdf
+source_type: government_publication
+publisher: >-
+  U.S. Department of Justice
+published_on: 2026-01-30
+retrieved_on: 2026-11-19
+content_sha256: 40e4fd583cd30e927da99ccf822abb1196408243e053034a314fdcbc08b05206
+verification:
+  status: draft

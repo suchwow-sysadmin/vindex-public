@@ -1,0 +1,29 @@
+kind: Decision
+id: DEC-2025-03-06-wilcox-v-trump-ddc
+court: district_court
+court_name: United States District Court for the District of Columbia
+case_name: Wilcox v. Trump
+docket_number: 1:25-cv-00334 (BAH)
+decision_date: "2025-03-06"
+docket_type: final_judgment
+order_type: judgment
+reasoning_provided: true
+citation: >-
+  Wilcox v. Trump, 775 F. Supp. 3d 215 (D.D.C. 2025) (reporter citation as given in Trump v.
+  Slaughter, SRC-scotus-25-332-opinion)
+summary: >-
+  Judge Howell held: "Humphrey’s Executor and its progeny control the outcome of this case and
+  require that plaintiff be permitted to continue her role as Board member of the NLRB and her
+  termination declared unlawful and void."
+judges:
+  - ACT-beryl-a-howell
+sources:
+  - SRC-govinfo-dcd-25-334-opinion
+  - SRC-scotus-24a966-application
+notes: >-
+  Judge Beryl A. Howell. The reporter cite "775 F. Supp. 3d 215" appears in the Slaughter opinion
+  text (shown as "Wilcox v. Trump, 775 F. Supp. 3d 215, 234"); it is not on the govinfo copy. Stayed
+  by the Supreme Court on May 22, 2025 (DEC-2025-05-22-trump-v-wilcox) and reversed by the D.C.
+  Circuit on Dec. 5, 2025 (DEC-2025-12-05-harris-v-bessent-dc-cir).
+verification:
+  status: draft

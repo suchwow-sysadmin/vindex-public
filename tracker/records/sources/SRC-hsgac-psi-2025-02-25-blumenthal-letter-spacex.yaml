@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-hsgac-psi-2025-02-25-blumenthal-letter-spacex
+title: "Letter from Sen. Richard Blumenthal, Ranking Member, Permanent Subcommittee on Investigations, to the Acting General Counsel of Space Exploration Technologies, Feb. 25, 2025"
+url: https://www.hsgac.senate.gov/wp-content/uploads/2025-02-25-Letter-from-Blumenthal-to-SpaceX.pdf
+source_type: government_publication
+publisher: "U.S. Senate Committee on Homeland Security and Governmental Affairs (minority)"
+published_on: 2025-02-25
+retrieved_on: 2026-11-19
+content_sha256: e6975e0920d54c64d2d5a30528a04a83e7e5bc27476420325a8519c5199d5d34
+verification:
+  status: cited

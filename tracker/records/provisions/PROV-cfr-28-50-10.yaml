@@ -1,0 +1,22 @@
+kind: Provision
+id: PROV-cfr-28-50-10
+title: DOJ policy on obtaining information from, or records of, members of the news media (28 C.F.R.
+  § 50.10)
+provision_type: other
+citation: 28 C.F.R. § 50.10
+text_excerpt: The Department views the use of certain law enforcement tools, including subpoenas,
+  court orders issued pursuant to 18 U.S.C. 2703(d) or 3123, and search warrants to seek information
+  from, or records of, non-consenting members of the news media as extraordinary measures, not
+  standard investigatory practices.
+primary_source: SRC-ecfr-28-cfr-50-10
+sources:
+  - SRC-fr-2025-05-02-90fr18785-news-media-policy
+  - SRC-doj-2025-04-25-bondi-news-media-memo
+notes: "Subsection (a)(3), as revised by 90 Fed. Reg. 18785 (May 2, 2025) after the Attorney
+  General's April 25, 2025 memorandum rescinded the 2021 and 2022 Garland policies. Subsection
+  (d)(1) requires the Attorney General's authorization to apply for a warrant to search a news media
+  member's premises, property or communications records. Subsection (i): 'This policy is not
+  intended to, and does not, create any right or benefit, substantive or procedural, enforceable at
+  law or in equity.'"
+verification:
+  status: cited

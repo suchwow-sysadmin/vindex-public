@@ -1,0 +1,26 @@
+kind: Payment
+id: PAY-2025-oge278e-doha-license-fee-dar-global
+payer: ACT-dar-global
+payee: ACT-dt-marks-doha-llc
+amount: 5250000
+currency: USD
+period_start: 2025-01-01
+period_end: 2025-12-31
+purpose: License fee for the Doha, Qatar project (Trump-branded golf course and residential development)
+basis: official_disclosure
+sources:
+  - SRC-oge-278e-trump-annual-2025
+  - SRC-sfrc-minority-2026-10-whose-interests
+notes: "Rests on OGE Form 278e, calendar 2025, which lists DT Marks Doha LLC, 'Licensee: Dar Global
+  Holdings for Real Estate LLC', Income Type 'License Fee', Income Amount '$ 5,250,000.00', and as
+  underlying asset an 'Intercompany Receivable,from Trump Acquisition, LLC, in the amount of
+  $5,250,000'. The filing does not give a payment date or say the fee was paid in cash in 2025; the
+  period is the report year. It does not name Qatari Diar or the State of Qatar. The Senate Foreign
+  Relations minority report links the project to Qatari Diar, owned by Qatar's sovereign wealth
+  fund, which is the only basis here for a foreign-state connection. Recorded because the question
+  is open, not because a foreign state is shown to be the payer. Other Gulf licence fees on the same
+  filing (Dar Al Arkan Properties LLC for Dubai $10,361,458.68 and Saudi Arabia $9,243,574.15; Dar
+  Al Arkan Property Development SPC for Oman $949,642) name private companies as licensees and are
+  not recorded."
+verification:
+  status: draft

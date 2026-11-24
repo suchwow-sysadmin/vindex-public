@@ -1,0 +1,111 @@
+kind: Violation
+id: VIO-2025-07-24-fcc-paramount-skydance-approval-after-trump-suit-settlement
+title: >-
+  FCC approved the Skydance-Paramount transfer two days after the President's suit against Paramount
+  was dismissed on settlement; Commissioner Gomez alleges coercion and a First Amendment violation
+date_occurred: 2025-07-24
+branch: executive
+category: CAT-separation-of-powers
+subcategory: Alleged use of FCC licensing power against press (no matching category; see notes)
+severity: high
+summary: >-
+  On July 24, 2025 the FCC, by order FCC 25-43 with Commissioner Gomez dissenting, granted the
+  applications to transfer control of Paramount Global to Skydance investors, accepting Skydance's
+  written commitments on viewpoint diversity, an ombudsman for at least two years and ending DEI
+  programs. Two days earlier the parties to Trump's lawsuit against Paramount and CBS had filed a
+  stipulation of dismissal with prejudice. Commissioner Gomez's dissent says the approval came "in
+  light of the payout and other troubling concessions Paramount made to settle a baseless lawsuit,"
+  that the FCC "used its vast power to pressure Paramount to broker a private legal settlement," and
+  that the commitments impose "controls over newsroom decisions and editorial judgment, in direct
+  violation of the First Amendment." The FCC order states the settled lawsuit is "unrelated to our
+  review of the Transaction." No court or official body has found a violation. This is a
+  commissioner's allegation; no official source establishes a connection between the settlement and
+  the approval.
+description: >-
+  The approval. FCC 25-43, MB Docket No. 24-275, adopted and released July 24, 2025: the
+  applications "ARE GRANTED." The order records only Commissioner Gomez dissenting; Chairman Carr
+  and Commissioner Trusty each issued statements supporting the approval (the FCC news release
+  carries the Chairman's; Commissioner Trusty's reads "I support today's approval of the Paramount
+  Global and Skydance Media merger."). Conditions and commitments as the order states them:
+  "Skydance will have in place, for a period of at least two years, an ombudsman who reports to the
+  President of New Paramount, and who will receive and evaluate any complaints of bias or other
+  concerns involving CBS"; "We accept Skydance's commitment as firm and definite" on ending DEI
+  initiatives; written commitments to viewpoint diversity. The news release states the approval will
+  "unleash the investment of $1.5 billion into Paramount." The settlement. Trump v. Paramount
+  Global, No. 2:24-cv-00236-Z (N.D. Tex.): Joint Notice of Settlement July 2, 2025; Joint
+  Stipulation of Dismissal With Prejudice July 22, 2025; case closed by notice dated July 25, 2025.
+  See PAY-2025-07-22-paramount-trump-lawsuit-settlement for what the filings do and do not state
+  about money. What the officials say about a connection. Commissioner Gomez, July 2, 2025: "this
+  Paramount Payout is a desperate move to appease the Administration and secure regulatory approval
+  of a major transaction currently pending before the FCC." Her dissent: the FCC "used its vast
+  power to pressure Paramount to broker a private legal settlement." Senators Markey and Lujan, July
+  24, 2025: "Paramount settled with Trump for $36 million on Tuesday and the FCC approved the merger
+  on Thursday." These are statements of officials, not findings. What the FCC order says. In denying
+  a petition's motions that related to "the now-settled lawsuit filed by President Donald J. Trump
+  against Paramount and CBS News," the order says: "These matters are unrelated to our review of the
+  Transaction, and we deny the motions." It also states that the separate CBS News Distortion
+  Proceeding "remains open, and our action today does not pre-judge or in any way prejudice any
+  actions we may take in that proceeding." Not established. Any official finding that the settlement
+  and the approval are connected; any communication between the White House or the Chairman and
+  Paramount about the settlement and the approval (none was fetched); the amount and recipients of
+  the payment; Chairman Carr's and Commissioner Trusty's reasons beyond their published statements;
+  whether the commitments were conditions of the grant or voluntary commitments the order "accepts"
+  (the order describes them as commitments); and any court ruling on the First Amendment claim.
+  Later activity. The Antitrust Division of DOJ "issued a statement in connection with closing its
+  investigation" of the Paramount and Warner Bros. Discovery merger on June 12, 2026, saying the
+  transaction "is not likely to result in harm to competition or American consumers" (as quoted in
+  Paramount Skydance's Form 8-K filed June 18, 2026; the DOJ statement itself was not fetched). The
+  company's Nov. 9, 2026 Form 10-Q states the acquisition of Warner Bros. Discovery closed Oct. 6,
+  2026. No allegation of wrongdoing in those federal acts was found in the sources reviewed.
+actors:
+  - actor: ACT-brendan-carr
+    role: primary
+  - actor: ACT-olivia-trusty
+    role: enabling
+  - actor: ACT-us-fcc
+    role: enabling
+defense_claimed: >-
+  The FCC order's stated basis: Skydance's "promised injection of new capital, thereby bolstering
+  the operations of the CBS owned-and-operated broadcast television stations, and its reaffirmed
+  commitment to localism, viewpoint diversity, and fair, unbiased, and fact-based reporting," and a
+  finding "that there are no material public interest harms arising from the transaction." The order
+  says the settled lawsuit is "unrelated to our review of the Transaction." Chairman Carr's
+  statement (FCC news release): "These commitments, if implemented, would enable CBS to operate in
+  the public interest and focus on fair, unbiased, and fact-based coverage." Commissioner Trusty:
+  "During its review of the transaction, the Commission determined the merger was lawful and would
+  serve the public interest."
+provisions:
+  - PROV-const-amend1-speech-press
+payments:
+  - PAY-2025-07-22-paramount-trump-lawsuit-settlement
+legal_status: alleged
+status: contested
+sources:
+  - SRC-fcc-25-43-paramount-skydance-order
+  - SRC-fcc-2025-07-24-skydance-press-release
+  - SRC-fcc-2025-07-24-trusty-statement
+  - SRC-fcc-2025-07-02-gomez-paramount-payout
+  - SRC-ndtx-2-24-cv-236-notice-of-settlement
+  - SRC-ndtx-2-24-cv-236-stipulation-of-dismissal
+  - SRC-ndtx-2-24-cv-236-notice-closing-case
+  - SRC-markey-lujan-2025-07-10-letter-to-trusty
+  - SRC-markey-lujan-2025-07-24-press-release
+  - SRC-sec-paramount-skydance-8k-2026-06-18
+  - SRC-sec-skydance-10q-2026-11-09
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. This record exists because a sitting
+  FCC commissioner put the allegation in an official statement; it is not a finding and the record
+  does not adopt it. The settlement and the approval are recorded as two facts with a documented
+  two-day gap (stipulation filed July 22, 2025; order July 24, 2025). The only sources linking them
+  are the dissent, Commissioner Gomez's July 2 statement and the senators' press release, and the
+  FCC order itself denies a connection. President Trump is not listed as an actor because no source
+  reviewed alleges an act by him toward the FCC; he appears only as plaintiff and payee of record in
+  the payment record. The payment link under payments is there because the dissent's allegation
+  rests on the "payout"; the amount is unresolved (see the payment record). CAT-separation-of-powers
+  is the nearest existing category and does not describe a press-freedom claim; a reviewer may want
+  a new category. The FCC is an independent agency; branch is executive because the schema offers no
+  other fit. FCC 25-43 also identifies, as the applicants' controlling owners, private persons; they
+  are not tracked in VINDEX and no record here concerns them. FCC leadership pages on fcc.gov
+  returned HTTP 403 and were not fetched.
+verification:
+  status: draft

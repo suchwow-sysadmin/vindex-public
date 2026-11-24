@@ -1,0 +1,15 @@
+kind: Payment
+id: PAY-2026-fy2027-partial-nasa-to-spacex
+payer: ACT-us-nasa
+payee: ACT-spacex
+amount: 13107326.0
+currency: USD
+period_start: 2026-10-01
+period_end: 2026-11-19
+purpose: "Federal contract and other award obligations to SpaceX, NASA, fiscal 2027 to date (2026-10-01 to 2026-11-19)"
+basis: official_disclosure
+sources:
+  - SRC-usaspending-spacex-by-agency-2026-10-01-to-2026-11-19
+notes: "Figure is the net sum of federal action obligations (USAspending transaction level, including modifications and deobligations) with action dates in the period, as of retrieval 2026-11-19. It is obligated money, not cash paid or outlays, and USAspending data can be revised. A contract award is not evidence of wrongdoing, and no source reviewed alleges that this award was improper. Query: POST https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/ with the request body in the cited Source title; the agency row is taken from the response. Recipients matching 'SPACE EXPLORATION TECHNOLOGIES' (all award types). Partial fiscal year, through the retrieval date. Other agencies: State 65145.10, FCC 615.00, no Department of Defense obligations in the period."
+verification:
+  status: draft

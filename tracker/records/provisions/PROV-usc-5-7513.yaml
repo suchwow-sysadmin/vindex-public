@@ -1,0 +1,13 @@
+kind: Provision
+id: PROV-usc-5-7513
+title: Cause and procedure for adverse actions against employees (CSRA)
+provision_type: statute
+citation: 5 U.S.C. § 7513
+bluebook:
+  title: 5
+  code: U.S.C.
+  sections: "7513"
+text_excerpt: only for such cause as will promote the efficiency of the service
+primary_source: SRC-lii-usc-5-7513
+verification:
+  status: cited

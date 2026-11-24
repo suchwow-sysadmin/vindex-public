@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-marco-rubio
+name: Marco Rubio
+actor_type: person
+offices:
+  - title: Secretary of State
+    body: United States Department of State
+    branch: executive
+sources:
+  - SRC-whitehouse-cabinet
+notes: start date not stated on SRC-whitehouse-cabinet
+verification:
+  status: draft

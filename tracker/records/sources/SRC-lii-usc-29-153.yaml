@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-lii-usc-29-153
+title: >-
+  29 U.S.C. 153 (National Labor Relations Board, appointment and removal)
+url: https://www.law.cornell.edu/uscode/text/29/153
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-20"
+content_sha256: 5a2ca8007843b25ff630fbd1f4f56ab98d5415babfba18fcd1347d79769099d9
+verification:
+  status: cited

@@ -1,0 +1,36 @@
+kind: Decision
+id: DEC-2025-12-22-jgg-ddc-due-process-class
+court: district_court
+court_name: U.S. District Court for the District of Columbia
+case_name: J.G.G. v. Trump
+docket_number: 1:25-cv-00766-JEB
+decision_date: 2025-12-22
+docket_type: other
+order_type: judgment
+reasoning_provided: true
+citation: 2025 WL 3706685 (D.D.C. Dec. 22, 2025) (ECF No. 215)
+summary: "On cross-motions for summary judgment, Chief Judge Boasberg certified a class of people
+  removed to CECOT on March 15 and 16, 2025 and held their due-process rights were violated.
+  Holding: \"the Court holds that the entire class received constitutionally inadequate process on
+  the weekend of March 14–16, 2025, when class members were given no meaningful notice of their AEA
+  designations and no opportunity to challenge them.\" On the merits: \"it is beyond cavil that
+  designated 'alien enemies' under that act must be afforded some process to contest their
+  designation. A.A.R.P., 605 U.S. at 94–95. Here, Plaintiffs received none.\" Of the Government's
+  position: \"At various points in this litigation, the Government itself has not even contested
+  that the detainees who now make up the CECOT class received inadequate process prior to their
+  removal.\" Disposition: \"the Court will grant Plaintiffs' Motion for Class Certification, grant
+  Plaintiffs' Motion for Summary Judgment, and deny the Government's Motion for Summary Judgment.\"
+  The court did not rule on whether the Proclamation lawfully invoked the Act."
+judges:
+  - ACT-james-e-boasberg
+sources:
+  - SRC-ddc-jgg-opinion-2025-12-22
+notes: The opinion says the plaintiffs "are not at this point asking for a ruling" on the
+  Proclamation's validity or on their gang-membership designations. The companion order (ECF No.
+  214) was not fetched. Not stayed or vacated in the sources reviewed. The Government's appeal, D.C.
+  Cir. No. 26-5074, concerns the February 12, 2026 remedial order (see
+  DEC-2026-02-12-jgg-ddc-facilitate-return); the March 19, 2026 joint motion describes this judgment
+  as holding that "Petitioners' due process rights had been violated." The appeal's outcome is a
+  gap.
+verification:
+  status: draft

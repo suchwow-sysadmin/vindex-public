@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-lii-frcrmp-17
+title: >-
+  Fed. R. Crim. P. 17 (Subpoena)
+url: https://www.law.cornell.edu/rules/frcrmp/rule_17
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-19"
+content_sha256: d292ac0b1083cddb39faf9715006264289582500f88dc2eff9aee4318573448d
+verification:
+  status: cited

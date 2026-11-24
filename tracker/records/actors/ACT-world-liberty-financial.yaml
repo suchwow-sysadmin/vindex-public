@@ -1,0 +1,11 @@
+kind: Actor
+id: ACT-world-liberty-financial
+name: World Liberty Financial
+actor_type: company
+sources:
+  - SRC-oge-278e-trump-annual-2025
+  - SRC-senate-banking-minority-2026-06-17-national-security-for-sale
+notes: Crypto company. OGE Form 278e (calendar 2025) shows DT Marks Defi LLC owning 38.25% of WLF
+  Holdco LLC, which holds the only membership interest in World Liberty Financial, Inc.
+verification:
+  status: draft

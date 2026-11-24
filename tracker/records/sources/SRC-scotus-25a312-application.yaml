@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-25a312-application
+title: >-
+  Application for a stay of the injunction, Trump v. Cook, No. 25A312 (filed Sept. 18, 2025)
+url: https://www.supremecourt.gov/DocketPDF/25/25A312/374989/20250918113300065_Trump%20v%20Cook%20app.pdf
+source_type: court_filing
+publisher: Office of the Solicitor General, U.S. Department of Justice
+published_on: "2025-09-18"
+retrieved_on: "2026-11-19"
+content_sha256: e4c084a255469b9cd50402b44a21a40c4a888d17a541508c8fcd296e968e9cc1
+verification:
+  status: cited

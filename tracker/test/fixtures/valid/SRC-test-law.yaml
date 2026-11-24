@@ -1,0 +1,6 @@
+kind: Source
+id: SRC-test-law
+title: Fictional primary law page
+url: https://example.org/law
+source_type: primary_law
+verification: { status: draft }

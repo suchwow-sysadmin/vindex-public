@@ -1,0 +1,15 @@
+kind: Category
+id: CAT-unqualified-appointments
+title: Unqualified Appointments
+focus: Officials appointed to offices they are not qualified to hold, by statute or by the demands of the office
+description: >-
+  An appointment is recorded as unqualified only with its basis stated next to it, so a reader can
+  check the reasoning. Two kinds of basis: (1) statutory, where a law sets a qualification for the
+  office and official records show it was not met; and (2) the record, where the appointee's
+  qualifications as official sources state them (agency biography, confirmation hearing, committee
+  report) fall short of what the office demands, set against the office's duties and the
+  qualifications of those who held it before. A statutory failure can be a Violation. A record-based
+  assessment is VINDEX's judgment and is labeled as one, with legal_status alleged.
+verification:
+  status: draft
+  notes: Created 2026-11-19 at the maintainer's direction ("We can say 'unqualified'").

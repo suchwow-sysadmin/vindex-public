@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-anthony-j-trenga
+name: Anthony J. Trenga
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: U.S. District Court for the Eastern District of Virginia
+    branch: judicial
+sources:
+  - SRC-edva-26sw54-opinion-2026-05-04
+notes: Signed the May 4, 2026 memorandum opinion and order (ECF No. 122) in No. 1:26-sw-00054 (WBP-AJT). The title is taken from the signature block as read from the PDF. Recorded as a judge, not an accused official. Start date not stated.
+verification:
+  status: draft

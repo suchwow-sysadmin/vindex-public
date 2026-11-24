@@ -1,0 +1,19 @@
+kind: Provision
+id: PROV-usc-10-113
+title: "Secretary of Defense: appointment and duties"
+provision_type: statute
+citation: 10 U.S.C. § 113
+bluebook:
+  title: 10
+  code: U.S.C.
+  sections: "113"
+text_excerpt: The Secretary is the principal assistant to the President in all matters relating to
+  the Department of Defense.
+primary_source: SRC-ousc-10-113
+notes: 'Excerpt is from subsection (b). Subsection (a)(1): the Secretary is "appointed from civilian
+  life by the President, by and with the advice and consent of the Senate." Subsection (a)(2) bars
+  appointment within seven years of relief from active duty as a commissioned officer of a regular
+  component in a grade below O-7 (ten years for O-7 and above). Subsection (b) also gives the
+  Secretary "authority, direction, and control over the Department of Defense."'
+verification:
+  status: cited

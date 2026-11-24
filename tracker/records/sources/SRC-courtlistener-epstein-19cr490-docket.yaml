@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-courtlistener-epstein-19cr490-docket
+title: >-
+  United States v. Epstein, 1:19-cr-00490 (S.D.N.Y.), docket including Dkt. 92, Decision and Order of Dec. 10, 2025
+url: https://www.courtlistener.com/docket/15887813/united-states-v-epstein/?order_by=desc
+source_type: court_filing
+publisher: >-
+  CourtListener (Free Law Project), mirroring the S.D.N.Y. docket
+published_on: 2025-12-10
+retrieved_on: 2026-11-19
+content_sha256: 75253dfc3660a6e4dc6975800d880bd5506c3a737b9257b3222e86c99eeb26a6
+verification:
+  status: draft

@@ -1,0 +1,17 @@
+kind: Provision
+id: PROV-usc-50-21-24
+title: Alien Enemies Act
+provision_type: statute
+citation: 50 U.S.C. §§ 21–24
+bluebook:
+  title: 50
+  code: U.S.C.
+  sections: "21"
+  sections_to: "24"
+text_excerpt: shall be liable to be apprehended, restrained, secured, and removed as alien enemies
+primary_source: SRC-lii-usc-50-21
+notes: Revised Statutes § 4067, codified at 50 U.S.C. § 21 and the following sections; the court
+  opinions cite it as "50 U.S.C. § 21". Excerpt is from § 21. The range 21 to 24 is the codified Act
+  and is how the citation renders; the primary source fetched is the § 21 page only.
+verification:
+  status: cited

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-sec-spacex-424b4-2026-06-12
+title: Space Exploration Technologies Corp., final prospectus (Form 424(b)(4)), SEC accession 0001628280-26-042639 (June 12, 2026)
+url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm
+source_type: government_publication
+publisher: U.S. Securities and Exchange Commission (EDGAR; issuer filing, retrieved through a browser)
+published_on: 2026-06-12
+retrieved_on: 2026-11-19
+content_sha256: 0058f29a49ad3a9264de1c080a6e42fd8bb65b51b26e5e9a351ed7a673a9103d
+verification:
+  status: cited

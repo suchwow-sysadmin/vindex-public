@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-whitehouse-2026-01-16-gaza-plan-statement
+title: Statement on President Trump's Comprehensive Plan to End the Gaza Conflict (The White House,
+  Jan. 16, 2026)
+url: https://www.whitehouse.gov/briefings-statements/2026/01/statement-on-president-trumps-comprehensive-plan-to-end-the-gaza-conflict
+source_type: government_publication
+publisher: The White House
+published_on: 2026-01-16
+retrieved_on: 2026-11-19
+content_sha256: e9075ff18cfd2a342979fde123222b5fcd6981230c6f541146458d623b0b2ba7
+verification:
+  status: cited

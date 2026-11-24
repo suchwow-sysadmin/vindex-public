@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ap-2025-02-22-trump-fires-brown
+title: "AP News, Trump fires chairman of the Joint Chiefs of Staff and two other military officers (Feb. 22, 2025) [press, secondary]"
+url: https://apnews.com/article/trump-brown-joint-chiefs-of-staff-firing-fa428cc1508a583b3bf5e7a5a58f6acf
+source_type: news
+publisher: "Associated Press (retrieved through a browser). Secondary support only."
+published_on: 2025-02-22
+retrieved_on: 2026-11-19
+content_sha256: be6074c066dc2f092cd4fcb3a8c945ed9f80a5d8db8c4853115bef4e84529fb2
+verification:
+  status: cited

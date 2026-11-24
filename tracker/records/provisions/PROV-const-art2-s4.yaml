@@ -1,0 +1,13 @@
+kind: Provision
+id: PROV-const-art2-s4
+title: Impeachment Clause
+provision_type: constitution
+citation: U.S. Const. art. II, § 4
+bluebook:
+  article: 2
+  section: 4
+text_excerpt: shall be removed from Office on Impeachment for, and Conviction of, Treason, Bribery,
+  or other high Crimes and Misdemeanors
+primary_source: SRC-nara-constitution-transcript
+verification:
+  status: cited

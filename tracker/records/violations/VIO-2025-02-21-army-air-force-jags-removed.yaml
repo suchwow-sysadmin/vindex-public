@@ -1,0 +1,91 @@
+kind: Violation
+id: VIO-2025-02-21-army-air-force-jags-removed
+title: >-
+  The Army and Air Force Judge Advocates General were replaced after the Secretary of Defense
+  requested nominations on February 21, 2025, with "roadblocks to orders" as the stated reason
+date_occurred: "2025-02-21"
+date_discovered: "2025-02-21"
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: >-
+  On Feb. 21, 2025 the Secretary of Defense said "We are also requesting nominations for the Judge
+  Advocates General for the Army, Navy and Air Force." Asked on Feb. 24 how the three JAGs
+  "present roadblocks", he answered: "It’s not about roadblocks to an agenda. It’s roadblocks to
+  orders that are given by a commander in chief." The AP, secondary only, names the Army JAG as
+  Lt. Gen. Joseph B. Berger III and the Air Force JAG as Lt. Gen. Charles Plummer and says both
+  were fired; it says the Navy JAG had already retired about two months earlier, so no Navy
+  removal is recorded. The legal questions: (1) Army and Air Force JAGs are Senate-confirmed
+  officers with a four-year term (10 U.S.C. §§ 7037(a), 9037(a)). Neither section says who may
+  remove one or on what ground. (2) Army and Air Force law bars any DoD officer or employee from
+  interfering with the JAG’s ability to give independent legal advice (§§ 7037(e)(1), 9037(f)(1));
+  the Secretary’s stated reason, in his words, concerns lawyers who are "roadblocks to orders",
+  and whether that describes interference with independent advice is a question no court or
+  official body has answered. (3) The requirement that the Secretary of Defense tell the Armed
+  Services Committees of a JAG removal and the reason within five days (§§ 7037(f), 8088(f),
+  9037(g)) was added by Pub. L. 119-60 on Dec. 18, 2025, so it was not law on Feb. 21, 2025. The
+  Navy JAG statute is 10 U.S.C. § 8088, not § 8037. Recorded as alleged: no court or official body
+  has found a requirement unmet.
+description: >-
+  Announcement and date: the Department’s release of Feb. 21, 2025, "We are also requesting
+  nominations for the Judge Advocates General for the Army, Navy and Air Force." The release does
+  not name the officers or say they were removed. Who decided: the President’s post says he
+  "directed Secretary Hegseth to solicit nominations for five additional high level positions";
+  the Secretary issued the request and gave the Feb. 24 answer. Stated reason, in the Secretary’s
+  words (official transcript, remarks of Feb. 24, 2025): "It’s not about roadblocks to an agenda.
+  It’s roadblocks to orders that are given by a commander in chief. So ultimately, I want the best
+  possible lawyers in each service to provide the best possible recommendations, no matter what,
+  to lawful orders that are given. And we didn’t think those particular positions were
+  well-suited, and so we’re looking for the best." Air Force JAG: the Air Force biography (current
+  as of March 2025) calls Lt. Gen. Charles L. Plummer "The Judge Advocate General of the Air
+  Force". No Air Force JAG appears in the Senate confirmed-nominations list retrieved 2026-11-19,
+  so no Senate-confirmed Air Force replacement is recorded; who has acted in the office is not in
+  any official source fetched. Army JAG: the Senate list shows PN353, "Maj. Gen. Bobby L.
+  Christine, to be Judge Advocate General of the United States Army", received 2025-06-17,
+  ReportingStageDate 2025-06-29. The officer replaced is named only by the AP. Navy JAG: the
+  Senate list shows PN370, "Maj. Gen. David J. Bligh, to be Judge Advocate General of the Navy",
+  received 2025-06-23 and confirmed 2025-07-31; the Congressional Record for July 31, 2025 lists
+  it among the en bloc confirmations under "To be judge advocate general of the navy".
+actors:
+  - actor: ACT-pete-hegseth
+    role: primary
+  - actor: ACT-donald-j-trump
+    role: enabling
+  - actor: ACT-charles-l-plummer
+    role: target
+defense_claimed: >-
+  The Secretary’s words, Feb. 24, 2025 (official transcript): "It’s not about roadblocks to an
+  agenda. It’s roadblocks to orders that are given by a commander in chief. So ultimately, I want
+  the best possible lawyers in each service to provide the best possible recommendations, no
+  matter what, to lawful orders that are given." No statement fetched claims a statutory basis for
+  removal.
+provisions:
+  - PROV-usc-10-7037
+  - PROV-usc-10-9037
+  - PROV-usc-10-8088
+legal_status: alleged
+status: contested
+sources:
+  - SRC-war-gov-2025-02-21-hegseth-general-officer-nominations
+  - SRC-truthsocial-2025-02-21-trump-caine-nomination
+  - SRC-war-gov-2025-02-25-transcript-hegseth-saudi-minister
+  - SRC-af-bio-plummer
+  - SRC-senate-noms-confirmed-noncivilian-xml
+  - SRC-crec-2025-07-31-s5170-executive-calendar
+  - SRC-ap-2025-02-24-hegseth-jags
+  - SRC-house-oversight-dems-2025-02-24-letter-dod-firings
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources. Linked actors: ACT-charles-l-plummer (Air
+  Force JAG), ACT-bobby-l-christine (Army replacement), ACT-david-j-bligh (Navy replacement). The
+  Army JAG is not given an Actor because no official source fetched names or describes him; the AP
+  names him Lt. Gen. Joseph B. Berger III. The Navy office is recorded only for the replacement;
+  the AP says Vice Adm. Christopher French had already retired. status is contested because the
+  Air Force office has no confirmed replacement in the records fetched and the legal questions are
+  unresolved. The release and transcript use "requesting nominations" and "replacing", not
+  "fired"; the word fired comes from the AP. The House Oversight Democrats’ letter is context
+  only. The Fox News Sunday interview in which the Secretary said JAGs should not "exist to
+  attempt to be roadblocks" was not fetched from an official transcript and is not quoted. Gaps:
+  date each JAG left office, whether any notice went to Congress then (not required by statute
+  until Dec. 2025), who has acted as Air Force and Army JAG.
+verification:
+  status: draft

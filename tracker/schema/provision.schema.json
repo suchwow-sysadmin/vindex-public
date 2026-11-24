@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://vindex.local/schema/Provision", "type": "object", "additionalProperties": false,
+  "required": ["kind", "id", "title", "provision_type", "citation", "verification"],
+  "properties": {
+    "kind": { "const": "Provision" },
+    "id": { "$ref": "common#/$defs/provId" },
+    "title": { "$ref": "common#/$defs/text" },
+    "provision_type": { "enum": ["constitution", "statute", "case", "other"] },
+    "citation": { "$ref": "common#/$defs/text" },
+    "bluebook": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "article": { "type": "integer", "minimum": 1, "maximum": 7 },
+        "amendment": { "type": "integer", "minimum": 1, "maximum": 27 },
+        "section": { "type": "integer", "minimum": 1 },
+        "clause": { "type": "integer", "minimum": 1 },
+        "title": { "type": "integer", "minimum": 1, "maximum": 54 },
+        "code": { "enum": ["U.S.C."] },
+        "sections": { "type": "string", "pattern": "^[0-9]+[a-z]*(-[0-9]+)?[a-z]*(\\([a-z0-9]+\\))*$" },
+        "sections_to": { "type": "string", "pattern": "^[0-9]+[a-z]*(-[0-9]+)?[a-z]*$" },
+        "chapter": { "type": "string", "pattern": "^[0-9]+[A-Z]?$" },
+        "case_name": { "type": "string", "minLength": 1 },
+        "volume": { "type": "integer", "minimum": 1 },
+        "reporter": { "type": "string", "minLength": 1 },
+        "page": { "type": "integer", "minimum": 1 },
+        "court": { "type": "string", "minLength": 1 },
+        "year": { "type": "integer", "minimum": 1789, "maximum": 2100 }
+      }
+    },
+    "text_excerpt": { "type": "string", "minLength": 1 },
+    "primary_source": { "$ref": "common#/$defs/srcId" },
+    "sources": { "$ref": "common#/$defs/srcIds" },
+    "notes": { "type": "string" },
+    "verification": { "$ref": "common#/$defs/verification" }
+  },
+  "allOf": [
+    { "if": { "properties": { "provision_type": { "enum": ["constitution", "statute", "case"] } }, "required": ["provision_type"] },
+      "then": { "required": ["bluebook"] } },
+    { "if": { "properties": { "verification": { "properties": { "status": { "enum": ["cited", "verified"] } }, "required": ["status"] } } },
+      "then": { "required": ["primary_source", "text_excerpt"] } }
+  ]
+}

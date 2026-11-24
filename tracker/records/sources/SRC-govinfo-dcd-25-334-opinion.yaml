@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-govinfo-dcd-25-334-opinion
+title: >-
+  Wilcox v. Trump, No. 25-334 (BAH) (D.D.C. Mar. 6, 2025) (memorandum opinion)
+url: >-
+  https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00334/pdf/USCOURTS-dcd-1_25-cv-00334-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo), U.S. Courts Opinions
+published_on: "2025-03-06"
+retrieved_on: "2026-11-19"
+content_sha256: 16dcaa7ffc014fd103ca984b1a5cd41259cf4f6d622445eee4ead8e5f7f44535
+verification:
+  status: cited

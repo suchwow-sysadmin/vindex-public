@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-courtlistener-dcd-26-mc-12-opinion-2026-06-11
+title: >-
+  In re Grand Jury Subpoenas, No. 26-mc-12 (D.D.C. June 11, 2026) (memorandum opinion denying vacatur, ECF 43)
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288962/gov.uscourts.dcd.288962.43.0.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Columbia, via CourtListener
+published_on: "2026-06-11"
+retrieved_on: "2026-11-19"
+content_sha256: 71ed556dd78f21f7d56314eef7589cd6a6dcdfd37f3e73fb35b0d888a2a417fb
+verification:
+  status: cited

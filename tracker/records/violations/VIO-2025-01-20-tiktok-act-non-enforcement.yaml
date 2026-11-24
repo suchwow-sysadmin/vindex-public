@@ -1,0 +1,118 @@
+kind: Violation
+id: VIO-2025-01-20-tiktok-act-non-enforcement
+title: >-
+  Executive orders directed DOJ not to enforce the TikTok divestiture law (Pub. L. 118-50, div. H)
+  from Jan. 2025, after the Supreme Court upheld it
+date_occurred: 2025-01-20
+branch: executive
+category: CAT-separation-of-powers
+subcategory: Non-enforcement of a statute the Supreme Court upheld (Take Care Clause)
+severity: high
+summary: >-
+  The Protecting Americans from Foreign Adversary Controlled Applications Act made it unlawful, from
+  Jan. 19, 2025, to provide app-store or hosting services for TikTok, and the Supreme Court upheld
+  it on Jan. 17, 2025. On Jan. 20, 2025 the President ordered the Attorney General not to enforce
+  the Act for 75 days and to tell providers there had been "no violation of the statute." Executive
+  Orders 14258 (Apr. 4), 14310 (June 19) and 14350 (Sept. 16, 2025) extended the non-enforcement
+  period to Dec. 16, 2025. EO 14352 (Sept. 25, 2025) determined that a proposed divestiture would be
+  a "qualified divestiture" once implementation agreements were executed and directed
+  non-enforcement for 120 more days. The Act's own delay mechanism is a single extension of up to 90
+  days on a certification to Congress; none of the five orders mentions one. No court or official
+  body has found a violation in the sources reviewed.
+description: >-
+  Statute. Sec. 2(a)(1): "It shall be unlawful for an entity to distribute, maintain, or update ...
+  a foreign adversary controlled application" within the United States. Sec. 2(a)(2)(A) applies it
+  270 days after enactment (approved Apr. 24, 2024; EO 14166 gives the effective date as Jan. 19,
+  2025). Sec. 2(a)(3) allows "a 1-time extension of not more than 90 days" if the President
+  certifies to Congress that a path to a qualified divestiture has been identified, significant
+  progress has been produced, and binding agreements are in place. Sec. 2(d)(2)(A): the Attorney
+  General "shall conduct investigations" and "shall pursue enforcement" on a determination of
+  violation. Court. TikTok Inc. v. Garland (Jan. 17, 2025): "The judgment of the United States Court
+  of Appeals for the District of Columbia Circuit is affirmed." Orders, all published in the Federal
+  Register. EO 14166 (signed Jan. 20, 2025; 90 Fed. Reg. 8611): the Attorney General is ordered "not
+  to take any action to enforce the Act for a period of 75 days from today," DOJ is not to
+  enforce even for conduct before the order, and the Attorney General is to "issue a letter to each
+  provider stating that there has been no violation of the statute and that there is no liability
+  for any conduct." EO 14258 (Apr. 4, 2025): delay "further extended until June 19, 2025." EO 14310
+  (June 19, 2025): "further extended until September 17, 2025." EO 14350 (Sept. 16, 2025): "further
+  extended until December 16, 2025." Each repeats that DOJ shall not enforce for conduct during or
+  before the period. EO 14352 (signed Sept. 25, 2025; 90 Fed. Reg. 47219): the President determined
+  that the divestiture in a Framework Agreement, "once its implementation agreements are executed,
+  is a 'qualified divestiture' under the Act," under which the U.S. application would be run by a
+  U.S.-based joint venture with ByteDance Ltd. and affiliates owning "less than 20 percent"; and
+  ordered that "the Attorney General shall not take any action on behalf of the United States to
+  enforce the Act for 120 days from the date of this order" (to Jan. 23, 2026, computed). Oracle's
+  role as the official documents state it. The White House fact sheet of Sept. 25, 2025: Oracle
+  "will act as TikTok's security provider and independently monitor and assure the safety of all
+  operations in the U.S.," and U.S. user data will be stored in a cloud environment "run by Oracle."
+  EO 14352 itself says only that data be stored "in a cloud environment run by an American company"
+  and does not name Oracle. Oracle's 10-Q for the quarter ended Feb. 28, 2026 reports a 15 %
+  equity-method interest in TikTok USDS Joint Venture LLC. Oracle's FY2025 10-K discloses the
+  hosting-services prohibition and the enforcement delay as a business risk. No source reviewed
+  alleges wrongdoing by Oracle. Not established. (1) Whether the President certified anything to
+  Congress under sec. 2(a)(3): the five orders do not mention it and no certification was found. (2)
+  The text of DOJ's implementing guidance and the letters to providers: not fetched. (3) Whether the
+  implementation agreements were executed and the divestiture closed: the Oracle 10-Q shows the
+  joint venture existed by Feb. 28, 2026, but no official closing document was fetched; closing
+  dates in news coverage were not used. (4) Any OLC opinion or DOJ memorandum supporting the orders:
+  none found. (5) Whether the Framework Agreement as executed meets the Act's qualified-divestiture
+  definition: the Act gives that determination to the President through an interagency process and
+  no court has reviewed it in the sources reviewed.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pam-bondi
+    role: enabling
+  - actor: ACT-us-doj
+    role: enabling
+defense_claimed: >-
+  The orders' own stated basis. EO 14166 sec. 1: "I have the unique constitutional responsibility
+  for the national security of the United States, the conduct of foreign policy, and other vital
+  executive functions." Also: "The unfortunate timing of section 2(a) of the Act--one day before I
+  took office as the 47th President of the United States--interferes with my ability to assess the
+  national security and foreign policy implications of the Act's prohibitions before they take
+  effect." The order instructs non-enforcement "to allow my Administration an opportunity to
+  determine the appropriate course forward in an orderly way that protects national security while
+  avoiding an abrupt shutdown of a communications platform used by millions of Americans." EO 14352
+  sec. 1: "I have determined that the proposed divestiture would allow the millions of Americans who
+  enjoy TikTok every day to continue using it while also protecting national security," and sec.
+  2(c) determines a qualified divestiture. The orders cite no statutory authority for
+  non-enforcement beyond the Act's qualified-divestiture provisions and invoke sec. 2(d) only to say
+  enforcement is vested in the Attorney General. No DOJ or OLC legal analysis was found.
+provisions:
+  - PROV-const-art2-s3
+  - PROV-pl-118-50-div-h-sec-2a1-prohibition
+  - PROV-pl-118-50-div-h-sec-2a2-effective-date
+  - PROV-pl-118-50-div-h-sec-2a3-extension
+  - PROV-pl-118-50-div-h-sec-2d2a-ag-enforcement
+loopholes:
+  - LOOP-take-care-clause-enforcement
+decisions:
+  - DEC-2025-01-17-tiktok-v-garland
+legal_status: alleged
+status: contested
+sources:
+  - SRC-govinfo-plaw-118-50
+  - SRC-scotus-24-656-opinion-2025-01-17
+  - SRC-eo-14166-tiktok
+  - SRC-eo-14258-tiktok
+  - SRC-eo-14310-tiktok
+  - SRC-eo-14350-tiktok
+  - SRC-eo-14352-tiktok
+  - SRC-wh-factsheet-2025-09-25-tiktok
+  - SRC-sec-oracle-10k-2025-06-18
+  - SRC-sec-oracle-10q-2026-03-11
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. legal_status is alleged: no court or
+  official body in the sources reviewed has found that the orders violated the Act or the Take Care
+  Clause, and no source reviewed contains such an allegation by a named official; the allegation is
+  the recorder's reading of the Act's text against the orders, and a reviewer must decide whether it
+  should stand. The sec. 2(a)(3) certification point is a gap, not a finding: the five orders do not
+  mention certification, but a certification could have been made separately. Pam Bondi is listed as
+  enabling because the orders are addressed to the Attorney General by title and she is recorded
+  elsewhere as Attorney General; the sources reviewed do not show her acts under the orders, and her
+  tenure dates for 2025 are not stated in them. status is contested because whether the Sept. 25,
+  2025 determination satisfied the Act is unreviewed. No private person is named in this record;
+  companies appear only as the documents describe them. Press coverage was not used.
+verification:
+  status: draft

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-ca9-newsom-2025-06-19-order
+title: Newsom v. Trump, No. 25-3727 (9th Cir. June 19, 2025), Order granting stay pending appeal
+url: https://cdn.ca9.uscourts.gov/datastore/opinions/2025/06/19/25-3727.pdf
+source_type: court_opinion
+publisher: U.S. Court of Appeals for the Ninth Circuit
+published_on: 2025-06-19
+retrieved_on: 2026-11-19
+content_sha256: 8a2b67daae003b28801709bd978a13b08e56a6f3cf184030e167bee4a7654939
+verification:
+  status: cited

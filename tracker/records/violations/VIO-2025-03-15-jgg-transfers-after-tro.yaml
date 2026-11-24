@@ -1,0 +1,72 @@
+kind: Violation
+id: VIO-2025-03-15-jgg-transfers-after-tro
+title: Alien Enemies Act detainees were transferred into Salvadoran custody after a classwide TRO
+  barred their removal
+date_occurred: 2025-03-15
+branch: executive
+category: CAT-court-defiance
+severity: critical
+summary: On March 15, 2025 the D.D.C. issued a classwide TRO barring removal of people the
+  Government was removing under the Alien Enemies Act proclamation. Two planes that had left Texas
+  earlier landed in El Salvador hours later and the passengers were handed to Salvadoran custody.
+  Chief Judge Boasberg found probable cause on April 16, 2025 that the Government willfully violated
+  the TRO. The D.C. Circuit vacated that finding on August 8, 2025 and on April 14, 2026 ordered the
+  criminal-contempt proceedings terminated. The Government says the TRO did not cover the custody
+  transfer. No court currently finds a violation.
+description: "What the TRO said. The written TRO read: \"Government is ENJOINED from removing
+  members of such class (not otherwise subject to removal) pursuant to the Proclamation for 14 days
+  or until further Order of the Court\" (quoted in the D.C. Circuit's 2026 opinion). From the bench
+  the district judge said \"any plane containing these folks that is going to take off or is in the
+  air needs to be returned to the United States.\" The Supreme Court vacated the TRO on April 7,
+  2025 on venue grounds and said nothing about whether it had been violated. What the district court
+  found. \"the Court finds that there is probable cause that Defendants acted contemptuously\" and
+  the Government's actions on March 15 \"demonstrate a willful disregard for its Order\" (April 16,
+  2025). What happened next. August 8, 2025: the D.C. Circuit panel \"grants the government's
+  petition for mandamus and vacates the district court's probable-cause order,\" with Judges Katsas
+  and Rao concurring on different grounds and Judge Pillard dissenting. November 14, 2025: rehearing
+  en banc denied, with three judges dissenting from the denial. After that, the district court
+  sought declarations; the Government \"identified then-Secretary of Homeland Security Kristi Noem
+  as the official responsible for the transfer decision.\" The district court then ordered hearings;
+  April 14, 2026: the D.C. Circuit issued a second writ \"to confine the district court to its
+  lawful jurisdiction and terminate these criminal contempt proceedings,\" over Judge Childs's
+  dissent. Not established. Whether the TRO's text covered the custody transfer was disputed within
+  the D.C. Circuit itself; no court has held anyone in contempt."
+actors:
+  - actor: ACT-kristi-noem
+    role: primary
+defense_claimed: "As stated in the D.C. Circuit's opinion: \"According to the government, the TRO
+  barred only the removal of class members from United States territory, which had already occurred
+  before the TRO was entered.\" As stated in the 2026 opinion, the Government maintained \"that
+  transferring custody of the detainees to El Salvador did not violate the TRO.\" The Government
+  also argued the TRO was legally defective and that criminal contempt of senior officials raises
+  separation-of-powers problems; both are recounted in the D.C. Circuit opinions."
+provisions:
+  - PROV-usc-18-401
+  - PROV-usc-50-21-24
+loopholes:
+  - LOOP-court-order-defiance-cycle
+  - LOOP-injunction-enforcement
+decisions:
+  - DEC-2025-04-07-trump-v-jgg
+  - DEC-2025-04-16-jgg-ddc-probable-cause
+  - DEC-2025-08-08-jgg-dccir-mandamus
+  - DEC-2025-11-14-jgg-dccir-en-banc-denial
+  - DEC-2026-04-14-in-re-trump-dccir-mandamus
+legal_status: contested
+status: contested
+sources:
+  - SRC-ddc-jgg-opinion-2025-04-16
+  - SRC-dccir-25-5124-opinion-2025-08-08
+  - SRC-dccir-25-5124-en-banc-order-2025-11-14
+  - SRC-dccir-25-5452-opinion-2026-04-14
+  - SRC-scotus-24a931-opinion
+notes: legal_status is contested, not found_by_court. Boasberg's probable-cause finding is real but
+  was vacated (Aug. 8, 2025), and Judge Walker's 2026 concurrence calls a vacated order one that
+  "does not exist." Judge Katsas thought the TRO too ambiguous to support criminal contempt; Judge
+  Rao thought the court could not use contempt to force compliance with an order the Supreme Court
+  had vacated. Noem is listed because the 2026 opinion says the Government named her as the
+  decision-maker; no court has found she violated an order. The March 15 minute orders themselves
+  were not fetched; their text is as quoted in the opinions. Draft written 2026-11-19 from fetched,
+  hashed sources only. This record concerns official conduct only and names no private person.
+verification:
+  status: draft

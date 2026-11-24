@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ddc-jgg-opinion-2025-04-16
+title: J.G.G. v. Trump, No. 1:25-cv-00766 (D.D.C. Apr. 16, 2025), Memorandum Opinion (probable cause
+  for criminal contempt), ECF No. 81
+url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00766/pdf/USCOURTS-dcd-1_25-cv-00766-1.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Columbia, via GovInfo
+published_on: 2025-04-16
+retrieved_on: 2026-11-19
+content_sha256: e43e065b62065573d88e9dc362ee347d189efdc8ecab871ed35d630fe36171d7
+verification:
+  status: draft

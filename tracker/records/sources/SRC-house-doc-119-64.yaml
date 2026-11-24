@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-doc-119-64
+title: "H.R. Doc. No. 119-64, presidential War Powers Resolution letter: June 21, 2025 strike on three Iranian nuclear facilities"
+url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc64/html/CDOC-119hdoc64.htm
+source_type: government_publication
+publisher: U.S. Government Publishing Office
+published_on: 2025-06-23
+retrieved_on: 2026-11-19
+content_sha256: ee404933991be670556e73704949f2e6d6cf44e5d2097abd241890c62033115f
+verification:
+  status: cited

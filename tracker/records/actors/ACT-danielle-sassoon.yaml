@@ -1,0 +1,21 @@
+kind: Actor
+id: ACT-danielle-sassoon
+name: Danielle Sassoon
+actor_type: person
+offices:
+  - title: >-
+      U.S. Attorney, Southern District of New York (styled "Acting U.S. Attorney" in the Feb. 13,
+      2025 DOJ letter)
+    body: U.S. Attorney's Office for the Southern District of New York
+    branch: executive
+    end: "2025-02-13"
+sources:
+  - SRC-congress-hhrg-sassoon-resignation-letter-2025-02-12
+  - SRC-courtlistener-nysd-24cr556-bove-letter-2025-02-13
+  - SRC-nysd-24cr556-adams-rule48-opinion-2025-04-02
+notes: >-
+  Refused the Feb. 10, 2025 directive to dismiss the Adams indictment and tendered her resignation on
+  Feb. 13, 2025 (about 1:50 p.m. per the Bove letter). Recorded as the official who resigned rather than
+  comply; she is not accused of anything.
+verification:
+  status: draft

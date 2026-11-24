@@ -1,0 +1,53 @@
+kind: Decision
+id: DEC-2025-11-14-jgg-dccir-en-banc-denial
+court: court_of_appeals
+court_name: U.S. Court of Appeals for the D.C. Circuit
+case_name: J.G.G. v. Trump
+docket_number: 25-5124
+decision_date: 2025-11-14
+docket_type: other
+order_type: other
+reasoning_provided: false
+citation: No. 25-5124, 2025 WL 3198891 (D.C. Cir. Nov. 14, 2025) (per curiam)
+summary: "The full court denied the plaintiffs' petition for rehearing en banc: \"a majority of the
+  judges eligible to participate did not vote in favor of the petition. Upon consideration of the
+  foregoing, it is ORDERED that the petition be denied.\" Statement of Judges Pillard, Wilkins and
+  Garcia respecting the denial: \"Obedience to court orders is vital to the ability of the judiciary
+  to fulfill its constitutionally appointed role. Judicial orders are not suggestions; they are
+  binding commands that the Executive Branch, no less than any other party, must obey.\" Judge
+  Millett dissented from the denial; Judge Pan, joined by Judge Childs, dissented from the denial."
+judges:
+  - ACT-sri-srinivasan
+  - ACT-karen-lecraft-henderson
+  - ACT-patricia-a-millett
+  - ACT-cornelia-t-l-pillard
+  - ACT-robert-l-wilkins
+  - ACT-gregory-g-katsas
+  - ACT-neomi-rao
+  - ACT-justin-r-walker
+  - ACT-j-michelle-childs
+  - ACT-florence-y-pan
+  - ACT-bradley-n-garcia
+dissents:
+  - author: ACT-patricia-a-millett
+    key_quotes:
+      - here, the district court exercise[d] its most fundamental and inherent authority to obtain
+        non-privileged information necessary to police the integrity of proceedings in its own
+        courtroom.
+  - author: ACT-florence-y-pan
+    joined_by:
+      - ACT-j-michelle-childs
+    key_quotes:
+      - We should vacate the erroneous mandamus order to make clear that the district court acted
+        properly when it investigated the government's apparent violation of a court order, and to
+        communicate that we unequivocally reject the government's unsupported claim of judicial
+        overreach.
+sources:
+  - SRC-dccir-25-5124-en-banc-order-2025-11-14
+notes: The order lists the eleven judges in the BEFORE line; the judges field copies it. Judges
+  Millett, Pan and Childs are marked as dissenting from the denial; Pillard, Wilkins and Garcia
+  filed a statement respecting the denial. The order does not state how many judges voted either
+  way. Millett's quoted words are as Judge Pan's statement quotes them ("Statement of Judge Millett
+  at 1"), and also appear in the order's text.
+verification:
+  status: draft

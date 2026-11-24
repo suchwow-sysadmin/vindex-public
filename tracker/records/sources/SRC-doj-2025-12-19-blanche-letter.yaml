@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-doj-2025-12-19-blanche-letter
+title: >-
+  Letter from Deputy Attorney General Todd Blanche to Members of Congress (Dec. 19, 2025) on production under the Epstein Files Transparency Act. Copy hosted by Just Security
+url: https://www.justsecurity.org/wp-content/uploads/2025/12/blanche-letter-deputy-attorney-to-congress-epstein-files-release.pdf
+source_type: government_publication
+publisher: >-
+  U.S. Department of Justice (copy hosted by Just Security)
+published_on: 2025-12-19
+retrieved_on: 2026-11-19
+content_sha256: b9cf5a8f9a33314be1fb26c426f3f53da9f0e93bf992ce62612e6fbd994eb1d7
+verification:
+  status: draft

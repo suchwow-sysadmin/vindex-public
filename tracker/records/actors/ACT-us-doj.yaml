@@ -1,0 +1,10 @@
+kind: Actor
+id: ACT-us-doj
+name: United States Department of Justice
+actor_type: institution
+sources:
+  - SRC-govinfo-plaw-119-38
+notes: >-
+  The Act's sec. 2(a) obligation runs to the Attorney General for records in the possession of the Department, including the FBI and U.S. Attorneys' Offices. Use this record for departmental acts not tied to a named officeholder.
+verification:
+  status: draft

@@ -1,0 +1,22 @@
+kind: Loophole
+id: LOOP-doj-news-media-guidelines-no-enforceable-rights
+title: DOJ news-media guidelines are internal policy that can be rescinded and enforced by no one outside DOJ
+loophole_type: procedural
+origin: omission
+description: 28 C.F.R. § 50.10(i) states the policy 'is not intended to, and does not, create any right or benefit, substantive or procedural, enforceable at law or in equity by any party against the United States.' The April 25, 2025 Attorney General memorandum rescinded the 2021 and 2022 Garland policies by memorandum plus a rule published May 2, 2025. The Privacy Protection Act is the statutory floor, but in the E.D. Va. and D. Minn. matters the courts found the government had not raised it in its warrant applications.
+exploitation_pattern: Subpoenas, grand jury process and search warrants aimed at reporters' records are approved inside DOJ under a policy the Attorney General can rescind at will, with no outside remedy if the approval steps are skipped.
+basis: 28 C.F.R. § 50.10(i); 42 U.S.C. § 2000aa
+provisions:
+  - PROV-cfr-28-50-10
+  - PROV-usc-42-2000aa
+categories:
+  - CAT-weaponized-justice
+first_exploited: 2026-01-14
+fix_difficulty: legislation
+sources:
+  - SRC-ecfr-28-cfr-50-10
+  - SRC-doj-2025-04-25-bondi-news-media-memo
+  - SRC-mnd-26mj205-order-2026-03-06
+notes: first_exploited is the date of the Natanson search, the earliest record in the tracker where the rescinded policy and the PPA both figure. Type, origin and fix_difficulty are the recorder's reading, not stated in any source.
+verification:
+  status: draft

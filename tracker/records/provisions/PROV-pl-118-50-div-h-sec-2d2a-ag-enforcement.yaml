@@ -1,0 +1,20 @@
+kind: Provision
+id: PROV-pl-118-50-div-h-sec-2d2a-ag-enforcement
+title: >-
+  Attorney General investigation and enforcement duty, sec. 2(d)(2)(A)
+provision_type: other
+citation: Pub. L. No. 118-50, div. H, 138 Stat. 955 (2024)
+text_excerpt: >-
+  shall conduct investigations related to potential violations of subsection (a) or (b), and, if
+  such an investigation results in a determination that a violation has occurred, the Attorney
+  General shall pursue enforcement under paragraph (1)
+primary_source: SRC-govinfo-plaw-118-50
+notes: >-
+  Uncodified in the Statutes at Large print (noted at 15 U.S.C. 9901 note); provision_type is other
+  for the same reason as PROV-pl-119-38-epstein-files-transparency-act: the validator's statute
+  renderer handles only U.S.C. citations. Excerpt begins after the sec. 2(d)(2) lead-in and (A)
+  paragraph label: "The Attorney General-- (A)". Sec. 2(d)(1)(A) sets the civil penalty at up to
+  $5,000 times the number of U.S. users who accessed, maintained or updated the application as a
+  result of the violation.
+verification:
+  status: cited

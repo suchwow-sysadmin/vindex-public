@@ -1,0 +1,63 @@
+kind: Violation
+id: VIO-2025-02-10-adams-prosecution-dismissal-directed
+title: >-
+  DOJ's Feb. 10, 2025 directive to dismiss the Eric Adams prosecution, over the U.S. Attorney's refusal, which led to
+  resignations at SDNY and DOJ's Public Integrity Section
+date_occurred: "2025-02-10"
+branch: executive
+category: CAT-weaponized-justice
+subcategory: Dismissal of a case against an official who then aligned with administration policy
+severity: high
+summary: >-
+  On Feb. 10, 2025 the Acting Deputy Attorney General directed the S.D.N.Y. U.S. Attorney to dismiss the indictment of
+  New York City Mayor Eric Adams. She declined and resigned on Feb. 13, along with other prosecutors; DOJ moved to
+  dismiss on Feb. 14. The court called one stated reason "not just thin, but pretextual," said "Everything here smacks
+  of a bargain," and dismissed with prejudice on Apr. 2, 2025.
+description: >-
+  Per Judge Ho: "On February 10, 2025, Acting DAG Bove sent a memorandum ... directing her to dismiss this case 'as
+  soon as is practicable.'" The memo said DOJ "reached this conclusion without assessing the strength of the evidence
+  or the legal theories". Sassoon's Feb. 12 letter to the Attorney General said the memo "directs me to dismiss an
+  indictment returned by a duly constituted grand jury for reasons having nothing to do with the strength of the
+  case". Bove's Feb. 13 letter replied: "First, your resignation is accepted. This decision is based on your choice to
+  continue pursuing a politically motivated prosecution despite an express instruction to dismiss the case." It placed
+  "the AUSAs principally responsible for this case ... on off-duty, administrative leave" pending Attorney General
+  and Office of Professional Responsibility investigations, and transferred the case to Main Justice. The court records AUSA Hagan
+  Scotten's Feb. 14 resignation email and, citing a news article filed as an exhibit, that five Public Integrity Section
+  attorneys resigned on Feb. 13 and that career public integrity prosecutors were told they "had an hour to decide
+  among themselves who would file the motion." The court found "no evidence—zero—that [the SDNY prosecutors] had any
+  improper motives." It granted dismissal because a court's role is to protect the defendant's rights, and chose
+  prejudice to avoid "the unavoidable perception that the Mayor's freedom depends on his ability to carry out the
+  immigration enforcement priorities of the administration".
+actors:
+  - actor: ACT-emil-bove
+    role: primary
+  - actor: ACT-pam-bondi
+    role: enabling
+  - actor: ACT-danielle-sassoon
+    role: enabling
+defense_claimed: >-
+  DOJ's motion (ECF 122) stated that "continuing these proceedings would interfere with" the Mayor's ability to
+  govern, thereby threatening "federal immigration initiatives and policies." The Feb. 10 memo's two grounds, as the court
+  describes them, were that the prosecution created appearances of impropriety (the "weaponization finding," made
+  under Executive Order 14147) and that the "pending prosecution has unduly restricted Mayor Adams' ability to devote
+  full attention and resources to the illegal immigration and violent crime that escalated under the policies of
+  the prior Administration." Bove's Feb. 13 letter: "The weaponization finding in my February 10, 2025 memorandum was
+  made pursuant to a policy set forth by President Trump". The Mayor's counsel denied any quid pro quo.
+legal_status: contested
+status: resolved
+decisions:
+  - DEC-2025-04-02-us-v-adams-sdny-rule48
+sources:
+  - SRC-nysd-24cr556-adams-rule48-opinion-2025-04-02
+  - SRC-courtlistener-nysd-24cr556-bove-letter-2025-02-13
+  - SRC-congress-hhrg-sassoon-resignation-letter-2025-02-12
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. legal_status is contested, not found_by_court: the court
+  granted DOJ's motion, found the stated reasons unsupported and pretextual, and said the facts "smack" of a bargain,
+  but it did not find that the dismissal violated a statute or the Constitution and said "the Court would be overreaching if it
+  attempted to force this prosecution to continue." No provision is linked for that reason. The Mayor's counsel denied any quid
+  pro quo, and the court did not find one as a fact. Bondi is listed as enabling because Sassoon's letter is addressed to her and the
+  Bove letter says the decision was "authorized by the Senate-confirmed Attorney General"; that is Bove's
+  statement. The OPR investigation of the prosecutors mentioned in the Feb. 13 letter: no result was located.
+verification:
+  status: draft

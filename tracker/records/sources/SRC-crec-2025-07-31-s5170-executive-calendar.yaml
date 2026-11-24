@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-crec-2025-07-31-s5170-executive-calendar
+title: "Congressional Record, Senate, July 31, 2025, pp. S5170-S5171, Executive Calendar (en bloc confirmations)"
+url: https://www.govinfo.gov/content/pkg/CREC-2025-07-31/html/CREC-2025-07-31-pt1-PgS5170-2.htm
+source_type: government_publication
+publisher: "Congressional Record Online, U.S. Government Publishing Office (retrieved through a browser)"
+published_on: 2025-07-31
+retrieved_on: 2026-11-19
+content_sha256: cf4c8054f429c81fbdc6aa5077184b91a465964b06ad67ad7564e682a955a4dc
+verification:
+  status: cited

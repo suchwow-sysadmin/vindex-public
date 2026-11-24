@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-edva-26sw54-opinion-2026-02-24
+title: In the Matter of the Search of the Real Property and Premises of Hannah Natanson, No. 1:26-sw-00054 (WBP), Memorandum Opinion and Order, ECF No. 62 (E.D. Va. Feb. 24, 2026)
+url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.588772/gov.uscourts.vaed.588772.62.0.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the Eastern District of Virginia (via CourtListener RECAP)
+published_on: 2026-02-24
+retrieved_on: 2026-11-19
+content_sha256: c822cd6dc9728095b88a7561670122a030881db05320c24430d6e344d6b9f6e6
+verification:
+  status: cited

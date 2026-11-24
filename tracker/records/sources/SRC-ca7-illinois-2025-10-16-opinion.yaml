@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ca7-illinois-2025-10-16-opinion
+title: Illinois v. Trump, No. 25-2798 (7th Cir. Oct. 16, 2025), Opinion (per curiam) on motion for
+  stay pending appeal
+url: https://www.govinfo.gov/content/pkg/USCOURTS-ca7-25-02798/pdf/USCOURTS-ca7-25-02798-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-10-16
+retrieved_on: 2026-11-19
+content_sha256: 7cb633fa79a8170e94218ae6db5a6265185f27dcc03aecea4d2dd0e9e0c2ae01
+verification:
+  status: cited

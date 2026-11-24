@@ -1,0 +1,15 @@
+kind: Decision
+id: DEC-test-district-ruling
+court: district_court
+court_name: United States District Court for the District of Example
+case_name: Example v. Sample III
+docket_number: 1:25-cv-00001
+decision_date: 2026-01-03
+docket_type: preliminary_injunction
+order_type: injunction
+reasoning_provided: true
+citation: "Example v. Sample III, No. 1:25-cv-00001 (D. Ex. Jan. 3, 2026)"
+judges: [ACT-test-justice]
+parties: [ACT-test-office]
+sources: [SRC-test-order]
+verification: { status: draft }

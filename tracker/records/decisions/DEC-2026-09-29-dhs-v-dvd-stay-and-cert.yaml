@@ -1,0 +1,49 @@
+kind: Decision
+id: DEC-2026-09-29-dhs-v-dvd-stay-and-cert
+case_name: Department of Homeland Security v. D.V.D.
+docket_number: 26-426
+decision_date: 2026-09-29
+docket_type: shadow
+order_type: stay
+reasoning_provided: false
+citation: No. 26-426 (U.S. Sept. 29, 2026) (companion No. 26A406)
+summary: "Docket text of the order: \"Application (26A406) for stay presented to Justice Jackson and
+  by her referred to the Court is granted. The February 25, 2026 order and judgment of the United
+  States District Court for the District of Massachusetts, case No. 1:25-cv-10676, are stayed. The
+  application is also treated as a petition for a writ of certiorari, and the petition is granted
+  (case No. 26-426).\" The Court directed briefing on whether the district court had jurisdiction,
+  whether it could enter classwide declaratory relief and APA vacatur under 8 U.S.C. § 1252(f)(1),
+  and \"Whether the Government's Guidance on third-country removals is unlawful under 8 U. S. C.
+  §1231(b), the Due Process Clause, or FARRA/CAT and its implementing regulations.\" Argument was
+  set for December 9, 2026."
+votes:
+  - justice: ACT-john-g-roberts
+    vote: not_recorded
+  - justice: ACT-clarence-thomas
+    vote: not_recorded
+  - justice: ACT-samuel-a-alito
+    vote: not_recorded
+  - justice: ACT-sonia-sotomayor
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-elena-kagan
+    vote: dissent
+    noted_dissent: true
+  - justice: ACT-neil-m-gorsuch
+    vote: not_recorded
+  - justice: ACT-brett-m-kavanaugh
+    vote: not_recorded
+  - justice: ACT-amy-coney-barrett
+    vote: not_recorded
+  - justice: ACT-ketanji-brown-jackson
+    vote: dissent
+    noted_dissent: true
+sources:
+  - SRC-scotus-docket-26-426
+notes: 'Vote as the docket states it: "Justice Sotomayor, Justice Kagan, and Justice Jackson would
+  deny the application for stay." The other six are not_recorded. The text is from the docket entry;
+  no separate order PDF was fetched. The stay "shall terminate upon the sending down of the judgment
+  of this Court." This stay suspends the February 25, 2026 judgment that the First Circuit largely
+  affirmed on September 18, 2026.'
+verification:
+  status: draft

@@ -1,0 +1,21 @@
+kind: Provision
+id: PROV-pl-118-50-div-h-sec-2a3-extension
+title: >-
+  One-time 90-day extension on presidential certification, sec. 2(a)(3)
+provision_type: other
+citation: Pub. L. No. 118-50, div. H, 138 Stat. 955 (2024)
+text_excerpt: >-
+  the President may grant a 1-time extension of not more than 90 days with respect to the date on
+  which this subsection would otherwise apply to such application pursuant to paragraph (2), if the
+  President certifies to Congress that
+primary_source: SRC-govinfo-plaw-118-50
+notes: >-
+  Uncodified in the Statutes at Large print (noted at 15 U.S.C. 9901 note); provision_type is other
+  for the same reason as PROV-pl-119-38-epstein-files-transparency-act: the validator's statute
+  renderer handles only U.S.C. citations. The certification has three limbs, (A) a path to executing
+  a qualified divestiture has been identified, (B) evidence of significant progress toward it has
+  been produced, and (C) binding legal agreements are in place to enable it during the extension.
+  This is the only delay mechanism in the Act's text. Whether any certification was made is not
+  established by the sources reviewed.
+verification:
+  status: cited

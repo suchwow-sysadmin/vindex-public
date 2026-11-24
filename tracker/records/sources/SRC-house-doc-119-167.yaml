@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-house-doc-119-167
+title: "H.R. Doc. No. 119-167, presidential War Powers Resolution letter: June 26 and June 28, 2026 strikes in Iran (letter dated June 29, 2026)"
+url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc167/html/CDOC-119hdoc167.htm
+source_type: government_publication
+publisher: U.S. Government Publishing Office
+published_on: 2026-06-29
+retrieved_on: 2026-11-19
+content_sha256: 7d1dd8b4fab68456dff599aa6958cb119d0aee9260f862a95f82839c837dab3f
+verification:
+  status: cited

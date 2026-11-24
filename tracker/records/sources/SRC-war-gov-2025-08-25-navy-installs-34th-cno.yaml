@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-war-gov-2025-08-25-navy-installs-34th-cno
+title: "Navy Installs 34th Chief of Naval Operations (Navy Public Affairs, Aug. 25, 2025)"
+url: https://www.war.gov/News/News-Stories/Article/Article/4285053/navy-installs-34th-chief-of-naval-operations/
+source_type: government_publication
+publisher: "U.S. Department of War, Navy Public Affairs (retrieved through a browser)"
+published_on: 2025-08-25
+retrieved_on: 2026-11-19
+content_sha256: c90b9692f2e6b5da04d2109c83e7bacef74336c2df03ca7e41f17d4bbb077b61
+verification:
+  status: cited

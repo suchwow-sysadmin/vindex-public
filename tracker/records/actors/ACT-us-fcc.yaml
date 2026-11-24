@@ -1,0 +1,11 @@
+kind: Actor
+id: ACT-us-fcc
+name: Federal Communications Commission
+actor_type: institution
+sources:
+  - SRC-fcc-25-43-paramount-skydance-order
+notes: >-
+  Use this record for Commission acts not tied to a named commissioner, such as FCC 25-43 (MB Docket
+  No. 24-275), adopted and released July 24, 2025.
+verification:
+  status: draft

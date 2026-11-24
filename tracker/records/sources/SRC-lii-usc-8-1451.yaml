@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-8-1451
+title: 8 U.S.C. § 1451, Revocation of naturalization
+url: https://www.law.cornell.edu/uscode/text/8/1451
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: 2026-11-20
+content_sha256: 5ed7ab6a0a00f6da22e37ac21cecca3b36e9e4160c58660fb0c44930d58b68b9
+verification:
+  status: cited

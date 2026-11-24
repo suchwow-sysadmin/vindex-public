@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-robert-f-kennedy-jr
+name: Robert F. Kennedy, Jr.
+actor_type: person
+offices:
+  - title: Secretary of Health and Human Services
+    body: United States Department of Health and Human Services
+    branch: executive
+sources:
+  - SRC-whitehouse-cabinet
+notes: start date not stated on SRC-whitehouse-cabinet
+verification:
+  status: draft

@@ -1,0 +1,28 @@
+kind: Payment
+id: PAY-2021-06-saudi-pif-commitment-to-affinity
+payer: ACT-saudi-public-investment-fund
+payee: ACT-affinity-partners
+amount: 2000000000
+currency: USD
+amount_note: Capital committed to funds Affinity manages, not a payment to Affinity itself. The fee
+  Affinity earns on it is 1.25 percent a year (see PAY-2021-2024-saudi-pif-fees-to-affinity).
+period_start: 2021-06-01
+period_end: 2026-08-31
+purpose: Commitment of capital to Affinity-managed private funds for the five-year investment period
+basis: official_disclosure
+sources:
+  - SRC-wyden-2024-09-24-affinity-letter
+  - SRC-garcia-wyden-2026-03-19-affinity-letter
+notes: "Precedes the second term and Kushner holds no established federal office (see
+  ACT-affinity-partners). Month precision only: the letter says 'from June 2021 through August
+  2026'; the first and last days are placeholders. Basis: the Senate Finance chairman's letter says
+  'On July 24, 2024, Affinity provided a briefing to Finance Committee Staff' and that 'Affinity
+  indicated that the Saudi government's Public Investment Fund ... is paying your company ... a 1.25
+  percent fee on the $2 billion in funds committed to Affinity from June 2021 through August 2026.'
+  That is the company's own disclosure to a committee as relayed in the letter, not an SEC filing.
+  The firm's Form ADV (fetched) reports private-fund data and regulatory assets under management but
+  does not name investors, so the SEC filing does not itself show the PIF commitment; the 2026
+  Garcia/Wyden letter cites Form ADV for the foreign-source totals, which was not checked line by
+  line."
+verification:
+  status: draft

@@ -1,0 +1,29 @@
+kind: Loophole
+id: LOOP-interim-us-attorney-appointments
+title: Interim U.S. Attorney Appointments
+loophole_type: statutory
+origin: interpretation
+basis: 28 U.S.C. § 546
+exploitation_pattern: >-
+  The Attorney General installs an interim U.S. Attorney after the 120-day interim period has run out, or
+  re-appoints the same person to restart it, so a prosecutor never confirmed by the Senate or chosen by
+  the district court brings cases. Held unlawful in the Eastern District of Virginia, where the dismissed
+  indictments of James Comey and Letitia James were brought by an interim U.S. Attorney whose appointment
+  "violated 28 U.S.C. § 546 and the Appointments Clause" (DEC-2025-11-24-us-v-comey-edva-dismissal,
+  DEC-2025-11-24-us-v-james-edva-dismissal). The related Vacancies Act workarounds are recorded under
+  LOOP-fvra-acting-officials.
+provisions:
+  - PROV-usc-28-546
+  - PROV-const-art2-s2-c2
+categories:
+  - CAT-weaponized-justice
+first_exploited: 2025-09-22
+fix_difficulty: legislation
+remediations:
+  - REM-acting-officials-accountability
+sources:
+  - SRC-courtlistener-vaed-25cr272-comey-opinion-2025-11-24
+  - SRC-courtlistener-vaed-25cr122-james-opinion-2025-11-24
+verification:
+  status: draft
+  notes: Created 2026-11-19. Type, origin and fix difficulty are VINDEX's reading. The government has appealed (4th Cir. No. 25-4674); no decision is in the sources reviewed.

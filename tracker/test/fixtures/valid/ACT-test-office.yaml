@@ -1,0 +1,5 @@
+kind: Actor
+id: ACT-test-office
+name: Office of the Fictional Executive
+actor_type: institution
+verification: { status: draft }

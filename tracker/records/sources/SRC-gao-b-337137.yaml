@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337137
+title: 'GAO B-337137, U.S. Department of Transportation, Federal Highway Administration—Application of the Impoundment Control Act to Memorandum Suspending Approval of State Electric Vehicle Infrastructure Deployment Plans (decision of 2025-05-22)'
+url: https://www.gao.gov/assets/880/877916.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-05-22
+retrieved_on: 2026-11-19
+content_sha256: 2e564667b9920a5eebf6ae43fc39770f4c76fbfa9c4384ffa5c72a67e49ce97d
+verification:
+  status: cited

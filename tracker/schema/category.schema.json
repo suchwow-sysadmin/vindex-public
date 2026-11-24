@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://vindex.local/schema/Category", "type": "object", "additionalProperties": false,
+  "required": ["kind", "id", "title", "focus", "verification"],
+  "properties": {
+    "kind": { "const": "Category" },
+    "id": { "$ref": "common#/$defs/catId" },
+    "title": { "$ref": "common#/$defs/text" },
+    "focus": { "$ref": "common#/$defs/text" },
+    "description": { "type": "string" },
+    "verification": { "$ref": "common#/$defs/verification" }
+  }
+}

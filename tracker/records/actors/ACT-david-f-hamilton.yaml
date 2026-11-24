@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-david-f-hamilton
+name: David F. Hamilton
+actor_type: person
+offices:
+  - title: United States Circuit Judge
+    body: United States Court of Appeals for the Seventh Circuit
+    branch: judicial
+sources:
+  - SRC-ca7-illinois-2025-10-16-opinion
+notes: Named as a judge in the opinion cited. Listed as a judge on decision records only.
+verification:
+  status: draft

@@ -1,0 +1,12 @@
+kind: Actor
+id: ACT-trump-organization
+name: The Trump Organization (Trump-owned businesses)
+actor_type: company
+sources:
+  - SRC-oversight-dems-2024-01-04-white-house-for-sale
+  - SRC-sfrc-minority-2026-10-whose-interests
+notes: Umbrella for the Trump-owned hotels, towers and licensing entities named in the sources. The
+  Oversight Democratic staff report says President Trump kept ownership of his businesses and merely
+  pledged no new foreign deals. This record carries no ownership finding of its own.
+verification:
+  status: draft

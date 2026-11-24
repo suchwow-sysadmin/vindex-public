@@ -1,0 +1,7 @@
+kind: Actor
+id: ACT-test-justice
+name: Justice Placeholder
+actor_type: person
+offices:
+  - { title: Associate Justice, body: Fictional Court, branch: judicial, start: 2001-01-01 }
+verification: { status: draft }

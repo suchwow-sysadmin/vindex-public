@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-fed-2026-01-11-powell-statement
+title: >-
+  Statement from Federal Reserve Chair Jerome H. Powell (Jan. 11, 2026)
+url: https://www.federalreserve.gov/newsevents/speech/powell20260111a.htm
+source_type: government_publication
+publisher: Board of Governors of the Federal Reserve System
+published_on: "2026-01-11"
+retrieved_on: "2026-11-19"
+content_sha256: 19458441b255de273054a770147d1734ca937975911904d923d2aabc762cbe30
+verification:
+  status: cited

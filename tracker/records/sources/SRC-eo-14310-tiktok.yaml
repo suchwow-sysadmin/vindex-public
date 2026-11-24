@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-eo-14310-tiktok
+title: >-
+  Executive Order 14310 of 2025-06-19: Further Extending the TikTok Enforcement Delay (90 Fed. Reg.
+  26913)
+url: https://www.federalregister.gov/documents/full_text/text/2025/06/24/2025-11682.txt
+source_type: primary_law
+publisher: >-
+  Office of the Federal Register
+published_on: 2025-06-24
+retrieved_on: 2026-11-19
+content_sha256: 6309be8fc935827d00d6c90aa01a46469b99c09b3c4522cbc3d78a9b1528d2b8
+verification:
+  status: draft

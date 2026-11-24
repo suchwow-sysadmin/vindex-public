@@ -1,0 +1,44 @@
+kind: Violation
+id: VIO-2025-01-21-nih-grant-funds-withheld
+title: NIH withheld research grant funds from obligation and expenditure in 2025, which GAO found violated the Impoundment Control Act
+date_occurred: 2025-01-21
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  Following executive orders and a January 21, 2025 HHS memorandum halting grant-review
+  meeting notices, NIH reduced new awards and terminated over 1,800 grants between February
+  and June 2025. GAO concluded HHS violated the ICA when it withheld NIH funds from obligation
+  and expenditure.
+description: >-
+  GAO conclusion (B-337203, 2025-08-05): "As explained below, we conclude that HHS violated
+  the ICA when it withheld funds from obligation and expenditure." GAO said it would update
+  the decision if a court made relevant findings of fact.
+actors:
+  - actor: ACT-robert-f-kennedy-jr
+    role: primary
+defense_claimed: >-
+  In its response to GAO, HHS “stated that there was a previous pause on Federal Register
+  notice submissions announcing NIH study section and advisory council meetings, but that the
+  pause has since been lifted” and that NIH had “moved rapidly to reschedule and hold meetings
+  impacted by the short pause.” GAO found HHS’s response did not include current obligation
+  information and “showed no sufficient justification for the pause.” In litigation HHS took
+  the position that it was authorized to terminate the grants.
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+legal_status: found_by_official_body
+finding_source: SRC-gao-b-337203
+status: contested
+sources:
+  - SRC-gao-b-337203
+notes: >-
+  Draft written 2026-11-19 from the fetched, hashed GAO decision. GAO's finding is an
+  official-body finding, not a court ruling; the GAO decision itself says the burden to
+  justify withholdings rests with the executive branch where it so states. Department heads
+  are linked as the officials responsible for the department; GAO attributes the act to the
+  agency and does not name the individual. The date is that of the HHS memorandum; GAO
+  describes a course of conduct from January 20, 2025.
+verification:
+  status: draft

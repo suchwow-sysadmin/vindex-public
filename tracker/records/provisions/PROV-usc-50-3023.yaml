@@ -1,0 +1,15 @@
+kind: Provision
+id: PROV-usc-50-3023
+title: Director of National Intelligence (appointment standard)
+provision_type: statute
+citation: 50 U.S.C. § 3023
+bluebook:
+  title: 50
+  code: U.S.C.
+  sections: "3023"
+text_excerpt: Any individual nominated for appointment as Director of National Intelligence shall
+  have extensive national security expertise.
+primary_source: SRC-ousc-50-3023
+notes: Subsection (a)(1).
+verification:
+  status: cited

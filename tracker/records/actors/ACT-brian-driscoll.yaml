@@ -1,0 +1,17 @@
+kind: Actor
+id: ACT-brian-driscoll
+name: Brian Driscoll
+actor_type: person
+offices:
+  - title: Acting Director, Federal Bureau of Investigation (as described by the Senate Judiciary Democrats' Feb. 3-4, 2025 letters and the Driscoll complaint)
+    body: Federal Bureau of Investigation
+    branch: executive
+sources:
+  - SRC-senate-judiciary-durbin-letter-2025-02-04
+  - SRC-courtlistener-ddc-25cv3109-driscoll-complaint-2025-09-10
+notes: >-
+  Named in the Jan. 31, 2025 Bove memo's addressee line per the complaint (Driscoll v. Patel, plaintiff). Dates of
+  service not stated in a primary DOJ record reviewed. He is a plaintiff alleging unlawful removal; VINDEX
+  records him as an official, not as accused.
+verification:
+  status: draft

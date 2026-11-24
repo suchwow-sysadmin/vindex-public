@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-eo-14210
+title: 'Executive Order 14210 of 2025-02-11: Implementing the President''s "Department of Government Efficiency" Workforce Optimization Initiative'
+url: https://www.federalregister.gov/documents/full_text/text/2025/02/14/2025-02762.txt
+source_type: primary_law
+publisher: Office of the Federal Register
+published_on: 2025-02-14
+retrieved_on: 2026-11-19
+content_sha256: 331407e209e02a73255826709627769e8e32a4ef36944193ae2c0d7e1922e62e
+verification:
+  status: cited

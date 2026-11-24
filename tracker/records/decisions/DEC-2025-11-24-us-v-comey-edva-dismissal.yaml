@@ -1,0 +1,33 @@
+kind: Decision
+id: DEC-2025-11-24-us-v-comey-edva-dismissal
+court: district_court
+court_name: >-
+  United States District Court for the Eastern District of Virginia (Senior Judge Currie, of the
+  District of South Carolina, sitting by designation)
+case_name: United States v. Comey
+docket_number: 1:25-cr-00272
+decision_date: "2025-11-24"
+docket_type: other
+order_type: dismissal
+reasoning_provided: true
+citation: >-
+  United States v. Comey, No. 1:25-cr-00272-MSN-WEF, ECF 213 (E.D. Va. Nov. 24, 2025) (opinion and order granting motion to dismiss indictment)
+summary: >-
+  "The appointment of Ms. Halligan as Interim U.S. Attorney violated 28 U.S.C. § 546 and the
+  Appointments Clause of the U.S. Constitution." The court set aside all actions flowing from the
+  appointment, including the indictment, and dismissed it "without prejudice."
+judges:
+  - ACT-cameron-mcgowan-currie
+sources:
+  - SRC-courtlistener-vaed-25cr272-comey-opinion-2025-11-24
+notes: >-
+  The ordering paragraphs also hold: "The Attorney General's attempts to ratify Ms. Halligan's actions were
+  ineffective and are hereby set aside." and "The power to appoint an interim U.S. Attorney for the Eastern
+  District of Virginia pursuant to 28 U.S.C. § 546 during the current vacancy lies with the district court until
+  a U.S. Attorney is nominated by the President and confirmed by the Senate under 28 U.S.C. § 541." The opinion
+  states "The FVRA is not at issue in this case." Comey's separate motions for vindictive and selective
+  prosecution were pending and were not decided in this order. The government appealed on Dec. 19, 2025
+  (4th Cir. No. 25-4674; argued Sept. 15, 2026 per the CourtListener docket listing); no appellate decision was
+  located. Subsequent history is a gap.
+verification:
+  status: draft

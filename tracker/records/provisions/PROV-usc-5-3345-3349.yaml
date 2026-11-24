@@ -1,0 +1,21 @@
+kind: Provision
+id: PROV-usc-5-3345-3349
+title: Federal Vacancies Reform Act of 1998
+provision_type: statute
+citation: 5 U.S.C. §§ 3345–3349d
+bluebook:
+  title: 5
+  code: U.S.C.
+  sections: "3345"
+  sections_to: "3349d"
+text_excerpt: shall perform the functions and duties of the office temporarily in an acting capacity
+primary_source: SRC-lii-usc-5-3345
+notes: Id kept from the original range (§§ 3345-3349) because other records reference it. Range
+  set to the 1998 Act itself (§§ 3345-3349d), matching the title. Checked after checking the LII subchapter III page, whose section list is § 3345 to § 3349e
+  (3349a Presidential inaugural transitions, 3349b Holdover provisions, 3349c Exclusion of certain
+  officers, 3349d Notification of intent to nominate during certain recesses or adjournments, 3349e
+  Presidential explanation of failure to nominate an inspector general). The 1998 Act itself ends
+  at § 3349d; § 3349e was added later by Pub. L. 117-263, div. E, title LII, § 5221(a), Dec. 23,
+  2022. The excerpt is from § 3345(a).
+verification:
+  status: cited

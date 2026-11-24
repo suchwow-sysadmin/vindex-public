@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-gettrumpmemes-issuer-page
+title: "Official  issuer site (allocation and ownership statement)"
+url: https://www.gettrumpmemes.com/
+source_type: other
+publisher: Fight Fight Fight LLC (issuer)
+retrieved_on: 2026-11-18
+content_sha256: f35f119dc46ee94ea66ac46b21803f7dc26bd53502a10fd9d414df2ff0bf7eaa
+verification:
+  status: cited

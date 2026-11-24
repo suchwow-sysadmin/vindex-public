@@ -1,0 +1,17 @@
+kind: Actor
+id: ACT-jeanine-pirro
+name: Jeanine Pirro
+actor_type: person
+offices:
+  - title: United States Attorney
+    body: United States Attorney's Office for the District of Columbia
+    branch: executive
+sources:
+  - SRC-courtlistener-dcd-26-mc-12-opinion-2026-03-11
+  - SRC-courtlistener-dcd-26-mc-12-opinion-2026-06-11
+notes: >-
+  Office as stated in the cited opinions ("U.S. Attorney Jeanine Pirro", "the D.C. U.S. Attorney's
+  Office"). Start date not stated there. The opinions quote her statements closing the Powell
+  investigation on April 24, 2026.
+verification:
+  status: draft

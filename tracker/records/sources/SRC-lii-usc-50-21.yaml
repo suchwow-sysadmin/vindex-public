@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-50-21
+title: 50 U.S.C. § 21, Restraint, regulation, and removal (Alien Enemies Act)
+url: https://www.law.cornell.edu/uscode/text/50/21
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: 2026-11-20
+content_sha256: 7adca82258aa2b6b75ff025f95db644f0e95ca19770f0456b544b43814a830f5
+verification:
+  status: cited

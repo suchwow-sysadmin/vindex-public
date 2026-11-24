@@ -1,0 +1,27 @@
+kind: Decision
+id: DEC-2025-06-19-newsom-v-trump-ca9-stay
+court: court_of_appeals
+court_name: United States Court of Appeals for the Ninth Circuit
+case_name: Newsom v. Trump
+docket_number: 25-3727
+decision_date: 2025-06-19
+docket_type: other
+order_type: stay
+reasoning_provided: true
+citation: Newsom v. Trump, 141 F.4th 1032 (9th Cir. 2025) (per curiam)
+summary: "The panel granted the Government's motion for a stay pending appeal of the district
+  court's TRO. On the merits of the stay: \"Affording appropriate deference to the President's
+  determination, we conclude that he likely acted within his authority in federalizing the National
+  Guard under 10 U.S.C. § 12406(3).\" Limit on the holding: \"nothing in our decision addresses the
+  nature of the activities in which the federalized National Guard may engage.\""
+judges:
+  - ACT-mark-j-bennett
+  - ACT-eric-d-miller
+  - ACT-jennifer-sung
+sources:
+  - SRC-ca9-newsom-2025-06-19-order
+notes: Recorded because it cuts the other way from the later rulings in this series. The Ninth
+  Circuit's Oct. 23, 2026 opinion says that, after Trump v. Illinois, "they have not carried their
+  burden to show that § 12406(3) authorized the Guard's federalization and deployment."
+verification:
+  status: draft

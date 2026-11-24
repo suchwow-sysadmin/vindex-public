@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-govinfo-hr5080-ih
+title: H.R. 5080 (119th Cong.), Department of War Restoration Act of 2025, as introduced
+url: https://www.govinfo.gov/content/pkg/BILLS-119hr5080ih/html/BILLS-119hr5080ih.htm
+source_type: primary_law
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-09-02
+retrieved_on: 2026-11-19
+content_sha256: d313526939e704d7e2021f85e2dbad5c09692726d11b9dc23a85e4b50bfbbcab
+verification:
+  status: cited

@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-24a931-opinion
+title: Trump v. J.G.G., No. 24A931 (U.S. Apr. 7, 2025), per curiam opinion with Kavanaugh
+  concurrence and Sotomayor and Jackson dissents
+url: https://www.supremecourt.gov/opinions/24pdf/24a931_2c83.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: 2025-04-07
+retrieved_on: 2026-11-19
+content_sha256: ec4d2fd19fc1dd3b9b40b7fbc493ecce7be4dc05b570b7c197e4c331abda625f
+verification:
+  status: draft

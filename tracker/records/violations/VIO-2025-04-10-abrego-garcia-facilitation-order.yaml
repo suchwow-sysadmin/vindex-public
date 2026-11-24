@@ -1,0 +1,61 @@
+kind: Violation
+id: VIO-2025-04-10-abrego-garcia-facilitation-order
+title: Dispute over whether the Government complied with the order to facilitate a man's return from
+  El Salvador
+date_occurred: 2025-04-10
+date_discovered: 2025-04-17
+branch: executive
+category: CAT-court-defiance
+severity: high
+summary: After the Supreme Court said on April 10, 2025 that the D. Md. order properly required the
+  Government to "facilitate" Abrego Garcia's release from El Salvador, the Fourth Circuit wrote on
+  April 17 that the Court's decision "does not ... allow the government to do essentially nothing."
+  The D. Md. later wrote that "In the ensuing weeks, Respondents refused to facilitate Abrego
+  Garcia's release or his return." He was returned June 6, 2025 after an indictment. No court in the
+  sources reviewed held that an order was violated or imposed contempt sanctions.
+description: "The order. Supreme Court, Apr. 10, 2025: \"The order properly requires the Government
+  to 'facilitate' Abrego Garcia's release from custody in El Salvador and to ensure that his case is
+  handled as it would have been had he not been improperly sent to El Salvador.\" The Government
+  \"should be prepared to share what it can concerning the steps it has taken and the prospect of
+  further steps.\" Fourth Circuit, Apr. 17: \"'Facilitate' is an active verb. It requires that steps
+  be taken\" and \"'Facilitation' does not permit ... disregard of a court order that the government
+  not so subtly spurns.\" D. Md., Dec. 11, 2025: \"In the ensuing weeks, Respondents refused to
+  facilitate Abrego Garcia's release or his return,\" citing, in a footnote, a White House post
+  stating he \"is NOT coming back.\" The Supreme Court also noted in a different case that \"The
+  Government has represented elsewhere that it is unable to provide for the return of an individual
+  deported in error to a prison in El Salvador.\" Not established: any ruling that the Government
+  violated an order. The D. Md.'s discovery and compliance orders from April 2025 were not fetched."
+actors:
+  - actor: ACT-kristi-noem
+    role: primary
+defense_claimed: "As the Fourth Circuit quotes the Government's stay motion: all it must do is
+  \"remove any domestic barriers to [Abrego Garcia's] return.\" The Supreme Court records that the
+  Government \"has represented elsewhere that it is unable to provide for the return of an
+  individual deported in error to a prison in El Salvador.\" The Government also argued that courts
+  must defer to the Executive on foreign affairs, which the Supreme Court acknowledged by asking for
+  \"due regard for the deference owed to the Executive Branch in the conduct of foreign affairs.\""
+provisions:
+  - PROV-const-amend5-due-process
+  - PROV-usc-18-401
+loopholes:
+  - LOOP-court-order-defiance-cycle
+  - LOOP-injunction-enforcement
+decisions:
+  - DEC-2025-04-10-noem-v-abrego-garcia
+  - DEC-2025-04-17-abrego-garcia-ca4-stay-denial
+  - DEC-2025-12-11-abrego-garcia-ddmd-habeas
+legal_status: contested
+status: resolved
+sources:
+  - SRC-scotus-24a949-opinion
+  - SRC-ca4-abrego-order-2025-04-17
+  - SRC-ddmd-abrego-opinion-2025-12-11
+  - SRC-scotus-24a1007-opinion-2025-05-16
+notes: Listed as contested because the courts' words describe inaction ("refused to facilitate") in
+  background statements while the Government maintains it did what the order required; the sources
+  reviewed contain no contempt or noncompliance ruling. Noem is the named lead defendant; Lyons,
+  Bondi and Rubio were also named defendants in the Fourth Circuit caption and are not listed
+  because no source attributes the inaction to them personally. Draft written 2026-11-19 from
+  fetched, hashed sources only.
+verification:
+  status: draft

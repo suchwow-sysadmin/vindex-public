@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-govinfo-dcd-25cv325-doe-opinion-2025-03-22
+title: John and Jane Does 1-9 v. Department of Justice, No. 25-cv-325 (D.D.C. Mar. 22, 2025), Memorandum Opinion and Order (ECF 38)
+url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00325/pdf/USCOURTS-dcd-1_25-cv-00325-1.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo), U.S. Courts Opinions
+published_on: "2025-03-22"
+retrieved_on: "2026-11-19"
+content_sha256: 48c7a9df16958fac3b6ed8c16feddcf6f1cc1eb149578e303c43affc5ba97e60
+verification:
+  status: cited

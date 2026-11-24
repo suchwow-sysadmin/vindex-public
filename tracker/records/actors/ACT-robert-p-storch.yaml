@@ -1,0 +1,16 @@
+kind: Actor
+id: ACT-robert-p-storch
+name: Robert P. Storch
+actor_type: person
+offices:
+  - title: Inspector General
+    body: Department of Defense
+    branch: executive
+sources:
+  - SRC-govinfo-dcd-25-415-opinion
+notes: >-
+  One of the eight IG plaintiffs (DoD) in Storch v. Hegseth; removed by email on Jan. 24, 2025. See
+  VIO-2025-01-24-inspectors-general-removed-without-notice. Office-holding record only. Nine other
+  IGs the court says were removed the same day are not named in the sources reviewed.
+verification:
+  status: draft

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-gao-b-337366
+title: 'GAO B-337366, Department of Homeland Security—Application of the Impoundment Control Act to Reductions in Force for the Office for Civil Rights and Civil Liberties, the Office of the Immigration Detention Ombudsman, and the Office of the Citizenship and Immigration Services Ombudsman (decision of 2025-07-31)'
+url: https://www.gao.gov/assets/890/880475.pdf
+source_type: government_publication
+publisher: U.S. Government Accountability Office
+published_on: 2025-07-31
+retrieved_on: 2026-11-19
+content_sha256: 8058097f8c067ae1c2faa6d13c924439f44d03fa252d1dcfdbe0e65b7ec62341
+verification:
+  status: cited

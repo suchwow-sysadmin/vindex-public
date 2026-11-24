@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-8-1231
+title: 8 U.S.C. § 1231, Detention and removal of aliens ordered removed
+url: https://www.law.cornell.edu/uscode/text/8/1231
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: 2026-11-20
+content_sha256: fb71d6ac894918b4d22a700eb16ad6021b8d11e8f03ea5976e068a2b2960c7ff
+verification:
+  status: cited

@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-af-bio-slife
+title: "Air Force biography: Gen. James C. Slife (current as of July 2025)"
+url: https://www.af.mil/About-Us/Biographies/Display/Article/4254829/james-c-slife/
+source_type: government_publication
+publisher: "U.S. Air Force (retrieved through a browser)"
+retrieved_on: 2026-11-19
+content_sha256: 72ed8d4f9e4d19f1e6c918acb05dcdba999e41935850daac9e3b8b074918da63
+verification:
+  status: cited

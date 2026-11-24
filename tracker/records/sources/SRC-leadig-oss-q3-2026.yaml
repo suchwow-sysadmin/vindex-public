@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-leadig-oss-q3-2026
+title: Lead Inspector General, Operation Southern Spear, Report to the U.S. Congress, April 1-June
+  30, 2026 (oversight.gov copy)
+url: https://www.oversight.gov/sites/default/files/documents/reports/2026-07/OSS_Q3_Jun2026_Final_508.pdf
+source_type: government_publication
+publisher: Lead Inspector General (DoW OIG, State OIG, USAID OIG) via Oversight.gov
+published_on: 2026-07-28
+retrieved_on: 2026-11-19
+content_sha256: 6577b42a31585cc57b3b017570e9ca9c323ef98acb2dd71944805f28832983fe
+verification:
+  status: cited

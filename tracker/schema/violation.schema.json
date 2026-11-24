@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vindex.local/schema/Violation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "kind",
+    "id",
+    "title",
+    "date_occurred",
+    "branch",
+    "category",
+    "severity",
+    "summary",
+    "legal_status",
+    "status",
+    "sources",
+    "verification"
+  ],
+  "properties": {
+    "kind": {
+      "const": "Violation"
+    },
+    "id": {
+      "$ref": "common#/$defs/vioId"
+    },
+    "title": {
+      "$ref": "common#/$defs/text"
+    },
+    "date_occurred": {
+      "$ref": "common#/$defs/date"
+    },
+    "date_discovered": {
+      "$ref": "common#/$defs/date"
+    },
+    "branch": {
+      "$ref": "common#/$defs/branch"
+    },
+    "category": {
+      "$ref": "common#/$defs/catId"
+    },
+    "subcategory": {
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "summary": {
+      "$ref": "common#/$defs/text"
+    },
+    "description": {
+      "type": "string"
+    },
+    "actors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "actor",
+          "role"
+        ],
+        "properties": {
+          "actor": {
+            "$ref": "common#/$defs/actId"
+          },
+          "role": {
+            "enum": [
+              "primary",
+              "enabling",
+              "target"
+            ]
+          }
+        }
+      }
+    },
+    "defense_claimed": {
+      "type": "string"
+    },
+    "provisions": {
+      "$ref": "common#/$defs/provIds"
+    },
+    "loopholes": {
+      "$ref": "common#/$defs/loopIds"
+    },
+    "decisions": {
+      "$ref": "common#/$defs/decIds"
+    },
+    "remediations": {
+      "$ref": "common#/$defs/remIds"
+    },
+    "payments": {
+      "$ref": "common#/$defs/payIds"
+    },
+    "legal_status": {
+      "enum": [
+        "alleged",
+        "contested",
+        "found_by_official_body",
+        "found_by_court"
+      ],
+      "description": "What any authority has concluded. Separate from verification (has a human checked this record?) and status (is the conduct ongoing?)."
+    },
+    "finding_source": {
+      "description": "The decision or source that made the finding",
+      "anyOf": [
+        {
+          "$ref": "common#/$defs/decId"
+        },
+        {
+          "$ref": "common#/$defs/srcId"
+        }
+      ]
+    },
+    "status": {
+      "enum": [
+        "ongoing",
+        "resolved",
+        "contested",
+        "ignored"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common#/$defs/srcId"
+      },
+      "uniqueItems": true
+    },
+    "notes": {
+      "type": "string"
+    },
+    "verification": {
+      "$ref": "common#/$defs/verification"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "legal_status": {
+            "enum": [
+              "found_by_official_body",
+              "found_by_court"
+            ]
+          }
+        },
+        "required": [
+          "legal_status"
+        ]
+      },
+      "then": {
+        "required": [
+          "finding_source"
+        ]
+      }
+    }
+  ]
+}

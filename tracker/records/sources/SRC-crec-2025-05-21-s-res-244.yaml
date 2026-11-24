@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-crec-2025-05-21-s-res-244
+title: "Congressional Record, May 21, 2025, pp. S3065-S3066: S. Res. 244 (Blumenthal), Qatar
+  aircraft and the Foreign Emoluments Clause"
+url: https://www.govinfo.gov/content/pkg/CREC-2025-05-21/html/CREC-2025-05-21-pt1-PgS3065.htm
+source_type: government_publication
+publisher: U.S. Government Publishing Office
+published_on: 2025-05-21
+retrieved_on: 2026-11-19
+content_sha256: 03be45fbdb3f4d1b8d89f41c321c77ba9a315ee6ec1c074a8fa63209ae22b6cc
+verification:
+  status: cited

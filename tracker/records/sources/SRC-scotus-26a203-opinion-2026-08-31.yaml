@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-scotus-26a203-opinion-2026-08-31
+title: "National Park Service v. National Trust for Historic Preservation in the United States, No. 26A203 (U.S. Aug. 31, 2026), per curiam, with Roberts, C.J., dissenting"
+url: "https://www.supremecourt.gov/opinions/25pdf/26a203_2b8e.pdf"
+source_type: court_opinion
+publisher: "Supreme Court of the United States"
+published_on: 2026-08-31
+retrieved_on: 2026-11-19
+content_sha256: 7075fd3af4344ae90c1d39a949ff0d67deff7b6fbb7452be44b9463353991e0d
+verification:
+  status: cited

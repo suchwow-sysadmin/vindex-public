@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-govinfo-hdoc-119-92
+title: House Document 119-92, Letter Informing Congress of Action Taken Consistent with the War
+  Powers Resolution (President's letter of Sept. 4, 2025)
+url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc92/html/CDOC-119hdoc92.htm
+source_type: government_publication
+publisher: U.S. Government Publishing Office (govinfo)
+published_on: 2025-09-08
+retrieved_on: 2026-11-19
+content_sha256: 06bc1e5e5c0b2f4b9c38f7be957242f20dc2fad98ca09ba1b86cfd7c90d5b59b
+verification:
+  status: cited

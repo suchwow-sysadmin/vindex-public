@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://vindex.local/schema/Remediation", "type": "object", "additionalProperties": false,
+  "required": ["kind", "id", "title", "remediation_type", "description", "loopholes", "status", "verification"],
+  "properties": {
+    "kind": { "const": "Remediation" },
+    "id": { "$ref": "common#/$defs/remId" },
+    "title": { "$ref": "common#/$defs/text" },
+    "remediation_type": { "enum": ["constitutional_amendment", "legislation", "regulation", "procedural_rule"] },
+    "description": { "$ref": "common#/$defs/text" },
+    "proposed_text": { "type": "string" },
+    "loopholes": { "type": "array", "minItems": 1, "items": { "$ref": "common#/$defs/loopId" }, "uniqueItems": true },
+    "political_feasibility": { "enum": ["high", "medium", "low", "requires_supermajority"] },
+    "legal_complexity": { "enum": ["high", "medium", "low"] },
+    "precedent_examples": { "type": "array", "items": { "type": "string" } },
+    "status": { "enum": ["proposed", "drafted", "introduced", "passed", "failed"] },
+    "related_bills": { "type": "array", "items": { "type": "string" } },
+    "sources": { "$ref": "common#/$defs/srcIds" },
+    "verification": { "$ref": "common#/$defs/verification" }
+  }
+}

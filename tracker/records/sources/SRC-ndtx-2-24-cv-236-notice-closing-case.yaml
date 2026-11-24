@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-ndtx-2-24-cv-236-notice-closing-case
+title: >-
+  Notice directing the Clerk to close the case, Trump v. CBS Broadcasting Inc., No. 2:24-cv-236-Z
+  (N.D. Tex.), ECF No. 71 (July 25, 2025)
+url: https://storage.courtlistener.com/recap/gov.uscourts.txnd.396451/gov.uscourts.txnd.396451.71.0.pdf
+source_type: court_filing
+publisher: >-
+  U.S. District Court, N.D. Tex. (copy hosted by CourtListener RECAP)
+published_on: 2025-07-25
+retrieved_on: 2026-11-19
+content_sha256: 9a1d0a41527df7342863242f298e8790b83349a390cf8216c509ca0567fde57d
+verification:
+  status: draft

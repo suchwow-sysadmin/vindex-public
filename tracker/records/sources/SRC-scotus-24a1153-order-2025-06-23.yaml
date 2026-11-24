@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-scotus-24a1153-order-2025-06-23
+title: Department of Homeland Security v. D.V.D., No. 24A1153 (U.S. June 23, 2025), order granting
+  stay, with Sotomayor dissent
+url: https://www.supremecourt.gov/opinions/24pdf/24a1153_l5gm.pdf
+source_type: court_opinion
+publisher: Supreme Court of the United States
+published_on: 2025-06-23
+retrieved_on: 2026-11-19
+content_sha256: 5b7517f9dcbea84e81976fe1fa6dbee1b83cb115e4ad6fb121f570392c342473
+verification:
+  status: draft

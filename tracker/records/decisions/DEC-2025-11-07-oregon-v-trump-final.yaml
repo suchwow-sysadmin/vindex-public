@@ -1,0 +1,29 @@
+kind: Decision
+id: DEC-2025-11-07-oregon-v-trump-final
+court: district_court
+court_name: United States District Court for the District of Oregon
+case_name: State of Oregon v. Trump
+docket_number: 3:25-cv-01756-IM
+decision_date: 2025-11-07
+docket_type: final_judgment
+order_type: injunction
+reasoning_provided: true
+citation: Oregon v. Trump, No. 3:25-cv-01756-IM, ECF 146 (D. Or. Nov. 7, 2025) (findings of fact and
+  conclusions of law; permanent injunction)
+summary: "After trial, the court \"concludes that Plaintiffs have demonstrated that Defendants
+  violated 10 U.S.C. § 12406 and the Tenth Amendment and satisfy the requirements for a permanent
+  injunction.\" On the merits: \"even giving great deference to the President's determination, the
+  President did not have a lawful basis to federalize the National Guard under 10 U.S.C. § 12406.\"
+  Limit stated by the court: \"today this Court does not rule that the President can never deploy
+  the National Guard to Oregon, or to any other location, if conditions on the ground justify the
+  Guard's intervention.\""
+judges:
+  - ACT-karin-j-immergut
+sources:
+  - SRC-dor-oregon-2025-11-07-findings
+notes: 'Footnote 24: the injunction applies only against Defendants Hegseth, the Department of
+  Defense, Noem and the Department of Homeland Security, not President Trump. The judgment stays in
+  part the injunction on federalization (14 days) while the deployment bar is "IN FULL FORCE AND
+  EFFECT."'
+verification:
+  status: draft

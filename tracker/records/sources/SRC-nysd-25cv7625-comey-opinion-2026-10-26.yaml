@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-nysd-25cv7625-comey-opinion-2026-10-26
+title: Comey v. U.S. Department of Justice, No. 25-CV-7625 (S.D.N.Y. Oct. 26, 2026), Opinion and Order (ECF 96)
+url: https://nysd.uscourts.gov/sites/default/files/2026-10/25cv7625%20%5B96%5D%20Opinion%2010.26.2026.pdf
+source_type: court_opinion
+publisher: U.S. District Court, S.D.N.Y.
+published_on: "2026-10-26"
+retrieved_on: "2026-11-19"
+content_sha256: 8a4ffd994e51bb00f9ebc397a929d2e5a076694664b38ea2e4a315ce6639f2cb
+verification:
+  status: cited

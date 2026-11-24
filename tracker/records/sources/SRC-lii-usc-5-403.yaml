@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-lii-usc-5-403
+title: >-
+  5 U.S.C. 403 (Inspector General Act, appointment and removal), as shown on LII
+url: https://www.law.cornell.edu/uscode/text/5/403
+source_type: primary_law
+publisher: Legal Information Institute, Cornell Law School
+retrieved_on: "2026-11-19"
+content_sha256: 866c9f96c19541f57b1dcbb455fef030cd01f27876f94475c7f01d18b2511ed5
+verification:
+  status: cited

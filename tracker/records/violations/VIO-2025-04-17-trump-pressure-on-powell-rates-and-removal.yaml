@@ -1,0 +1,89 @@
+kind: Violation
+id: VIO-2025-04-17-trump-pressure-on-powell-rates-and-removal
+title: >-
+  President Trump repeatedly demanded rate cuts from Fed Chair Powell and called for his termination,
+  resignation or prosecution, from April 2025 through at least September 30, 2026
+date_occurred: "2025-04-17"
+branch: executive
+category: CAT-separation-of-powers
+severity: medium
+summary: >-
+  The President's own Truth Social posts, archived by the American Presidency Project, demand lower
+  interest rates and call for Powell's removal: April 17, 2025, "Powell’s termination cannot come
+  fast enough!"; August 1, 2025, "“Too Late” Powell should resign"; January 13, 2026, "Jerome “Too
+  Late” Powell should cut interest rates, MEANINGFULLY!!!"; September 30, 2026, "“Too Late” Powell
+  should be forced to resign from the Board." No authority has held the statements themselves
+  unlawful. A federal court treated them as evidence of the improper purpose of the grand-jury
+  subpoenas in VIO-2026-01-09-powell-grand-jury-subpoenas, so this record is alleged.
+description: >-
+  Statements as archived. April 17, 2025: "Too Late should have lowered Interest Rates, like the
+  ECB, long ago, but he should certainly lower them now. Powell’s termination cannot come fast
+  enough!" August 1, 2025: "Jerome “Too Late” Powell, a stubborn MORON, must substantially lower
+  interest rates, NOW. IF HE CONTINUES TO REFUSE, THE BOARD SHOULD ASSUME CONTROL, AND DO WHAT
+  EVERYONE KNOWS HAS TO BE DONE!" and, in another post that day, "“Too Late” Powell should resign, just like Adriana Kugler, a Biden Appointee, resigned." August 12, 2025:
+  "I am, though, considering allowing a major lawsuit against Powell to proceed because of the
+  horrible, and grossly incompetent, job he has done in managing the construction of the Fed
+  Buildings." January 13, 2026, two days after Powell disclosed the subpoenas: "If he doesn’t he
+  will just continue to be, “TOO LATE!”" September 30, 2026, after the inspector general's report:
+  "I have asked Attorney General Todd Blanche to study the report, and make a determination as to
+  what to do about a relatively small Building Complex" and "If he doesn’t resign, he should be
+  sued, at the highest level, by the United States Government, for either corruption or
+  incompetence". The inspector general's report that day found "At no point during our evaluation
+  did we find reasonable grounds to believe that a violation of federal criminal law had occurred".
+  The district court, March 11, 2026: "That is one of at least 100 statements that the President or
+  his deputies have made attacking the Chair of the Federal Reserve and pressuring him to lower
+  interest rates." and "the President spent years essentially asking if no one will rid him of this
+  troublesome Fed Chair." Powell's Federal Reserve statement of January 11, 2026 places the
+  subpoenas "in the broader context of the administration's threats and ongoing pressure". Powell
+  is a Governor of the Board, and the statute allows removal of a Governor only for cause (12 U.S.C.
+  242); the Supreme Court has said "Not only the fact of independence but also the
+  appearance of independence is key to the Federal Reserve’s design."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-jerome-h-powell
+    role: target
+defense_claimed: >-
+  The President's stated reason, in his own post of September 30, 2026: "This is Jerome Powell’s
+  fault, and he should be forced to resign, IMMEDIATELY! If he doesn’t resign, he should be sued, at
+  the highest level, by the United States Government, for either corruption or incompetence, both of
+  which are completely unacceptable". From his post of August 12, 2025: "the horrible, and grossly
+  incompetent, job he has done in managing the construction of the Fed Buildings." The Government
+  told the Supreme Court in Trump v. Cook that it does not dispute the Federal Reserve's
+  independence: it "acknowledge[d]" and did "not disput[e]" that point, per Justice Kavanaugh's
+  concurrence quoting the argument transcript.
+provisions:
+  - PROV-usc-12-242
+decisions:
+  - DEC-2026-03-11-in-re-grand-jury-subpoenas-fed-reserve
+  - DEC-2026-06-29-trump-v-cook
+legal_status: alleged
+status: ongoing
+sources:
+  - SRC-ucsb-truth-2025-04-17
+  - SRC-ucsb-truth-2025-08-01
+  - SRC-ucsb-truth-2025-08-12
+  - SRC-ucsb-truth-2026-01-13
+  - SRC-ucsb-truth-2026-09-30
+  - SRC-fed-2026-01-11-powell-statement
+  - SRC-courtlistener-dcd-26-mc-12-opinion-2026-03-11
+  - SRC-oig-2026-fmic-b-016-report
+  - SRC-scotus-25a312-opinion
+  - SRC-lii-usc-12-242
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. The posts are read from The American
+  Presidency Project's day pages (an archive of the President's Truth Social posts, times in Pacific
+  time), not from truthsocial.com or web.archive.org copies; the original post URLs are listed on
+  those pages. The March 11, 2026 opinion cites many more statements (it says at least 100), among
+  them "Powell’s termination cannot come fast enough!" (Apr. 17, 2025, 6:12 AM) and the August 1,
+  2025 posts; those other statements are not fetched here (gap). The record is alleged because the
+  complaint of pressure comes from Powell and the Board in litigation and from Powell's statement;
+  the court found improper purpose in the subpoenas and did not rule on the statements. Powell's
+  chair term ended May 22, 2026 (SRC-fed-bio-powell); by September 30, 2026 the demand was that he
+  resign from the Board. The post of September 30, 2026 says the President asked Attorney General
+  Todd Blanche to study the report; no official record of what followed was fetched (gap). Press
+  reports that DOJ said on October 2, 2026 it would not reopen the probe are not relied on. No
+  statement is recorded as a threat of removal "for cause" under the statute; the April 17, 2025
+  post says "termination". Recorded target: ACT-jerome-h-powell.
+verification:
+  status: draft

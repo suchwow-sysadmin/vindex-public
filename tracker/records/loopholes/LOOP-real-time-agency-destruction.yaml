@@ -1,0 +1,13 @@
+kind: Loophole
+id: LOOP-real-time-agency-destruction
+title: Real-Time Agency Destruction
+loophole_type: procedural
+basis: Discovered in DOGE IT sabotage context
+exploitation_pattern: No injunctive mechanism fast enough to prevent irreversible damage
+categories:
+  - CAT-unelected-authority
+  - CAT-court-defiance
+verification:
+  status: draft
+  notes: Seeded from the original VINDEX planning document. Not yet reviewed. Type and fix_difficulty
+    are my reading of Appendix A, not stated there.

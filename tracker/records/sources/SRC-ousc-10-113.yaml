@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-ousc-10-113
+title: 10 U.S.C. § 113, Secretary of Defense (Office of the Law Revision Counsel)
+url: https://uscode.house.gov/us/usc/119-120/t10/s113/
+source_type: primary_law
+publisher: Office of the Law Revision Counsel, U.S. House of Representatives
+retrieved_on: 2026-11-19
+content_sha256: d16d3ef85298f627fa99ee3ae2dceacec53a192fc0521916b4db090f66d14f27
+verification:
+  status: cited

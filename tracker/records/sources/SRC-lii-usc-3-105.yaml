@@ -1,0 +1,10 @@
+kind: Source
+id: SRC-lii-usc-3-105
+title: "3 U.S.C. § 105 (Legal Information Institute)"
+url: "https://www.law.cornell.edu/uscode/text/3/105"
+source_type: primary_law
+publisher: Cornell Legal Information Institute
+retrieved_on: 2026-11-19
+content_sha256: f23f069c7293a8f0921b2c0bcf00e912068fc4bc9754d27ee8815bf040d91cfc
+verification:
+  status: cited

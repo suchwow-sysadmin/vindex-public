@@ -1,0 +1,14 @@
+kind: Provision
+id: PROV-usc-54-306108
+title: "National Historic Preservation Act section 106: effect of federal undertakings on historic property"
+provision_type: statute
+citation: "54 U.S.C. § 306108"
+bluebook:
+  title: 54
+  code: "U.S.C."
+  sections: "306108"
+text_excerpt: "shall take into account the effect of the undertaking on any historic property"
+primary_source: SRC-lii-usc-54-306108
+notes: "Recorded because the National Trust and the public raised it. NPS and NCPC both state that 54 U.S.C. 307104 makes it inapplicable at the White House and its grounds."
+verification:
+  status: cited

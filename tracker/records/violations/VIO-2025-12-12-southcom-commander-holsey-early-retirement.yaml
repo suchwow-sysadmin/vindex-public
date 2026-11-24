@@ -1,0 +1,57 @@
+kind: Violation
+id: VIO-2025-12-12-southcom-commander-holsey-early-retirement
+title: >-
+  The Southern Command commander, Adm. Holsey, left the post on December 12, 2025 about 13 months
+  into the tour; official releases describe a retirement and give no reason
+date_occurred: "2025-12-12"
+date_discovered: "2025-12-01"
+branch: executive
+category: CAT-separation-of-powers
+severity: low
+summary: >-
+  Adm. Alvin Holsey assumed command of U.S. Southern Command on Nov. 7, 2024 and relinquished it
+  on Dec. 12, 2025 to Air Force Lt. Gen. Evan L. Pettus. SOUTHCOM’s releases of Dec. 1 and Dec.
+  12, 2025 say he "will retire after more than 37 years of service in the U.S. Navy" and give no
+  reason for leaving the post early. Reports that he was pushed out came from press accounts that
+  this record could not fetch (a bot challenge blocked one page) and are not recorded as fact. The
+  official records therefore show a retirement, not a removal, and no legal requirement is raised
+  by them. It is recorded alleged and at low severity so the question stays visible: the sources
+  do not say who decided or why. The records do not show that Senate action followed for the
+  replacement: Pettus is described as a Lt. Gen. and does not appear in the Senate confirmed list.
+description: >-
+  Announcement and date: SOUTHCOM press release, Dec. 1, 2025: "Navy Adm. Alvin Holsey will
+  relinquish duties as commander of U.S. Southern Command (SOUTHCOM) to Air Force Lt. Gen. Evan L.
+  Pettus ... Holsey will retire after more than 37 years of service in the U.S. Navy." News
+  release, Dec. 12, 2025: "Navy Adm. Alvin Holsey relinquished duties as commander of U.S.
+  Southern Command (SOUTHCOM) to Air Force Lt. Gen. Evan L. Pettus during a ceremony at the
+  command’s headquarters today." The Dec. 12 release says "Hosley assumed command of U.S. Southern
+  Command (SOUTHCOM) on November 7, 2024" (the page misspells the name). The date of the first
+  announcement of his retirement (reported as Oct. 16, 2025) comes only from press and was not
+  fetched from an official page. Who decided: not stated in either release. Stated reason: none.
+  Replacement: Pettus, "previously served as SOUTHCOM Military Deputy Commander"; the Dec. 12
+  release says he "assumed command" and the Chairman of the Joint Chiefs presided. No Senate
+  confirmation of Pettus appears in the list retrieved 2026-11-19.
+actors:
+  - actor: ACT-pete-hegseth
+    role: enabling
+  - actor: ACT-alvin-holsey
+    role: target
+defense_claimed: >-
+  None stated in the official records fetched. The Dec. 12, 2025 release quotes Holsey: "To be a
+  trusted partner, we must be credible, present and engaged."
+legal_status: alleged
+status: resolved
+sources:
+  - SRC-southcom-2025-12-01-relinquishment-release
+  - SRC-southcom-2025-12-12-pettus-assumes-command
+  - SRC-senate-noms-confirmed-noncivilian-xml
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources. Departing officer: ACT-alvin-holsey.
+  Replacement: ACT-evan-l-pettus. Hegseth is listed as an enabling actor only because he is the
+  Secretary with authority over the command; no source fetched says he decided. A reviewer may
+  judge this record should be an Actor-office entry only, since no source fetched shows a removal.
+  Gaps: no official page fetched announces the retirement or its date; the news.usni.org page and
+  congress.gov refused (bot challenge) and were not used; no source on any nomination for the
+  SOUTHCOM post.
+verification:
+  status: draft

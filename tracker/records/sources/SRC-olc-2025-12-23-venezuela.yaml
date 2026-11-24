@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-olc-2025-12-23-venezuela
+title: "Office of Legal Counsel memorandum on the Venezuela operation (redacted)"
+url: https://www.justice.gov/olc/media/1423306/dl?inline
+source_type: government_publication
+publisher: U.S. Department of Justice, Office of Legal Counsel
+published_on: 2025-12-23
+retrieved_on: 2026-11-18
+content_sha256: ac112e90a0dc57a246a7e3e94e2182d85c5aa73fdb9439a4b496d483d5d23d3f
+verification:
+  status: cited

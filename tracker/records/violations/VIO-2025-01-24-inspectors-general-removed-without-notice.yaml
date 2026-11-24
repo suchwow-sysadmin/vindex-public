@@ -1,0 +1,93 @@
+kind: Violation
+id: VIO-2025-01-24-inspectors-general-removed-without-notice
+title: >-
+  Inspectors general were removed on January 24, 2025 without the advance notice and reasons the IG
+  Act requires
+date_occurred: "2025-01-24"
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: >-
+  The Inspector General Act requires the President to tell both Houses of Congress the reasons for
+  removing an inspector general at least 30 days before the removal. Judge Reyes wrote: "On January
+  24, 2025, four days into his second term, President Trump fired many IGs. He did not first notify
+  Congress and he did not provide any rationale, much less a substantive one containing detailed and
+  case-specific reasons for the firing." The government concedes the missing notice and defends on
+  Article II grounds. No court has ruled on that constitutional defense; the court called it "a
+  close call" and did not decide it. Whether the removals violated the statute is not contested on
+  the notice point, but no court has entered a merits judgment on it.
+description: >-
+  Statute. The court quotes 5 U.S.C. 403(b)(1)(A): "the President shall communicate in writing the
+  substantive rationale, including detailed and case-specific reasons, for any such removal or
+  transfer to both Houses of Congress" not later than 30 days before the removal. Facts. The court
+  found the facts undisputed: "The parties do not dispute the relevant facts." It records that "the
+  Trump administration fired 17 IGs en masse." and that "Each IG’s termination message came in a
+  two-sentence email from either Director of Presidential Personnel Sergio Gor or Deputy Director of
+  Presidential Personnel Trent Morse." Eight of the removed IGs sued. Court statements. On the
+  likelihood of success the court said: "On the merits, the Court finds it likely—indeed,
+  certain—that Plaintiffs will succeed in arguing that their terminations violate the IGA." and
+  "President Trump violated the IGA. That much is obvious." It then declined to decide the merits:
+  "The Court will not decide the merits of Plaintiffs’ claims and whether they are entitled to legal
+  remedies, such as back pay, at this time." It denied reinstatement because the IGs could not show
+  irreparable harm, in part because "if the IGs were reinstated, the President could lawfully remove
+  them after 30 days by providing the required notice and rationale to Congress."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-sergio-gor
+    role: enabling
+  - actor: ACT-trent-morse
+    role: enabling
+  - actor: ACT-robert-p-storch
+    role: target
+  - actor: ACT-michael-j-missal
+    role: target
+  - actor: ACT-christi-a-grimm
+    role: target
+  - actor: ACT-cardell-k-richardson-sr
+    role: target
+  - actor: ACT-sandra-d-bruce
+    role: target
+  - actor: ACT-phyllis-k-fong
+    role: target
+  - actor: ACT-larry-d-turner
+    role: target
+  - actor: ACT-hannibal-mike-ware
+    role: target
+defense_claimed: >-
+  As described by the court, not from the government's own brief (not fetched): "Defendants counter
+  that the IGA is an unconstitutional intrusion into the President’s removal powers under Article II
+  of the U.S. Constitution." The court also says: "And Defendants concede that “President Trump did
+  not notify Congress 30 days before removing Plaintiffs.”" and that "While Defendants contend sotto
+  voce that the removals complied with the text of § 403(b)" the court "has no difficulty concluding
+  otherwise."
+provisions:
+  - PROV-ig-act-1978
+loopholes:
+  - LOOP-inspector-general-independence
+decisions:
+  - DEC-2025-09-24-storch-v-hegseth-ddc
+legal_status: contested
+status: ongoing
+sources:
+  - SRC-govinfo-dcd-25-415-opinion
+  - SRC-lii-usc-5-403
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. legal_status is contested, not
+  found_by_court, because the court said it would not decide the merits and treated its statements
+  as a likelihood finding in an injunction ruling. The only source on the notice requirement quoted
+  here is the court's own quotation of 5 U.S.C. 403(b)(1)(A) (the 2022 amendment adding "substantive
+  rationale" and "detailed and case-specific reasons"). The LII page SRC-lii-usc-5-403 shows the
+  pre-amendment text ("the reasons for any such removal ... not later than 30 days before the
+  removal or transfer") and says amendments are "Not Shown in Text". The 17-IG count and the eight
+  plaintiffs come from the opinion; the other nine IGs are not named in sources reviewed. Whether
+  the notice was ever sent after Sept. 24, 2025, and what happened in the case after Trump v.
+  Slaughter (June 29, 2026), are gaps. oversight.gov (HTTP 406) and gao.gov (HTTP 403) refused
+  scripted downloads and were not used; no IG or GAO finding is recorded. The removed IGs are
+  recorded as office-holders in ACT-robert-p-storch, ACT-michael-j-missal, ACT-christi-a-grimm,
+  ACT-cardell-k-richardson-sr, ACT-sandra-d-bruce, ACT-phyllis-k-fong, ACT-larry-d-turner and
+  ACT-hannibal-mike-ware; the schema has no field to link them. The agency heads sued in their
+  official capacities are not recorded as actors here because the sources do not say they removed
+  anyone.
+verification:
+  status: draft

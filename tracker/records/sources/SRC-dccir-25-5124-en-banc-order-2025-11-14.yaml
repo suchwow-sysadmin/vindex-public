@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-dccir-25-5124-en-banc-order-2025-11-14
+title: J.G.G. v. Trump, No. 25-5124 (D.C. Cir. Nov. 14, 2025), order denying rehearing en banc, with
+  statements
+url: https://media.cadc.uscourts.gov/orders/docs/2025/11/25-5124LDEN2.FINAL.pdf
+source_type: court_opinion
+publisher: U.S. Court of Appeals for the D.C. Circuit
+published_on: 2025-11-14
+retrieved_on: 2026-11-19
+content_sha256: d9a4996609ef84e6947f95a6c4a7ea7410abf786064305e3edbcfe275b9c4fd8
+verification:
+  status: draft

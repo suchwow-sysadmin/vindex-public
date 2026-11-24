@@ -1,0 +1,27 @@
+kind: Decision
+id: DEC-2026-04-03-in-re-grand-jury-subpoenas-reconsideration
+court: district_court
+court_name: U.S. District Court for the District of Columbia
+case_name: In re Grand Jury Subpoenas & Board of Governors of the Federal Reserve System v. United States
+docket_number: 26-mc-12
+decision_date: "2026-04-03"
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: >-
+  In re Grand Jury Subpoenas, No. 26-mc-12 (JEB) (D.D.C. Apr. 3, 2026) (Boasberg, C.J.)
+  (memorandum opinion and order, ECF 33)
+summary: >-
+  Motion for reconsideration denied: "As its cursory brief neither offers new evidence nor points
+  to any material error, the Court will deny the Motion." On the evidence: "The Government’s
+  fundamental problem is that it has presented no evidence whatsoever of fraud."
+judges:
+  - ACT-james-e-boasberg
+sources:
+  - SRC-courtlistener-dcd-26-mc-12-order-2026-04-03
+notes: >-
+  Follows DEC-2026-03-11-in-re-grand-jury-subpoenas-fed-reserve. The court also wrote: "the Court’s
+  finding of an improper purpose did not rest on this isolated statement of the President’s but on
+  the preceding years of pressure and harassment of which it formed a part."
+verification:
+  status: draft

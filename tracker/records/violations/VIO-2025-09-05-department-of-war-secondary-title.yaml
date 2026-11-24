@@ -1,0 +1,63 @@
+kind: Violation
+id: VIO-2025-09-05-department-of-war-secondary-title
+title: Executive Order 14347 directs use of "Department of War" as a secondary title while 10 U.S.C.
+  § 111 names the Department of Defense; Congress has not enacted a rename in the sources reviewed
+date_occurred: 2025-09-05
+branch: executive
+category: CAT-separation-of-powers
+severity: low
+summary: On September 5, 2025 the President signed Executive Order 14347, which says the Department
+  "should once again be known as the Department of War" and authorizes "Secretary of War" as "this
+  additional secondary title." The statute, 10 U.S.C. § 111(a), says "The Department of Defense is
+  an executive department of the United States." The order itself says "Statutory references to the
+  Department of Defense, Secretary of Defense, and subordinate officers and components shall remain
+  controlling until changed subsequently by the law." No court or official body has found a
+  violation in the sources reviewed; a Member of Congress has said the President had no authority to
+  rename the Department.
+description: "The act. EO 14347, Sec. 1: \"I have therefore determined that this Department should
+  once again be known as the Department of War and the Secretary should be known as the Secretary of
+  War.\" Sec. 2(a): \"The Secretary of Defense is authorized the use of this additional secondary
+  title — the Secretary of War — and may be recognized by that title in official correspondence,
+  public communications, ceremonial contexts, and non-statutory documents within the executive
+  branch.\" Sec. 2(g): within 60 days the Secretary was to recommend \"the actions required to
+  permanently change the name of the Department of Defense to the Department of War,\" including
+  \"the proposed legislative and executive actions necessary to accomplish this renaming.\" The
+  statute: 10 U.S.C. § 111(a) (above). What Congress did: S. 2685 and H.R. 5080, the Department of
+  War Restoration Act of 2025 (\"The Department of Defense is hereby redesignated the Department of
+  War\"), were introduced September 2, 2025 and referred to the Armed Services Committees; no later
+  action appears in the sources fetched. H.R. 8800, the FY2027 NDAA as reported in the House (Rept.
+  119-698), includes Sec. 1091, \"Deeming references to the Department of Defense and Secretary of
+  Defense as references to the Department of War and Secretary of War,\" which would add 10 U.S.C. §
+  103 deeming any reference to the Secretary of Defense or Department of Defense \"to be a reference
+  to the Secretary of War or Department of War, respectively.\" Rep. Larson's June 26, 2026 release
+  says House Armed Services Republicans \"voted to include the name change\" and that he filed an
+  amendment to strike Section 1091. Whether the House passed it, whether the Senate acted, and
+  whether it was enacted are not established here."
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-pete-hegseth
+    role: enabling
+defense_claimed: "The order's own text: it frames the new name as a \"secondary title\" for use in
+  \"non-statutory documents within the executive branch,\" and states that statutory references
+  remain controlling until changed by law (Sec. 2(e)); Sec. 3(a): nothing in the order impairs
+  authority granted by law to a department or its head."
+provisions:
+  - PROV-usc-10-111
+  - PROV-usc-10-113
+legal_status: alleged
+status: contested
+sources:
+  - SRC-eo-14347-fr
+  - SRC-eo-14347-whitehouse
+  - SRC-ousc-10-111
+  - SRC-govinfo-hr5080-ih
+  - SRC-govinfo-s2685-is
+  - SRC-govinfo-hr8800-rh
+  - SRC-larson-2026-06-26-ndaa-amendment
+notes: "Draft written 2026-11-19. Weakest record in the set: the EO disclaims a statutory change, so
+  whether it breaks § 111 is a legal argument, not an established violation; legal_status alleged
+  rests on a Member's press release (Larson), not on any finding. Gaps: congress.gov bill pages
+  (403), the CBO cost estimate (cbo.gov, 403), floor action on H.R. 8800."
+verification:
+  status: draft

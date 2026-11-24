@@ -1,0 +1,14 @@
+kind: Actor
+id: ACT-matthew-j-maddox
+name: Matthew J. Maddox
+actor_type: person
+offices:
+  - title: United States District Judge
+    body: United States District Court for the District of Maryland
+    branch: judicial
+sources:
+  - SRC-govinfo-mdd-25-1628-opinion
+notes: >-
+  Named as the judge in the opinion cited. Listed as a judge on decision records only.
+verification:
+  status: draft

@@ -1,0 +1,5 @@
+kind: Category
+id: CAT-test-category
+title: Test category
+focus: Fictional category used only by the test suite
+verification: { status: draft }

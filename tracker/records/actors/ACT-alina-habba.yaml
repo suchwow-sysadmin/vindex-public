@@ -1,0 +1,26 @@
+kind: Actor
+id: ACT-alina-habba
+name: Alina Habba
+actor_type: person
+offices:
+  - title: >-
+      Interim U.S. Attorney, District of New Jersey (28 U.S.C. 546), sworn in Mar. 28, 2025
+    body: U.S. Attorney's Office for the District of New Jersey
+    branch: executive
+    start: "2025-03-28"
+  - title: >-
+      Claimed Acting U.S. Attorney, District of New Jersey, after the July 24, 2025 designation as
+      First Assistant (held not FVRA-compliant by the Third Circuit); also Special Attorney to the
+      Attorney General
+    body: U.S. Attorney's Office for the District of New Jersey
+    branch: executive
+    start: "2025-07-24"
+sources:
+  - SRC-govinfo-ca3-25-2635-opinion
+  - SRC-govinfo-njd-24-cr-768-opinion
+notes: >-
+  Dates from the Third Circuit opinion (sworn in Mar. 28; July 24, 2025 steps). Whether she still
+  holds any office is not stated in the sources reviewed. Whether the Dec. 1, 2025 Third Circuit
+  ruling was reviewed further is a gap.
+verification:
+  status: draft

@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-bca-2026-02-16-pretti-evans-statement
+title: Statement from BCA Superintendent Drew Evans on Alex Pretti shooting investigation (Feb. 16, 2026)
+url: https://dps.mn.gov/news/bca/statement-bca-superintendent-drew-evans-alex-pretti-shooting-investigation
+source_type: government_publication
+publisher: Minnesota Department of Public Safety, Bureau of Criminal Apprehension
+published_on: 2026-02-16
+retrieved_on: 2026-11-19
+content_sha256: 6e0240dcceb8792505d4173f8acc4f53b1b5b4575044c5f53c3506dd7741035f
+verification:
+  status: draft

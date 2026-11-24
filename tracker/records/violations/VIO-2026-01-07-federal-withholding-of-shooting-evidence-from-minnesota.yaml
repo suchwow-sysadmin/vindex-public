@@ -1,0 +1,37 @@
+kind: Violation
+id: VIO-2026-01-07-federal-withholding-of-shooting-evidence-from-minnesota
+title: DOJ and DHS withheld evidence of the Good, Pretti and a third Minneapolis shooting from Minnesota investigators
+date_occurred: 2026-01-07
+branch: executive
+category: CAT-separation-of-powers
+severity: high
+summary: >-
+  On January 7, 2026, after first agreeing to a joint investigation, the FBI and the U.S. Attorney's Office told the Minnesota BCA there would be no joint investigation and no access to evidence. The BCA says the FBI formally refused on February 13, 2026 to give it any evidence from the Alex Pretti shooting. Minnesota sued DOJ and DHS in D.D.C. on March 24, 2026. On July 13, 2026 Hennepin County said it had received "hard drives of previously withheld evidence." The suit is pending on cross-motions as of October 2026. Whether the withholding was unlawful is contested; no court has ruled on it.
+description: >-
+  The BCA, Jan. 8, 2026: "Later that afternoon, the FBI informed the BCA that the U.S. Attorney's Office had reversed course: the investigation would now be led solely by the FBI, and the BCA would no longer have access to the case materials, scene evidence or investigative interviews necessary to complete a thorough and independent investigation." BCA, Feb. 16, 2026: "The FBI formally notified the Minnesota Bureau of Criminal Apprehension (BCA) on Feb. 13 that it will not provide the BCA with access to any information or evidence that it has collected in the Jan. 24 shooting death of Alex Pretti."
+  The suit. State of Minnesota v. U.S. Department of Justice, No. 1:26-cv-01007 (EGS) (D.D.C., filed Mar. 24, 2026), against DOJ, DHS, the Attorney General and the DHS Secretary. The amended complaint (June 18, 2026, ECF No. 17) alleges, among other things, that "federal immigration officers physically blocked investigators of the Minnesota Bureau of Criminal Apprehension ("BCA") from accessing the scene" of the Pretti shooting (para. 6; allegation). Summary judgment and dismissal motions were cross-briefed in October 2026 (ECF Nos. 25, 27, 30). No ruling on them was found. A related earlier case, No. 26-cv-628 (D. Minn.), produced a TRO on Jan. 24, 2026 that was dissolved Feb. 2, 2026 (DEC-2026-02-02-mnd-26cv628-bca-v-noem-tro-dissolved).
+  Partial release. HCAO, July 13, 2026: the HCAO, BCA and Attorney General's Office "have obtained hard drives of previously withheld evidence." A CBS Minnesota report (Oct. 22, 2026, press, not fetched) says the state's brief claims federal sharing paused again in September; this is secondary only and unverified here.
+actors:
+  - actor: ACT-us-doj
+    role: primary
+  - actor: ACT-us-dhs
+    role: primary
+  - actor: ACT-fbi
+    role: primary
+defense_claimed: >-
+  Defendants' reply (ECF No. 30, D.D.C., Oct. 20, 2026), headings: "Plaintiffs Have Failed to Establish that they Complied with Defendants' Touhy Regulations"; "Defendants' Valid Touhy Regulations Require a Live Proceeding."; "Plaintiffs' Forum Shopping Necessitates Transfer to Minnesota." The State's filing (ECF No. 17, para. 55) alleges the U.S. Attorney's only stated justification was that the shooting was "federal"; that is an allegation, not a federal statement in the record.
+decisions:
+  - DEC-2026-02-02-mnd-26cv628-bca-v-noem-tro-dissolved
+legal_status: contested
+status: contested
+sources:
+  - SRC-bca-2026-01-08-ice-shooting-statement
+  - SRC-bca-2026-02-16-pretti-evans-statement
+  - SRC-ddc-26cv1007-amended-complaint-2026-06-18
+  - SRC-ddc-26cv1007-pls-msj-memo-2026-10-13
+  - SRC-ddc-26cv1007-defs-reply-2026-10-20
+  - SRC-hcao-2026-07-13-evidence-sharing
+notes: >-
+  Draft written 2026-11-19. No Tenth Amendment or APA Provision record exists, so none is linked; the claims pleaded are Administrative Procedure Act and Tenth Amendment claims per a clearinghouse summary (not official). The CourtListener docket page returned 403 to scripted fetches, so the docket (and any order after Oct. 20, 2026) was not checked. The record also covers a third shooting (a man wounded Jan. 14, 2026) only as part of the evidence dispute; it is not otherwise recorded here. Naming of the state plaintiffs here is of institutions and office-holders in their official capacity only.
+verification:
+  status: draft

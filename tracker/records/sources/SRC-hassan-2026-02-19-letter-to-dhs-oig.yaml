@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-hassan-2026-02-19-letter-to-dhs-oig
+title: Letter from Sen. Margaret Wood Hassan to DHS Inspector General Joseph V. Cuffari (Feb. 19, 2026) requesting an inquiry into statements about the Good and Pretti killings. A senator's letter quoting officials' posts and remarks; secondary for those quotations
+url: https://www.hassan.senate.gov/imo/media/doc/2.19.26%20Sen.%20Hassan%20Letter%20to%20DHS%20OIG%20re%20Bias%20in%20Good%20and%20Pretti%20Investigations.pdf
+source_type: government_publication
+publisher: Office of U.S. Senator Margaret Wood Hassan
+published_on: 2026-02-19
+retrieved_on: 2026-11-19
+content_sha256: 92791c194cd22f3111a9f815da8755c85d752b58dfca60ca1ecc1ad660054f08
+verification:
+  status: draft

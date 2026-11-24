@@ -1,0 +1,17 @@
+kind: Provision
+id: PROV-case-clinton-v-city-of-new-york
+title: Line-item veto unconstitutional
+provision_type: case
+citation: Clinton v. City of New York, 524 U.S. 417 (1998)
+bluebook:
+  case_name: Clinton v. City of New York
+  volume: 524
+  reporter: U.S.
+  page: 417
+  year: 1998
+text_excerpt: violate the Presentment Clause
+primary_source: SRC-lii-us-524-417
+notes: Seeded from the original shadow-docket planning document, Appendix A. Not yet
+  reviewed.
+verification:
+  status: cited

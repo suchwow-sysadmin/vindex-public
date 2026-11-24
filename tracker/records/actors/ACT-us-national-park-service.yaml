@@ -1,0 +1,9 @@
+kind: "Actor"
+id: "ACT-us-national-park-service"
+name: "National Park Service"
+actor_type: "institution"
+sources:
+  - "SRC-nps-fonsi-east-wing-ballroom-2025-08-28"
+notes: "Prepared the environmental assessment and FONSI (Aug. 28, 2025) for the East Wing project, administers President's Park, and is named defendant in National Trust v. NPS. Parent agency is the Department of the Interior (Secretary: ACT-doug-burgum, also a named defendant in his official capacity per SRC-ddc-25cv4316-opinion-2026-03-31)."
+verification:
+  status: "draft"

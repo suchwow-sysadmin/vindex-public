@@ -1,0 +1,11 @@
+kind: Source
+id: SRC-crec-2026-09-15-h5637-massie-hegseth-impeachment-notice
+title: "Congressional Record, Sept. 15, 2026, pp. H5637-H5645: Rep. Massie, notice of intention to offer a privileged resolution impeaching Secretary Hegseth"
+url: https://www.govinfo.gov/content/pkg/CREC-2026-09-15/html/CREC-2026-09-15-pt1-PgH5637-3.htm
+source_type: government_publication
+publisher: U.S. Government Publishing Office
+published_on: 2026-09-15
+retrieved_on: 2026-11-19
+content_sha256: 8da9d0e937b7dee355dfc62768cbb86b9d9148e4de4005fe93126f11f0791442
+verification:
+  status: cited

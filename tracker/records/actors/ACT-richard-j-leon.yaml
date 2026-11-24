@@ -1,0 +1,13 @@
+kind: "Actor"
+id: "ACT-richard-j-leon"
+name: "Richard J. Leon"
+actor_type: "person"
+offices:
+  - title: "United States District Judge"
+    body: "U.S. District Court for the District of Columbia"
+    branch: "judicial"
+sources:
+  - "SRC-ddc-25cv4316-opinion-2026-03-31"
+notes: "Office as shown on the signature line of the cited opinion (case caption RJL). Start date not stated there. Recorded as the judge in National Trust v. NPS, not as an accused official."
+verification:
+  status: "draft"

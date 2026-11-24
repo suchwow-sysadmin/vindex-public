@@ -1,0 +1,22 @@
+kind: Provision
+id: PROV-usc-18-208
+title: Acts affecting a personal financial interest
+provision_type: statute
+citation: 18 U.S.C. § 208
+bluebook:
+  title: 18
+  code: U.S.C.
+  sections: "208"
+text_excerpt: participates personally and substantially as a Government officer or employee, through
+  decision, approval, disapproval, recommendation, the rendering of advice, investigation, or otherwise,
+  in a judicial or other proceeding, application, request for a ruling or other determination, contract,
+  claim, controversy, charge, accusation, arrest, or other particular matter in which, to his knowledge,
+  he, his spouse, minor child, general partner
+primary_source: SRC-lii-usc-18-208
+notes: Subsection (a) reaches an executive-branch officer or employee, 'including a special Government employee',
+  who participates in a particular matter in which he or an organization in which he is serving as officer,
+  director, trustee, general partner or employee has a financial interest. Penalties are in 18 U.S.C. § 216.
+  Subsection (b) lists exemptions (disclosure and written determination, among others). The excerpt
+  stops before the clause on organizations because the source page splits that clause across markup.
+verification:
+  status: cited

@@ -1,0 +1,72 @@
+kind: Violation
+id: VIO-2025-01-20-foreign-aid-freeze-eo-14169
+title: Executive Order 14169 paused foreign-aid obligations and disbursements that Congress had appropriated
+date_occurred: 2025-01-20
+branch: executive
+category: CAT-impoundment
+severity: high
+summary: >-
+  On January 20, 2025 the President ordered all agency heads responsible for foreign development
+  assistance to "immediately pause new obligations and disbursements of development assistance funds,"
+  with OMB to "enforce this pause through its apportionment authority." Congress had appropriated over
+  $30 billion for State and USAID foreign aid in the Further Consolidated Appropriations Act of 2024,
+  per the district court. Grantees sued. A district court treated the withholding as likely
+  unlawful; the D.C. Circuit held the grantees could not bring their claims; the Supreme Court has
+  not decided the merits. No court has entered a final finding of an Impoundment Control Act violation
+  in the sources reviewed.
+description: >-
+  The order. EO 14169 sec. 3(a): "All department and agency heads with responsibility for United States
+  foreign development assistance programs shall immediately pause new obligations and disbursements of
+  development assistance funds to foreign countries and implementing non-governmental organizations,
+  international organizations, and contractors pending reviews of such programs for programmatic
+  efficiency and consistency with United States foreign policy, to be conducted within 90 days of this
+  order. The Office of Management and Budget (OMB) shall enforce this pause through its apportionment
+  authority."
+  The appropriation. The district court states that "In March of last year, Congress appropriated over
+  $30 billion to the State Department and the U.S. Agency for International Development
+  ("USAID"), to be spent on foreign aid," and that the Government represented about $11.5 billion of it
+  was set to expire on September 30, 2025.
+  Court treatment. The D.C. Circuit described the order as one "directing the State Department and U.S.
+  Agency for International Development (USAID) to freeze foreign aid spending" and vacated the
+  impoundment part of the injunction on cause-of-action grounds, not on the merits. On Mar. 5, 2025
+  the Supreme Court denied the Government's application to vacate an order to pay for work already done
+  (DEC-2025-03-05-state-v-avac). Not established here: GAO has issued Impoundment Control Act decisions on
+  other programs; none on this freeze was fetched.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-russ-vought
+    role: primary
+  - actor: ACT-marco-rubio
+    role: enabling
+defense_claimed: >-
+  From the order itself: its policy is that "no further United States foreign assistance shall be
+  disbursed in a manner that is not fully aligned with the foreign policy of the President of the United
+  States," the pause is "pending reviews," and "This order shall be implemented consistent with
+  applicable law and subject to the availability of appropriations." In litigation the Government
+  argued that the Impoundment Control Act precludes the grantees' suit; the Supreme Court said that on
+  Sept. 26, 2025 the Government made "a sufficient showing" of that "at this early stage."
+provisions:
+  - PROV-usc-2-681-688
+loopholes:
+  - LOOP-impoundment-control-act
+decisions:
+  - DEC-2025-03-05-state-v-avac
+  - DEC-2025-08-13-global-health-council-v-trump-dccir
+  - DEC-2025-09-03-avac-v-state-ddc
+legal_status: contested
+status: contested
+sources:
+  - SRC-eo-14169
+  - SRC-ddc-2025-09-03-avac-global-health-opinion
+  - SRC-dccir-2025-08-13-global-health-council-opinion
+  - SRC-scotus-docket-24a831
+notes: >-
+  Draft written 2026-11-19 from fetched, hashed sources only. GAO's decisions on Impoundment Control
+  Act compliance could not be fetched (gao.gov returns Access Denied to scripted downloads), so no
+  GAO finding is recorded and legal_status is contested, not found_by_official_body. Article I's
+  spending power has no Provision record yet (the Appropriations Clause, art. I, sec. 9, cl. 7, is
+  missing); it is not linked. The Comptroller General is the official the D.C. Circuit says may sue
+  under the Act. Members of Congress are not recorded here.
+verification:
+  status: draft

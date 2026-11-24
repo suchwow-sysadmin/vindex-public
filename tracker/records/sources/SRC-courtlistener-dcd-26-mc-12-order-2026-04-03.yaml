@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-courtlistener-dcd-26-mc-12-order-2026-04-03
+title: >-
+  In re Grand Jury Subpoenas, No. 26-mc-12 (D.D.C. Apr. 3, 2026) (memorandum opinion and order denying reconsideration, ECF 33)
+url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288962/gov.uscourts.dcd.288962.33.0.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Columbia, via CourtListener
+published_on: "2026-04-03"
+retrieved_on: "2026-11-19"
+content_sha256: b12c5673b79275e05d9f1a3fb6bb50d6a6c7b777f876e84e8a357293ac5e2a81
+verification:
+  status: cited

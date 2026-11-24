@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ddmd-abrego-opinion-2025-04-06
+title: Abrego Garcia v. Noem, No. 8:25-cv-00951-PX (D. Md. Apr. 6, 2025), Memorandum Opinion
+  supporting the April 4, 2025 order, ECF No. 31
+url: https://www.govinfo.gov/content/pkg/USCOURTS-mdd-8_25-cv-00951/pdf/USCOURTS-mdd-8_25-cv-00951-0.pdf
+source_type: court_opinion
+publisher: U.S. District Court for the District of Maryland, via GovInfo
+published_on: 2025-04-06
+retrieved_on: 2026-11-19
+content_sha256: aded7ea356ef9c5eda124e15f8b75872467a53add80178e1949c253f922b8eab
+verification:
+  status: draft

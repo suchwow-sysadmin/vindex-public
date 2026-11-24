@@ -1,0 +1,34 @@
+kind: Decision
+id: DEC-2025-09-15-cook-v-trump-dc-cir
+court: court_of_appeals
+court_name: United States Court of Appeals for the District of Columbia Circuit
+case_name: Cook v. Trump
+docket_number: 25-5326
+decision_date: "2025-09-15"
+docket_type: other
+order_type: other
+reasoning_provided: true
+citation: >-
+  Cook v. Trump, No. 25-5326 (D.C. Cir. Sept. 15, 2025) (per curiam order denying stay; Garcia, J.,
+  joined by Childs, J., concurring; Katsas, J., dissenting)
+summary: >-
+  The panel ordered: "the motion for stay and administrative stay be denied." Its reason, in one
+  sentence: "Appellants have not satisfied the stringent requirements for a stay pending appeal."
+  Judge Garcia's concurring statement, joined by Judge Childs (not the order itself): "In this
+  court, the government does not dispute that it failed to provide Cook even minimal process—that
+  is, notice of the allegation against her and a meaningful opportunity to respond—before she was
+  purportedly removed." The order's footnote: "Circuit Judge Katsas would grant the motion for stay
+  pending appeal."
+judges:
+  - ACT-gregory-g-katsas
+  - ACT-j-michelle-childs
+  - ACT-bradley-n-garcia
+sources:
+  - SRC-dccir-25-5326-order
+notes: >-
+  Panel as the order states it: "BEFORE: Katsas*, Childs, and Garcia, Circuit Judges". The per
+  curiam order gives no reasoning beyond the sentence quoted; the process finding quoted above is in
+  the separate concurring statement. The Supreme Court then took the stay application (No.
+  25A312, DEC-2026-06-29-trump-v-cook).
+verification:
+  status: draft

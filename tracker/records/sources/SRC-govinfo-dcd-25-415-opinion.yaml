@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-govinfo-dcd-25-415-opinion
+title: >-
+  Storch v. Hegseth, No. 25-cv-415 (ACR) (D.D.C. Sept. 24, 2025) (memorandum opinion)
+url: >-
+  https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00415/pdf/USCOURTS-dcd-1_25-cv-00415-0.pdf
+source_type: court_opinion
+publisher: U.S. Government Publishing Office (govinfo), U.S. Courts Opinions
+published_on: "2025-09-24"
+retrieved_on: "2026-11-19"
+content_sha256: ea6bf2b6df3ebdab6c8d725b3284082fcb3af88585ec9c6af9921c27df2053f1
+verification:
+  status: cited

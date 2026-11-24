@@ -1,0 +1,13 @@
+kind: Actor
+id: ACT-william-b-porter
+name: William B. Porter
+actor_type: person
+offices:
+  - title: United States Magistrate Judge
+    body: U.S. District Court for the Eastern District of Virginia
+    branch: judicial
+sources:
+  - SRC-edva-26sw54-opinion-2026-02-24
+notes: "Signed the Feb. 24, 2026 memorandum opinion and order in No. 1:26-sw-00054 (signature block: 'United States Magistrate Judge'). Recorded as a judge, not an accused official. Start date not stated."
+verification:
+  status: draft

@@ -1,0 +1,19 @@
+kind: Actor
+id: ACT-letitia-james
+name: Letitia James
+actor_type: person
+offices:
+  - title: New York Attorney General
+    body: State of New York, Office of the Attorney General
+    branch: executive
+sources:
+  - SRC-courtlistener-vaed-25cr122-james-opinion-2025-11-24
+  - SRC-doj-ag-memo-2025-02-05-restoring-integrity
+notes: >-
+  Recorded here as a target: the defendant in United States v. James (E.D. Va. 2:25-cr-00122), dismissed
+  without prejudice on Nov. 24, 2025 because the prosecutor was unlawfully appointed. The Feb. 5, 2025
+  Attorney General memo also lists "New York Attorney General Letitia James" among the subjects of the
+  Weaponization Working Group's review. VINDEX accuses her of nothing. A state official, not a federal
+  officeholder; listed because she is the named defendant in a federal decision record.
+verification:
+  status: draft
