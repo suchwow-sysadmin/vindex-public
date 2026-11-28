@@ -1,0 +1,8 @@
+title: VINDEX
+description: A public record of constitutional violations by federal officials.
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

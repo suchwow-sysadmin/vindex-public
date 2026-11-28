@@ -17,3 +17,6 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
+# Published for GitHub Pages (Datasette Lite reads it)
+!docs/vindex.db
