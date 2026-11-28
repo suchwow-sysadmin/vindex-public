@@ -8,7 +8,9 @@ Every claim rests on an official source: a statute, a court ruling, a GAO decisi
 - **Every term defined:** [docs/GUIDE.md](docs/GUIDE.md)
 - **Every record, with current counts:** [docs/INDEX.md](docs/INDEX.md)
 
-## If you just want to read it
+> **How current is this?** The records are current as of late November 2026. The repository is in archive mode to keep out trolling and malicious pull requests, so the maintainer updates it every few months rather than continuously.
+
+## Just to read
 
 Open **`docs/vindex.html`** in any web browser. It's one file. It works offline and needs no install or account.
 
@@ -26,38 +28,34 @@ Every record carries three labels. Read them before you read the claim:
 
 A record that says *found by court* or *found by official body* names the ruling or finding it rests on. Anything else is a claim, and it's shown next to the official's own defense.
 
-## If you want to ask it questions
+## Want it as a spreadsheet?
 
-`docs/vindex.db` is the same data as a single SQLite file. You don't need a server.
+Download **[vindex.xlsx](docs/vindex.xlsx)**. It opens in Excel, Google Sheets, or Numbers. Nothing to install.
 
-1. Install the free [DB Browser for SQLite](https://sqlitebrowser.org).
-2. Open `docs/vindex.db`.
-3. Look at two tables. `records` has one row per record (id, kind, title, status, legal status, date). `links` has one row per reference between records.
+- Start with the **"Start here"** tab. It shows you how everything works in four steps.
+- Click the little arrow on any column header to filter or sort. For example, show only violations a court has found.
+- Click **"Open record"** on any row to read the full record and its sources on the VINDEX website.
 
-Examples you can paste into the "Execute SQL" tab:
+The colors tell you how solid each claim is: green means a court or official body found it, yellow means contested or cited, and orange means it's still an allegation.
 
-```sql
--- Every violation an official body or court has found
-select id, title, legal_status from records
-where kind = 'Violation' and legal_status like 'found%';
+**Don't edit the spreadsheet or the database directly. Use "Save As" to make your own copy first.** Both files are rebuilt from the records, and the next build replaces them, edits included.
 
--- Everything that cites the Foreign Emoluments Clause
-select r.id, r.title from links l join records r on r.id = l.from_id
-where l.to_id = 'PROV-const-art1-s9-c8';
+### Can't or won't download a spreadsheet?
 
--- Every record that names a given official
-select r.kind, r.id, r.title from links l join records r on r.id = l.from_id
-where l.to_id = 'ACT-pete-hegseth';
-```
+That's reasonable, and you have options.
 
-The database is rebuilt from the records, so don't edit it. Edits there are lost on the next build.
+- **The spreadsheet is safe to open.** It's a plain `.xlsx` file, a format that can't contain macros or code. It holds text, links and colors, nothing else.
+- **You don't have to download anything.** The [records page](https://suchwow-sysadmin.github.io/vindex-public/vindex.html) shows every record in your browser, with search and filters.
+
+**For the data-driven:** the same records also come as a database file, `docs/vindex.db`. It holds every record, including all the sources and the full text, plus how each record links to the others. Excel for Windows can load it through **Data → Get Data → From Other Sources → From ODBC**, using the free SQLite ODBC driver.
 
 ## How it's organized
 
 ```
 docs/                  what readers use
   vindex.html          the browser page (generated)
-  vindex.db            the database (generated, not in git)
+  vindex.db            the database (generated)
+  vindex.xlsx          the spreadsheet (generated)
   INDEX.md             every record by type (generated)
   GUIDE.md             definitions and rules
   VINDEX-PLAN.md       one-page overview and roadmap
